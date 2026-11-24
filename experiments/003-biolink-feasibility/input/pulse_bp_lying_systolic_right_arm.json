@@ -25,7 +25,8 @@
     {
       "component_id": "cbr_variable_record",
       "label": "CBR variable record",
-      "source_identifier": "CBR_LOCAL:200000000003",
+      "local_identifier": "CBR_LOCAL:200000000003",
+      "biomedical_identifier": null,
       "source_relation": {
         "label": "Maps To",
         "omop_relationship_concept_id": 44818977
@@ -38,8 +39,12 @@
     {
       "component_id": "measured_property",
       "label": "Systolic blood pressure",
-      "source_identifier": "OMOP:4152194",
-      "source_vocabulary": "SNOMED",
+      "athena_concept": {
+        "concept_id": 4152194,
+        "vocabulary_id": "SNOMED",
+        "concept_code": "271649006"
+      },
+      "biomedical_identifier": "SNOMEDCT:271649006",
       "candidate_categories": [
         "biolink:ClinicalAttribute",
         "biolink:PhenotypicFeature"
@@ -49,8 +54,12 @@
     {
       "component_id": "body_position",
       "label": "Supine decubitus",
-      "source_identifier": "OMOP:4128771",
-      "source_vocabulary": "SNOMED",
+      "athena_concept": {
+        "concept_id": 4128771,
+        "vocabulary_id": "SNOMED",
+        "concept_code": "260451007"
+      },
+      "biomedical_identifier": "SNOMEDCT:260451007",
       "source_relation": {
         "label": "Has measurement method (SNOMED)",
         "omop_relationship_concept_id": 44818771
@@ -61,8 +70,12 @@
     {
       "component_id": "anatomical_site",
       "label": "Right upper arm structure",
-      "source_identifier": "OMOP:4274743",
-      "source_vocabulary": "SNOMED",
+      "athena_concept": {
+        "concept_id": 4274743,
+        "vocabulary_id": "SNOMED",
+        "concept_code": "368209003"
+      },
+      "biomedical_identifier": "SNOMEDCT:368209003",
       "source_relation": {
         "label": "Has finding site (SNOMED)",
         "omop_relationship_concept_id": 44818762

@@ -16,6 +16,9 @@ from bmt import Toolkit
 EXPERIMENT_DIR = Path(__file__).resolve().parent
 DEFAULT_INPUT = EXPERIMENT_DIR / "input" / "pulse_bp_lying_systolic_right_arm.json"
 DEFAULT_OUTPUT = EXPERIMENT_DIR / "output" / "biolink_feasibility_report.json"
+TRANSLATOR_PREFIX_BY_ATHENA_VOCABULARY = {
+    "SNOMED": "SNOMEDCT",
+}
 
 
 def normalize_element(element: Any) -> dict[str, Any] | None:
@@ -38,7 +41,42 @@ def normalize_element(element: Any) -> dict[str, Any] | None:
         "description": getattr(element, "description", None),
         "is_a": getattr(element, "is_a", None),
         "mixin": getattr(element, "mixin", None),
+        "id_prefixes": list(getattr(element, "id_prefixes", None) or []),
         "mappings": mappings,
+    }
+
+
+def validate_identifier_resolution(component: dict[str, Any]) -> dict[str, Any]:
+    """Check that an Athena concept was resolved to an ontology CURIE.
+
+    Athena concept IDs are database identifiers, not Biolink biomedical CURIEs.
+    The vocabulary-specific concept code must be used for interchange.
+    """
+    athena = component.get("athena_concept")
+    biomedical_identifier = component.get("biomedical_identifier")
+    if not athena:
+        return {
+            "status": "not_applicable",
+            "biomedical_identifier": biomedical_identifier,
+        }
+
+    vocabulary_id = athena.get("vocabulary_id")
+    expected_prefix = TRANSLATOR_PREFIX_BY_ATHENA_VOCABULARY.get(vocabulary_id)
+    if expected_prefix is None:
+        return {
+            "status": "unsupported_athena_vocabulary",
+            "athena_concept": athena,
+            "biomedical_identifier": biomedical_identifier,
+        }
+
+    expected_identifier = f"{expected_prefix}:{athena.get('concept_code')}"
+    return {
+        "status": (
+            "resolved" if biomedical_identifier == expected_identifier else "resolution_mismatch"
+        ),
+        "athena_concept": athena,
+        "expected_biomedical_identifier": expected_identifier,
+        "biomedical_identifier": biomedical_identifier,
     }
 
 
@@ -67,7 +105,8 @@ def inspect_component(toolkit: Toolkit, component: dict[str, Any]) -> dict[str, 
     result = {
         "component_id": component["component_id"],
         "label": component["label"],
-        "source_identifier": component.get("source_identifier"),
+        "local_identifier": component.get("local_identifier"),
+        "identifier_resolution": validate_identifier_resolution(component),
         "declared_mapping_status": component.get("mapping_status"),
         "candidate_categories": [],
     }
@@ -78,6 +117,19 @@ def inspect_component(toolkit: Toolkit, component: dict[str, Any]) -> dict[str, 
     result["candidate_categories"] = [
         inspect_element(toolkit, candidate) for candidate in candidates
     ]
+
+    biomedical_identifier = component.get("biomedical_identifier")
+    identifier_prefix = (
+        biomedical_identifier.split(":", 1)[0]
+        if biomedical_identifier and ":" in biomedical_identifier
+        else None
+    )
+    for candidate in result["candidate_categories"]:
+        allowed_prefixes = (candidate.get("element") or {}).get("id_prefixes", [])
+        candidate["identifier_prefix"] = identifier_prefix
+        candidate["prefix_listed_for_category"] = (
+            identifier_prefix in allowed_prefixes if identifier_prefix else None
+        )
     result["evaluation_status"] = (
         "candidates_found"
         if any(item.get("exists") for item in result["candidate_categories"])
