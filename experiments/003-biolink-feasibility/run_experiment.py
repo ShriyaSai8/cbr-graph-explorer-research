@@ -127,9 +127,15 @@ def inspect_component(toolkit: Toolkit, component: dict[str, Any]) -> dict[str, 
     for candidate in result["candidate_categories"]:
         allowed_prefixes = (candidate.get("element") or {}).get("id_prefixes", [])
         candidate["identifier_prefix"] = identifier_prefix
-        candidate["prefix_listed_for_category"] = (
-            identifier_prefix in allowed_prefixes if identifier_prefix else None
-        )
+        if not identifier_prefix:
+            prefix_status = "not_applicable"
+        elif not allowed_prefixes:
+            prefix_status = "no_prefix_guidance"
+        elif identifier_prefix in allowed_prefixes:
+            prefix_status = "listed"
+        else:
+            prefix_status = "not_listed"
+        candidate["category_prefix_status"] = prefix_status
     result["evaluation_status"] = (
         "candidates_found"
         if any(item.get("exists") for item in result["candidate_categories"])

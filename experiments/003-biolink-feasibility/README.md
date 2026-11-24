@@ -99,13 +99,13 @@ Initial schema results:
 | Candidate | Result | Interpretation |
 |---|---|---|
 | `InformationContentEntity` for the CBR variable record | Category exists | Structurally available; semantic suitability still requires review |
-| `ClinicalAttribute` and `PhenotypicFeature` for systolic blood pressure | Both categories exist; `SNOMEDCT` is listed only for `PhenotypicFeature` | Category existence alone does not choose between candidates; identifier-prefix expectations provide an additional signal |
+| `ClinicalAttribute` and `PhenotypicFeature` for systolic blood pressure | Both categories exist; `SNOMEDCT` is listed for `PhenotypicFeature`, while `ClinicalAttribute` declares no prefix guidance | Category existence alone does not choose between candidates; an empty prefix list is not a rejection of SNOMED CT |
 | `AnatomicalEntity` for right upper arm | Category exists; `SNOMEDCT` is not listed among its prefixes | Broad representation exists, but identifier normalization and category suitability require further investigation |
 | Body position | No candidate proposed | Remains an explicit modelling gap |
 | Variable `has_attribute` clinical attribute | Schema-invalid | This apparently intuitive edge is not permitted in the tested model |
 | Clinical attribute `related_to_at_instance_level` anatomical entity | Schema-valid | The relation is too broad to count as an adequate representation of finding site |
 
-This initial result concerned categories and predicates. The corrected implementation additionally tests identifier resolution because Athena concept IDs themselves are not Biolink biomedical identifiers. All three mapped concepts resolve successfully to `SNOMEDCT:` CURIEs. However, `SNOMEDCT` is not listed as an expected identifier prefix for every candidate category. A missing prefix from that list is recorded as an interoperability warning, not treated as proof of clinical invalidity.
+This initial result concerned categories and predicates. The corrected implementation additionally tests identifier resolution because Athena concept IDs themselves are not Biolink biomedical identifiers. All three mapped concepts resolve successfully to `SNOMEDCT:` CURIEs. Prefix results distinguish `listed`, `not_listed`, and `no_prefix_guidance`; none of these results invalidate the underlying CBR-to-SNOMED mapping.
 
 The run demonstrates why identifier compatibility, schema validation, and semantic assessment must remain separate. Biolink can represent the broad entities, but the clinically important qualifiers cannot yet be considered preserved.
 
