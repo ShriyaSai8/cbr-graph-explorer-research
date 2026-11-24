@@ -1,0 +1,96 @@
+{
+  "experiment_id": "003",
+  "input_status": "mapping_hypotheses_for_schema_testing",
+  "variable": {
+    "cbr_id": "pulse_bp_lying_systolic_right_arm",
+    "source_instrument": "Clinical",
+    "source_workbook": "assets/codebook/excel/Clinical.xlsx",
+    "source_sheet": "Main",
+    "source_row": 23,
+    "description": "Clinician-measured systolic blood pressure in the right arm in the lying position.",
+    "datatype": "float",
+    "validation_range": {
+      "minimum": 50,
+      "maximum": 300
+    },
+    "metadata_not_recorded": [
+      "unit",
+      "device",
+      "visit",
+      "number_of_readings",
+      "aggregation_rule"
+    ]
+  },
+  "semantic_components": [
+    {
+      "component_id": "cbr_variable_record",
+      "label": "CBR variable record",
+      "source_identifier": "CBR_LOCAL:200000000003",
+      "source_relation": {
+        "label": "Maps To",
+        "omop_relationship_concept_id": 44818977
+      },
+      "candidate_categories": [
+        "biolink:InformationContentEntity"
+      ],
+      "mapping_status": "hypothesis"
+    },
+    {
+      "component_id": "measured_property",
+      "label": "Systolic blood pressure",
+      "source_identifier": "OMOP:4152194",
+      "source_vocabulary": "SNOMED",
+      "candidate_categories": [
+        "biolink:ClinicalAttribute",
+        "biolink:PhenotypicFeature"
+      ],
+      "mapping_status": "hypothesis"
+    },
+    {
+      "component_id": "body_position",
+      "label": "Supine decubitus",
+      "source_identifier": "OMOP:4128771",
+      "source_vocabulary": "SNOMED",
+      "source_relation": {
+        "label": "Has measurement method (SNOMED)",
+        "omop_relationship_concept_id": 44818771
+      },
+      "candidate_categories": [],
+      "mapping_status": "not_proposed"
+    },
+    {
+      "component_id": "anatomical_site",
+      "label": "Right upper arm structure",
+      "source_identifier": "OMOP:4274743",
+      "source_vocabulary": "SNOMED",
+      "source_relation": {
+        "label": "Has finding site (SNOMED)",
+        "omop_relationship_concept_id": 44818762
+      },
+      "candidate_categories": [
+        "biolink:AnatomicalEntity"
+      ],
+      "mapping_status": "hypothesis"
+    }
+  ],
+  "association_hypotheses": [
+    {
+      "hypothesis_id": "variable_has_measured_property",
+      "subject_component": "cbr_variable_record",
+      "subject_category": "biolink:InformationContentEntity",
+      "predicate": "biolink:has_attribute",
+      "object_component": "measured_property",
+      "object_category": "biolink:ClinicalAttribute",
+      "review_note": "Tests whether the data-element record can point to the measured clinical attribute using a standard Biolink predicate."
+    },
+    {
+      "hypothesis_id": "measurement_has_anatomical_site",
+      "subject_component": "measured_property",
+      "subject_category": "biolink:ClinicalAttribute",
+      "predicate": "biolink:related_to_at_instance_level",
+      "object_component": "anatomical_site",
+      "object_category": "biolink:AnatomicalEntity",
+      "review_note": "A deliberately broad candidate used to test schema support; it must not be accepted as semantically adequate merely because it validates."
+    }
+  ]
+}

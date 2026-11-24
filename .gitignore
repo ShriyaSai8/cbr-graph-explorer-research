@@ -1,4 +1,6 @@
 .DS_Store
+.venv/
+experiments/003-biolink-feasibility/output/
 __pycache__/
 *.pyc
 .venv/
