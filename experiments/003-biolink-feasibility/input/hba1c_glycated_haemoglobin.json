@@ -1,0 +1,67 @@
+{
+  "experiment_id": "003-hba1c",
+  "input_status": "mapping_hypotheses_for_schema_testing",
+  "variable": {
+    "cbr_id": "HbA1c- Glycated Haemoglobin",
+    "cbr_variable_id": "VAR315",
+    "local_concept_id": 2000000315,
+    "source_instrument": "Blood Biochemistry",
+    "source_subgroup": "Glucose Profile",
+    "description": "Laboratory measurement of HbA1c- Glycated Haemoglobin, average blood glucose control over previous 2 to 3 months, measured in %, collected using EDTA whole blood (lavender cap tube).",
+    "datatype": "float",
+    "source_note": "The codebook records a LOINC standard concept and UCUM unit, while Mappings_BBC.json supplies a SNOMED parent and SNOMED qualifiers. Both assertions are retained."
+  },
+  "semantic_components": [
+    {
+      "component_id": "cbr_variable_record",
+      "label": "CBR HbA1c variable record",
+      "local_identifier": "CBR_LOCAL:2000000315",
+      "biomedical_identifier": null,
+      "candidate_categories": ["biolink:InformationContentEntity"],
+      "mapping_status": "hypothesis"
+    },
+    {
+      "component_id": "codebook_standard_measurement",
+      "label": "Hemoglobin A1c/Hemoglobin.total in Blood by HPLC",
+      "athena_concept": {"concept_id": 3005673, "vocabulary_id": "LOINC", "concept_code": "17856-6"},
+      "biomedical_identifier": "LOINC:17856-6",
+      "candidate_categories": ["biolink:ClinicalAttribute", "biolink:PhenotypicFeature"],
+      "mapping_status": "source_assertion"
+    },
+    {
+      "component_id": "mapped_measurement",
+      "label": "HbA1c percent in blood",
+      "athena_concept": {"concept_id": 37171451, "vocabulary_id": "SNOMED", "concept_code": "3531000237106"},
+      "biomedical_identifier": "SNOMEDCT:3531000237106",
+      "candidate_categories": ["biolink:ClinicalAttribute", "biolink:PhenotypicFeature"],
+      "mapping_status": "source_assertion"
+    },
+    {
+      "component_id": "unit",
+      "label": "percent",
+      "athena_concept": {"concept_id": 8554, "vocabulary_id": "UCUM", "concept_code": "%"},
+      "biomedical_identifier": "UCUM:%",
+      "candidate_categories": ["biolink:QuantityValue"],
+      "mapping_status": "source_assertion"
+    },
+    {
+      "component_id": "procedure_context",
+      "label": "Blood test",
+      "athena_concept": {"concept_id": 4246053, "vocabulary_id": "SNOMED", "concept_code": "396550006"},
+      "biomedical_identifier": "SNOMEDCT:396550006",
+      "candidate_categories": ["biolink:Procedure"],
+      "mapping_status": "source_assertion"
+    }
+  ],
+  "association_hypotheses": [
+    {
+      "hypothesis_id": "variable_has_hba1c_attribute",
+      "subject_component": "cbr_variable_record",
+      "subject_category": "biolink:InformationContentEntity",
+      "predicate": "biolink:has_attribute",
+      "object_component": "mapped_measurement",
+      "object_category": "biolink:ClinicalAttribute",
+      "review_note": "Tests representation of the measured analyte; it does not reconcile the LOINC and SNOMED assertions."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "experiment_id": "003-diabetes-duration",
+  "input_status": "mapping_hypotheses_for_schema_testing",
+  "variable": {
+    "cbr_id": "health_questionnaire_3_duraion_diabetes",
+    "cbr_variable_id": "VAR992",
+    "local_concept_id": 2000000992,
+    "source_instrument": "Clinical Assessment",
+    "source_subgroup": "Health Questionnaire",
+    "description": "Self-reported number of years since diagnosis of diabetes, assessed using HEALTH QUESTIONS",
+    "datatype": "int",
+    "source_note": "The primary mapping identifies diabetes mellitus but does not encode duration, self-report, or years-since-diagnosis semantics."
+  },
+  "semantic_components": [
+    {
+      "component_id": "cbr_variable_record",
+      "label": "CBR diabetes-duration variable record",
+      "local_identifier": "CBR_LOCAL:2000000992",
+      "biomedical_identifier": null,
+      "candidate_categories": ["biolink:InformationContentEntity"],
+      "mapping_status": "hypothesis"
+    },
+    {
+      "component_id": "condition",
+      "label": "Diabetes mellitus",
+      "athena_concept": {"concept_id": 201820, "vocabulary_id": "SNOMED", "concept_code": "73211009"},
+      "biomedical_identifier": "SNOMEDCT:73211009",
+      "candidate_categories": ["biolink:Disease"],
+      "mapping_status": "source_assertion"
+    }
+  ],
+  "association_hypotheses": [
+    {
+      "hypothesis_id": "variable_related_to_diabetes",
+      "subject_component": "cbr_variable_record",
+      "subject_category": "biolink:InformationContentEntity",
+      "predicate": "biolink:related_to",
+      "object_component": "condition",
+      "object_category": "biolink:Disease",
+      "review_note": "Schema validity cannot recover the missing duration and self-report semantics."
+    }
+  ]
+}

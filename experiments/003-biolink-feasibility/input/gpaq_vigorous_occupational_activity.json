@@ -1,0 +1,59 @@
+{
+  "experiment_id": "003-gpaq",
+  "input_status": "mapping_hypotheses_for_schema_testing",
+  "variable": {
+    "cbr_id": "gpaq4_work_vigorous_intensity",
+    "cbr_variable_id": "VAR1408",
+    "local_concept_id": 2000001408,
+    "source_instrument": "Clinical Assessment",
+    "source_subgroup": "Global Physical Activity Questionnaire",
+    "description": "Self-reported engagement in vigorous physical activity at work, assessed using the Global Physical Activity Questionnaire",
+    "datatype": "str",
+    "answer_set": ["yes", "no"]
+  },
+  "semantic_components": [
+    {
+      "component_id": "cbr_variable_record",
+      "label": "CBR GPAQ variable record",
+      "local_identifier": "CBR_LOCAL:2000001408",
+      "biomedical_identifier": null,
+      "candidate_categories": ["biolink:InformationContentEntity"],
+      "mapping_status": "hypothesis"
+    },
+    {
+      "component_id": "behavior",
+      "label": "Physical activity",
+      "athena_concept": {"concept_id": 4195380, "vocabulary_id": "SNOMED", "concept_code": "68130003"},
+      "biomedical_identifier": "SNOMEDCT:68130003",
+      "candidate_categories": ["biolink:BehavioralFeature", "biolink:Activity"],
+      "mapping_status": "source_assertion"
+    },
+    {
+      "component_id": "intensity",
+      "label": "Vigorously",
+      "athena_concept": {"concept_id": 4171868, "vocabulary_id": "SNOMED", "concept_code": "419913006"},
+      "biomedical_identifier": "SNOMEDCT:419913006",
+      "candidate_categories": ["biolink:Attribute"],
+      "mapping_status": "source_assertion"
+    },
+    {
+      "component_id": "context",
+      "label": "Occupational",
+      "athena_concept": {"concept_id": 4338393, "vocabulary_id": "SNOMED", "concept_code": "87923000"},
+      "biomedical_identifier": "SNOMEDCT:87923000",
+      "candidate_categories": ["biolink:Attribute"],
+      "mapping_status": "source_assertion"
+    }
+  ],
+  "association_hypotheses": [
+    {
+      "hypothesis_id": "variable_has_behavior",
+      "subject_component": "cbr_variable_record",
+      "subject_category": "biolink:InformationContentEntity",
+      "predicate": "biolink:has_attribute",
+      "object_component": "behavior",
+      "object_category": "biolink:BehavioralFeature",
+      "review_note": "Tests a behavioural variable rather than a physiological measurement."
+    }
+  ]
+}

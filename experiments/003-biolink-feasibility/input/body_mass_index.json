@@ -1,0 +1,43 @@
+{
+  "experiment_id": "003-bmi",
+  "input_status": "mapping_hypotheses_for_schema_testing",
+  "variable": {
+    "cbr_id": "body_measurements2_bmi",
+    "cbr_variable_id": "VAR537",
+    "local_concept_id": 2000000537,
+    "source_instrument": "Clinical Assessment",
+    "source_subgroup": "Body Physical Examination",
+    "description": "Clinician-calculated body mass index of the individual, assessed during the Body Physical Examination",
+    "datatype": "float",
+    "derived_measure": true
+  },
+  "semantic_components": [
+    {
+      "component_id": "cbr_variable_record",
+      "label": "CBR BMI variable record",
+      "local_identifier": "CBR_LOCAL:2000000537",
+      "biomedical_identifier": null,
+      "candidate_categories": ["biolink:InformationContentEntity"],
+      "mapping_status": "hypothesis"
+    },
+    {
+      "component_id": "measured_property",
+      "label": "Body mass index",
+      "athena_concept": {"concept_id": 4245997, "vocabulary_id": "SNOMED", "concept_code": "60621009"},
+      "biomedical_identifier": "SNOMEDCT:60621009",
+      "candidate_categories": ["biolink:ClinicalAttribute", "biolink:PhenotypicFeature"],
+      "mapping_status": "source_assertion"
+    }
+  ],
+  "association_hypotheses": [
+    {
+      "hypothesis_id": "variable_has_bmi_attribute",
+      "subject_component": "cbr_variable_record",
+      "subject_category": "biolink:InformationContentEntity",
+      "predicate": "biolink:has_attribute",
+      "object_component": "measured_property",
+      "object_category": "biolink:ClinicalAttribute",
+      "review_note": "Tests a derived clinical measurement; derivation inputs are not present in the mapping."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "experiment_id": "003-language-comprehension",
+  "input_status": "mapping_hypotheses_for_schema_testing",
+  "variable": {
+    "cbr_id": "EP03BL",
+    "cbr_variable_id": "VAR416",
+    "local_concept_id": 2000000416,
+    "source_instrument": "Cognitive Assessment",
+    "source_subgroup": "Reading and syntax comprehension",
+    "description": "Number of correct readings in the reading and syntax comprehension task, assessing the subject's ability to read written sentences accurately.",
+    "datatype": "int"
+  },
+  "semantic_components": [
+    {
+      "component_id": "cbr_variable_record",
+      "label": "CBR cognitive-score variable record",
+      "local_identifier": "CBR_LOCAL:2000000416",
+      "biomedical_identifier": null,
+      "candidate_categories": ["biolink:InformationContentEntity"],
+      "mapping_status": "hypothesis"
+    },
+    {
+      "component_id": "cognitive_construct",
+      "label": "Language comprehension",
+      "athena_concept": {"concept_id": 4187224, "vocabulary_id": "SNOMED", "concept_code": "46977006"},
+      "biomedical_identifier": "SNOMEDCT:46977006",
+      "candidate_categories": ["biolink:BehavioralFeature", "biolink:PhenotypicFeature"],
+      "mapping_status": "source_assertion"
+    },
+    {
+      "component_id": "procedure_context",
+      "label": "Cognitive assessment",
+      "athena_concept": {"concept_id": 1242258, "vocabulary_id": "SNOMED", "concept_code": "1100881000168104"},
+      "biomedical_identifier": "SNOMEDCT:1100881000168104",
+      "candidate_categories": ["biolink:Procedure"],
+      "mapping_status": "source_assertion"
+    }
+  ],
+  "association_hypotheses": [
+    {
+      "hypothesis_id": "variable_has_cognitive_construct",
+      "subject_component": "cbr_variable_record",
+      "subject_category": "biolink:InformationContentEntity",
+      "predicate": "biolink:has_attribute",
+      "object_component": "cognitive_construct",
+      "object_category": "biolink:BehavioralFeature",
+      "review_note": "Tests whether an instrument score and the construct it assesses can be distinguished."
+    }
+  ]
+}

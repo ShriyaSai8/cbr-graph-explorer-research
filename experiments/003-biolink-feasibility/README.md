@@ -6,9 +6,20 @@ Can a real CBR variable and its existing SNOMED/OMOP mappings be represented in 
 
 This experiment evaluates Biolink as an interoperability layer. It does not query ROBOKOP or Translator and does not treat a schema-valid representation as clinically correct.
 
-## Pilot input
+## Variable sample
 
-The pilot uses `pulse_bp_lying_systolic_right_arm` from the CBR Clinical codebook. The input records:
+The implementation began with `pulse_bp_lying_systolic_right_arm` and was then expanded to six real CBR variables selected to test different modelling problems:
+
+| CBR variable | Type | Main modelling challenge |
+|---|---|---|
+| `pulse_bp_lying_systolic_right_arm` | Physiological measurement | Posture and anatomical-site qualifiers |
+| `HbA1c- Glycated Haemoglobin` | Laboratory measurement | Parallel LOINC, SNOMED and UCUM assertions |
+| `gpaq4_work_vigorous_intensity` | Behavioural self-report | Intensity, occupational context and binary answer |
+| `body_measurements2_bmi` | Derived measurement | Distinguishing a derived value from its clinical construct |
+| `health_questionnaire_3_duraion_diabetes` | Condition-linked duration | Parent mapping omits duration and self-report semantics |
+| `EP03BL` | Cognitive assessment score | Separating instrument score, construct and procedure context |
+
+Each input records:
 
 - the CBR variable identifier and description;
 - its primary mapped concept;
@@ -72,6 +83,14 @@ The report is written to:
 
 `experiments/003-biolink-feasibility/output/biolink_feasibility_report.json`
 
+To test the resolved ontology identifiers with Translator Node Normalizer:
+
+```bash
+.venv/bin/python experiments/003-biolink-feasibility/run_node_normalizer.py
+```
+
+This writes `output/node_normalizer_report.json` and retains the source fixture and component for every submitted CURIE.
+
 Generated output is excluded from Git by default because it can change with the model version. A reviewed result can later be committed deliberately with its version and interpretation.
 
 ## Interpretation vocabulary
@@ -86,7 +105,7 @@ Generated output is excluded from Git by default because it can change with the 
 
 Schema validity is necessary for interoperability but insufficient for clinical validity.
 
-## Initial execution
+## Multi-variable execution
 
 The implementation was executed successfully using:
 
@@ -108,6 +127,44 @@ Initial schema results:
 This initial result concerned categories and predicates. The corrected implementation additionally tests identifier resolution because Athena concept IDs themselves are not Biolink biomedical identifiers. All three mapped concepts resolve successfully to `SNOMEDCT:` CURIEs. Prefix results distinguish `listed`, `not_listed`, and `no_prefix_guidance`; none of these results invalidate the underlying CBR-to-SNOMED mapping.
 
 The run demonstrates why identifier compatibility, schema validation, and semantic assessment must remain separate. Biolink can represent the broad entities, but the clinically important qualifiers cannot yet be considered preserved.
+
+## Translator Node Normalizer results
+
+Fourteen public ontology CURIEs were submitted to the Translator Node Normalizer. No CBR-local or participant-level data were submitted.
+
+| Input | Result |
+|---|---|
+| `SNOMEDCT:271649006` — systolic blood pressure | Normalized to `EFO:0006335`; typed as `biolink:PhenotypicFeature` |
+| `SNOMEDCT:60621009` — body mass index | Normalized to `EFO:0004340`; typed as `biolink:PhenotypicFeature` |
+| `SNOMEDCT:73211009` — diabetes mellitus | Normalized to `MONDO:0005015`; typed as `biolink:Disease` |
+| Remaining 11 submitted CURIEs | No normalized node returned by the tested endpoint |
+
+The non-normalized group included the tested HbA1c LOINC and SNOMED identifiers, physical activity, language comprehension, cognitive assessment, anatomical and postural qualifiers, procedure context, intensity/context qualifiers and the UCUM unit.
+
+Node Normalizer coverage is not a test of whether the CBR mappings are clinically correct. It tests whether Translator's current normalization layer can recognize and canonicalize the submitted identifiers.
+
+## Variable-level coverage assessment
+
+| Variable | Core concept recognized by Node Normalizer | Context preserved by tested Biolink representation | Feasibility assessment |
+|---|---|---|---|
+| Systolic blood pressure | Yes | No: posture and site unresolved | Useful for broad discovery only |
+| HbA1c | No for tested LOINC and SNOMED CURIEs | No | Requires alternative identifier investigation before Translator use |
+| Vigorous occupational physical activity | No | No: intensity and occupational context unresolved | Not currently supported by tested route |
+| BMI | Yes | Partly: derived-measure provenance remains internal | Useful for broad discovery only |
+| Diabetes duration | Diabetes recognized | No: duration and self-report are absent from the parent mapping | Condition discovery only; unsafe as a full variable representation |
+| Language-comprehension score | No | No: score and assessment context unresolved | Not currently supported by tested route |
+
+## Feasibility verdict
+
+Biolink is feasible as a **selective external discovery adapter**, not as a replacement for CBR's internal semantic metadata model. It provides useful normalization for some high-level clinical concepts, but coverage is uneven and clinically meaningful variable context is frequently lost.
+
+CBR should therefore:
+
+1. retain Athena IDs, SNOMED/LOINC/UCUM codes, qualifiers and collection metadata internally;
+2. expose a Biolink/TRAPI representation only when a concept and relationship can be translated defensibly;
+3. record normalization failure and qualifier loss explicitly;
+4. never interpret schema validity or Node Normalizer coverage as clinical validation;
+5. proceed to live Translator queries using the three successfully normalized concepts, while keeping unsupported variables as negative controls.
 
 ## Planned semantic review
 

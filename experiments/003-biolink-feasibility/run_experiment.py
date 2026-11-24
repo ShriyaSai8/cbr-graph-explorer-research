@@ -18,6 +18,8 @@ DEFAULT_INPUT = EXPERIMENT_DIR / "input" / "pulse_bp_lying_systolic_right_arm.js
 DEFAULT_OUTPUT = EXPERIMENT_DIR / "output" / "biolink_feasibility_report.json"
 TRANSLATOR_PREFIX_BY_ATHENA_VOCABULARY = {
     "SNOMED": "SNOMEDCT",
+    "LOINC": "LOINC",
+    "UCUM": "UCUM",
 }
 
 
@@ -210,7 +212,11 @@ def build_report(toolkit: Toolkit, input_data: dict[str, Any], schema: str | Non
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--input", type=Path, default=DEFAULT_INPUT)
+    parser.add_argument(
+        "--input",
+        type=Path,
+        help="Optional single fixture. By default all JSON fixtures in input/ are evaluated.",
+    )
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
     parser.add_argument(
         "--schema",
@@ -221,9 +227,19 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> None:
     args = parse_args()
-    input_data = json.loads(args.input.read_text(encoding="utf-8"))
     toolkit = Toolkit(args.schema) if args.schema else Toolkit()
-    report = build_report(toolkit, input_data, args.schema)
+    input_paths = [args.input] if args.input else sorted((EXPERIMENT_DIR / "input").glob("*.json"))
+    reports = []
+    for input_path in input_paths:
+        input_data = json.loads(input_path.read_text(encoding="utf-8"))
+        evaluated = build_report(toolkit, input_data, args.schema)
+        evaluated["input_fixture"] = input_path.name
+        reports.append(evaluated)
+    report = {
+        "experiment_id": "003",
+        "fixture_count": len(reports),
+        "reports": reports,
+    }
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     print(f"Wrote {args.output}")
