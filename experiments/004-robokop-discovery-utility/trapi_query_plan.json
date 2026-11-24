@@ -1,0 +1,82 @@
+[
+  {
+    "query_id": "sbp_correlated_disease",
+    "root_id": "EFO:0006335",
+    "root_category": "biolink:PhenotypicFeature",
+    "target_category": "biolink:Disease",
+    "predicate": "biolink:correlated_with",
+    "root_position": "subject"
+  },
+  {
+    "query_id": "sbp_correlated_phenotype",
+    "root_id": "EFO:0006335",
+    "root_category": "biolink:PhenotypicFeature",
+    "target_category": "biolink:PhenotypicFeature",
+    "predicate": "biolink:correlated_with",
+    "root_position": "subject"
+  },
+  {
+    "query_id": "bmi_correlated_disease",
+    "root_id": "EFO:0004340",
+    "root_category": "biolink:PhenotypicFeature",
+    "target_category": "biolink:Disease",
+    "predicate": "biolink:correlated_with",
+    "root_position": "subject"
+  },
+  {
+    "query_id": "bmi_correlated_phenotype",
+    "root_id": "EFO:0004340",
+    "root_category": "biolink:PhenotypicFeature",
+    "target_category": "biolink:PhenotypicFeature",
+    "predicate": "biolink:correlated_with",
+    "root_position": "subject"
+  },
+  {
+    "query_id": "diabetes_has_phenotype",
+    "root_id": "MONDO:0005015",
+    "root_category": "biolink:Disease",
+    "target_category": "biolink:PhenotypicFeature",
+    "predicate": "biolink:has_phenotype",
+    "root_position": "subject"
+  },
+  {
+    "query_id": "diabetes_correlated_phenotype",
+    "root_id": "MONDO:0005015",
+    "root_category": "biolink:Disease",
+    "target_category": "biolink:PhenotypicFeature",
+    "predicate": "biolink:correlated_with",
+    "root_position": "subject"
+  },
+  {
+    "query_id": "disease_has_sbp_phenotype",
+    "root_id": "EFO:0006335",
+    "root_category": "biolink:PhenotypicFeature",
+    "target_category": "biolink:Disease",
+    "predicate": "biolink:has_phenotype",
+    "root_position": "object"
+  },
+  {
+    "query_id": "disease_has_bmi_phenotype",
+    "root_id": "EFO:0004340",
+    "root_category": "biolink:PhenotypicFeature",
+    "target_category": "biolink:Disease",
+    "predicate": "biolink:has_phenotype",
+    "root_position": "object"
+  },
+  {
+    "query_id": "disease_correlated_with_sbp",
+    "root_id": "EFO:0006335",
+    "root_category": "biolink:PhenotypicFeature",
+    "target_category": "biolink:Disease",
+    "predicate": "biolink:correlated_with",
+    "root_position": "object"
+  },
+  {
+    "query_id": "disease_correlated_with_bmi",
+    "root_id": "EFO:0004340",
+    "root_category": "biolink:PhenotypicFeature",
+    "target_category": "biolink:Disease",
+    "predicate": "biolink:correlated_with",
+    "root_position": "object"
+  }
+]

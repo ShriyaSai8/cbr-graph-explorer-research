@@ -1,0 +1,44 @@
+[
+  {
+    "query_id": "systolic_blood_pressure",
+    "identifier": "EFO:0006335",
+    "label": "systolic blood pressure",
+    "expected_category": "biolink:PhenotypicFeature",
+    "control_type": "positive"
+  },
+  {
+    "query_id": "body_mass_index",
+    "identifier": "EFO:0004340",
+    "label": "body mass index",
+    "expected_category": "biolink:PhenotypicFeature",
+    "control_type": "positive"
+  },
+  {
+    "query_id": "diabetes_mellitus",
+    "identifier": "MONDO:0005015",
+    "label": "diabetes mellitus",
+    "expected_category": "biolink:Disease",
+    "control_type": "positive"
+  },
+  {
+    "query_id": "hba1c",
+    "identifier": "SNOMEDCT:3531000237106",
+    "label": "HbA1c percent in blood",
+    "expected_category": "biolink:PhenotypicFeature",
+    "control_type": "negative"
+  },
+  {
+    "query_id": "physical_activity",
+    "identifier": "SNOMEDCT:68130003",
+    "label": "physical activity",
+    "expected_category": "biolink:BehavioralFeature",
+    "control_type": "negative"
+  },
+  {
+    "query_id": "language_comprehension",
+    "identifier": "SNOMEDCT:46977006",
+    "label": "language comprehension",
+    "expected_category": "biolink:PhenotypicFeature",
+    "control_type": "negative"
+  }
+]
