@@ -5,6 +5,8 @@
 | [PhenDisco](phendisco.md) | 2014 | Metadata standardisation and study retrieval | Analysed | Baseline |
 | [Dug](dug.md) | 2022 | Ontology-expanded variable discovery | Analysed | Adapt |
 | [CMEO](cmeo.md) | 2025 | Metadata ontology and harmonisation assessment | Analysed; final disposition pending | Unresolved |
+| [psHarmonize](psharmonize.md) | 2024 | Reproducible pre-statistical cross-cohort harmonisation | Targeted initial review | Adapt workflow |
+| [SONAR](sonar.md) | 2025 | Semantic and distribution-based variable matching | Targeted initial review | Research comparator |
 | [Ontology-Based Interpretation of Keywords](ontology-keywords.md) | 2007 | Graph-based keyword interpretation | Partial/contextual | Method context |
 | [Biolink Model](../infrastructure/translator-ecosystem.md) | 2022 | Biomedical KG schema | Review planned | Unresolved |
 | NCATS Biomedical Data Translator | Current programme | Federated biomedical KG infrastructure | Review in progress | Unresolved |

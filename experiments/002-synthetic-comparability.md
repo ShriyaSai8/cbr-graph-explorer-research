@@ -68,7 +68,11 @@ Device or acquisition-method differences may introduce systematic bias. Metadata
 
 ## Main finding
 
-Metadata can identify compatibility conditions and required transformations. It cannot establish observed missingness, distributional comparability, participant overlap, device bias, or statistical poolability.
+Metadata can identify compatibility conditions and required transformations. The strongest useful output is a **pre-statistical compatibility screen**: the variables appear to represent the same or related constructs, subject to recorded transformations, qualifications, or expert review.
+
+Differences in participant age, recruitment, or observed distributions do not automatically make two variables semantically incompatible. Researchers can often model those cohort differences explicitly. Consequently, Experiment 002 should not attempt to reject harmonisation merely because cohorts have different distributions.
+
+Participant-level values or approved aggregate summaries remain useful later for transformation quality assurance—for example, detecting an incorrect unit conversion, invalid category code, impossible range, or unexpected missing-value treatment. That is distinct from using distributions as a universal gate for whether two variables may be jointly analysed.
 
 ## Boundary
 
@@ -76,11 +80,11 @@ Metadata can identify compatibility conditions and required transformations. It 
 Metadata-level question:
 Are these variables potentially compatible?
 
-Empirical question:
-Can their observed data be analysed together for this research purpose?
+Research-design question:
+How should the harmonised variables be used for this particular analysis?
 ```
 
-The second question requires participant-level data or approved aggregate evidence.
+The second question belongs to the researcher and may require participant-level data or approved aggregate evidence. It is not an automatic decision for the Graph Explorer.
 
 ## Proposed machine-readable output
 
@@ -98,8 +102,21 @@ Each pairwise assessment should report:
 
 - All incoming-cohort variables are synthetic.
 - The rule set has not yet been validated by clinicians or data harmonisation specialists.
-- Metadata cannot reveal actual missingness, distributions, outliers, participant overlap, correlations, or device effects.
+- Metadata cannot reveal actual missingness, outliers, participant overlap, correlations, transformation failures, or observed device effects.
 - “Potentially compatible” must not be displayed as “safe to pool”.
+
+## Literature context added 2026-11-26
+
+The 2024 `psHarmonize` paper describes a closely related stage as **pre-statistical data harmonisation**. Across sixteen dementia-risk cohorts, the authors defined common variables, recorded source-to-target mappings and transformations in a human-readable harmonisation sheet, and retained decision notes. Descriptive summaries were then used to check the result of transformations.
+
+This supports the structure of Experiment 002 but also sharpens its boundary:
+
+- semantic and procedural metadata establish candidate correspondence;
+- deterministic rules document conversions and category recoding;
+- human reviewers approve consequential choices;
+- data summaries validate execution rather than automatically determine conceptual equivalence.
+
+SONAR provides a contrasting approach: it uses both variable descriptions and participant-level distributions to predict variable matches. This is relevant as a future matching baseline, but it solves a different problem from the deterministic explanation contract tested here.
 
 ## Decision impact
 

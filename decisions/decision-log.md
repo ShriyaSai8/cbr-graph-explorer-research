@@ -9,6 +9,9 @@
 | 2026-11-23 | Do not adopt BFO, SIO, or CMEO wholesale yet | Active | Current experiments do not demonstrate sufficient incremental value |
 | 2026-11-24 | Review Biolink, TRAPI, ROBOKOP, and TranQL before finalizing discovery architecture | Active | Existing biomedical standards may prevent unnecessary reinvention |
 | 2026-11-24 | Separate metadata-level compatibility from empirical harmonisation | Active | Participant-level data are required for the strongest analytical claims |
+| 2026-11-26 | Treat Experiment 002 as pre-statistical compatibility screening, not a decision about statistical pooling | Active | Population and distribution differences are usually analysis-design considerations; metadata should instead expose construct, context, protocol, unit, coding, and transformation differences |
+| 2026-11-26 | Preserve a structured onboarding mapping for every incoming-cohort variable | Provisional | psHarmonize demonstrates the value of centrally recording source variables, target constructs, transformations, decisions, and provenance even if CBR does not adopt the R package itself |
+| 2026-11-26 | Maintain the existing research repository as the authoritative project trail | Active | Papers, experiments, artifacts, limitations, and changing decisions must remain reproducible and historically traceable |
 
 ## Decision states
 

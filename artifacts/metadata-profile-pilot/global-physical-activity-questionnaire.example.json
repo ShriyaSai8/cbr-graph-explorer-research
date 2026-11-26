@@ -1,0 +1,202 @@
+{
+  "profile_version": "0.1-pilot",
+  "record_type": "cbr_subgroup_metadata",
+  "subgroup": {
+    "label": "Global Physical Activity Questionnaire",
+    "instrument": "Clinical Assessment",
+    "description": "Self-reported physical-activity behaviours distinguished by setting, intensity, life stage, frequency and duration.",
+    "collection_model": "self_report_questionnaire",
+    "example_scope": "representative_subset",
+    "represented_variable_count": 3
+  },
+  "variables": [
+    {
+      "identity": {
+        "variable_id": "VAR622",
+        "local_concept_id": 2000000622,
+        "source_field": "gpaq0_early_life_1",
+        "source_mapping_local_code": 25,
+        "label": "GPAQ: any vigorous work activity, early life",
+        "description": "Self-reported engagement in vigorous physical activity at work during early life, assessed using the Global Physical Activity Questionnaire"
+      },
+      "value_representation": {
+        "datatype": "str",
+        "answer_set_id": "yes_no_na",
+        "permitted_values": ["yes", "no", "na"],
+        "unit": {"value": null, "status": "not_applicable"}
+      },
+      "clinical_semantics": {
+        "primary_concept": {
+          "label": "Physical activity",
+          "athena_concept_id": 4195380,
+          "vocabulary": "SNOMED",
+          "mapping_relation": "Maps To",
+          "relationship_concept_id": 44818977,
+          "status": "source_assertion"
+        },
+        "qualifiers": [
+          {
+            "role": "intensity",
+            "relation": "Has severity (SNOMED)",
+            "relationship_concept_id": 44818747,
+            "target": {"label": "Vigorously", "athena_concept_id": 4171868, "vocabulary": "SNOMED"},
+            "status": "source_assertion"
+          },
+          {
+            "role": "activity_setting",
+            "relation": "Has procedure context (SNOMED)",
+            "relationship_concept_id": 44818790,
+            "target": {"label": "Occupational", "athena_concept_id": 4338393, "vocabulary": "SNOMED"},
+            "status": "source_assertion"
+          },
+          {
+            "role": "life_stage",
+            "relation": "Has temporal context (SNOMED)",
+            "relationship_concept_id": 44818791,
+            "target": {"label": "Young adult", "athena_concept_id": 44804392, "vocabulary": "SNOMED"},
+            "status": "source_assertion"
+          }
+        ]
+      },
+      "collection_context": {
+        "respondent": "participant",
+        "collector": {"value": null, "status": "unknown"},
+        "recall_period": {"value": null, "status": "unknown"},
+        "instrument_name": "Global Physical Activity Questionnaire"
+      },
+      "provenance": [
+        {"assertion": "identity_and_value_representation", "source": "assets/codebook/v2/codebook.json"},
+        {"assertion": "permitted_values", "source": "assets/codebook/json/Codebook_Clinical.json"},
+        {"assertion": "clinical_semantics", "source": "assets/concept-mappings/Mappings_Clinical.json"}
+      ],
+      "review": {"status": "data_team_reviewed_mapping", "clinician_validated": false}
+    },
+    {
+      "identity": {
+        "variable_id": "VAR625",
+        "local_concept_id": 2000000625,
+        "source_field": "gpaq0_n_days_early_life_1",
+        "source_mapping_local_code": 28,
+        "label": "GPAQ: vigorous work activity, days per week, early life",
+        "description": "Self-reported frequency in days per week of vigorous physical activity at work during early life, assessed using the Global Physical Activity Questionnaire"
+      },
+      "value_representation": {
+        "datatype": "int",
+        "unit": {"label": "days/week", "athena_concept_id": 4044566, "vocabulary": "SNOMED", "status": "source_assertion"},
+        "validation": {"rule": "range", "minimum": 0, "maximum": 7}
+      },
+      "clinical_semantics": {
+        "primary_concept": {
+          "label": "Physical activity",
+          "athena_concept_id": 4195380,
+          "vocabulary": "SNOMED",
+          "mapping_relation": "Maps To",
+          "relationship_concept_id": 44818977,
+          "status": "source_assertion"
+        },
+        "qualifiers": [
+          {
+            "role": "frequency_unit",
+            "relation": "Has measurement method (SNOMED)",
+            "relationship_concept_id": 44818771,
+            "target": {"label": "days/week", "athena_concept_id": 4044566, "vocabulary": "SNOMED"},
+            "status": "source_assertion"
+          },
+          {
+            "role": "intensity",
+            "relation": "Has severity (SNOMED)",
+            "relationship_concept_id": 44818747,
+            "target": {"label": "Vigorously", "athena_concept_id": 4171868, "vocabulary": "SNOMED"},
+            "status": "source_assertion"
+          },
+          {
+            "role": "activity_setting",
+            "relation": "Has procedure context (SNOMED)",
+            "relationship_concept_id": 44818790,
+            "target": {"label": "Occupational", "athena_concept_id": 4338393, "vocabulary": "SNOMED"},
+            "status": "source_assertion"
+          },
+          {
+            "role": "life_stage",
+            "relation": "Has temporal context (SNOMED)",
+            "relationship_concept_id": 44818791,
+            "target": {"label": "Young adult", "athena_concept_id": 44804392, "vocabulary": "SNOMED"},
+            "status": "source_assertion"
+          }
+        ]
+      },
+      "collection_context": {
+        "respondent": "participant",
+        "collector": {"value": null, "status": "unknown"},
+        "recall_period": {"value": null, "status": "unknown"},
+        "instrument_name": "Global Physical Activity Questionnaire"
+      },
+      "provenance": [
+        {"assertion": "identity_and_value_representation", "source": "assets/codebook/v2/codebook.json"},
+        {"assertion": "validation_rule", "source": "assets/codebook/json/Codebook_Clinical.json"},
+        {"assertion": "clinical_semantics", "source": "assets/concept-mappings/Mappings_Clinical.json"}
+      ],
+      "review": {"status": "data_team_reviewed_mapping", "clinician_validated": false}
+    },
+    {
+      "identity": {
+        "variable_id": "VAR1408",
+        "local_concept_id": 2000001408,
+        "source_field": "gpaq4_work_vigorous_intensity",
+        "source_mapping_local_code": 89,
+        "label": "GPAQ work: any vigorous-intensity activity",
+        "description": "Self-reported engagement in vigorous physical activity at work, assessed using the Global Physical Activity Questionnaire"
+      },
+      "value_representation": {
+        "datatype": "str",
+        "answer_set_id": "yes_no",
+        "permitted_values": ["yes", "no"],
+        "unit": {"value": null, "status": "not_applicable"}
+      },
+      "clinical_semantics": {
+        "primary_concept": {
+          "label": "Physical activity",
+          "athena_concept_id": 4195380,
+          "vocabulary": "SNOMED",
+          "mapping_relation": "Maps To",
+          "relationship_concept_id": 44818977,
+          "status": "source_assertion"
+        },
+        "qualifiers": [
+          {
+            "role": "intensity",
+            "relation": "Has severity (SNOMED)",
+            "relationship_concept_id": 44818747,
+            "target": {"label": "Vigorously", "athena_concept_id": 4171868, "vocabulary": "SNOMED"},
+            "status": "source_assertion"
+          },
+          {
+            "role": "activity_setting",
+            "relation": "Has procedure context (SNOMED)",
+            "relationship_concept_id": 44818790,
+            "target": {"label": "Occupational", "athena_concept_id": 4338393, "vocabulary": "SNOMED"},
+            "status": "source_assertion"
+          }
+        ]
+      },
+      "collection_context": {
+        "respondent": "participant",
+        "collector": {"value": null, "status": "unknown"},
+        "recall_period": {"value": null, "status": "unknown"},
+        "instrument_name": "Global Physical Activity Questionnaire"
+      },
+      "provenance": [
+        {"assertion": "identity_and_value_representation", "source": "assets/codebook/v2/codebook.json"},
+        {"assertion": "clinical_semantics", "source": "assets/concept-mappings/Mappings_Clinical.json"}
+      ],
+      "review": {"status": "data_team_reviewed_mapping", "clinician_validated": false}
+    }
+  ],
+  "subgroup_summary": {
+    "status": "derived_summary",
+    "primary_constructs_represented": ["Physical activity"],
+    "context_dimensions_represented": ["intensity", "activity setting", "life stage", "frequency"],
+    "important_unknowns": ["recall period", "administration mode", "collector", "questionnaire version"],
+    "analytical_compatibility_claim": "not_assessed"
+  }
+}

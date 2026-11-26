@@ -1,0 +1,173 @@
+{
+  "profile_version": "0.1-pilot",
+  "record_type": "cbr_subgroup_metadata",
+  "subgroup": {
+    "label": "Blood Pressure Measurement",
+    "instrument": "Clinical Assessment",
+    "description": "Clinician-collected cardiovascular measurements recorded during the Blood Pressure Measurement examination.",
+    "collection_model": "clinician_measurement",
+    "example_scope": "representative_subset",
+    "represented_variable_count": 3
+  },
+  "variables": [
+    {
+      "identity": {
+        "variable_id": "VAR489",
+        "local_concept_id": 2000000489,
+        "source_field": "pulse_bp_lying_systolic_right_arm",
+        "source_mapping_local_code": 200000000003,
+        "label": "Systolic BP, lying, right arm",
+        "description": "Clinician-measured systolic blood pressure in the right arm in the lying position, assessed during the Blood Pressure Measurement examination"
+      },
+      "value_representation": {
+        "datatype": "float",
+        "unit": {"value": null, "status": "unknown"},
+        "validation": {"rule": "range", "minimum": 50, "maximum": 300}
+      },
+      "clinical_semantics": {
+        "primary_concept": {
+          "label": "Systolic blood pressure",
+          "athena_concept_id": 4152194,
+          "vocabulary": "SNOMED",
+          "mapping_relation": "Maps To",
+          "relationship_concept_id": 44818977,
+          "status": "source_assertion"
+        },
+        "qualifiers": [
+          {
+            "role": "body_position",
+            "relation": "Has measurement method (SNOMED)",
+            "relationship_concept_id": 44818771,
+            "target": {"label": "Supine decubitus", "athena_concept_id": 4128771, "vocabulary": "SNOMED"},
+            "status": "source_assertion"
+          },
+          {
+            "role": "anatomical_site",
+            "relation": "Has finding site (SNOMED)",
+            "relationship_concept_id": 44818762,
+            "target": {"label": "Right upper arm structure", "athena_concept_id": 4274743, "vocabulary": "SNOMED"},
+            "status": "source_assertion"
+          }
+        ]
+      },
+      "collection_context": {
+        "respondent": "participant",
+        "collector": "clinician",
+        "device": {"value": null, "status": "unknown"},
+        "number_of_readings": {"value": null, "status": "unknown"},
+        "aggregation_rule": {"value": null, "status": "unknown"}
+      },
+      "provenance": [
+        {"assertion": "identity_and_value_representation", "source": "assets/codebook/v2/codebook.json"},
+        {"assertion": "validation_rule", "source": "assets/codebook/json/Codebook_Clinical.json"},
+        {"assertion": "clinical_semantics", "source": "assets/concept-mappings/Mappings_Clinical.json"}
+      ],
+      "review": {"status": "data_team_reviewed_mapping", "clinician_validated": false}
+    },
+    {
+      "identity": {
+        "variable_id": "VAR497",
+        "local_concept_id": 2000000497,
+        "source_field": "pulse_bp_lying_pulse",
+        "source_mapping_local_code": 200000000011,
+        "label": "Pulse rate, lying",
+        "description": "Clinician-measured pulse rate at the right wrist in the lying position, calculated by counting for 30 seconds and multiplying by two, assessed during the Blood Pressure Measurement examination"
+      },
+      "value_representation": {
+        "datatype": "float",
+        "unit": {"value": null, "status": "unknown"},
+        "validation": {"rule": "range", "minimum": 30, "maximum": 200}
+      },
+      "clinical_semantics": {
+        "primary_concept": {
+          "label": "Pulse rate",
+          "athena_concept_id": 4301868,
+          "vocabulary": "SNOMED",
+          "mapping_relation": "Maps To",
+          "relationship_concept_id": 44818977,
+          "status": "source_assertion"
+        },
+        "qualifiers": [
+          {
+            "role": "body_position",
+            "relation": "Has measurement method (SNOMED)",
+            "relationship_concept_id": 44818771,
+            "target": {"label": "Supine decubitus", "athena_concept_id": 4128771, "vocabulary": "SNOMED"},
+            "status": "source_assertion"
+          },
+          {
+            "role": "laterality",
+            "relation": "Has laterality (SNOMED)",
+            "relationship_concept_id": 44818752,
+            "target": {"label": "Right", "athena_concept_id": 4080761, "vocabulary": "SNOMED"},
+            "status": "source_assertion"
+          }
+        ]
+      },
+      "collection_context": {
+        "respondent": "participant",
+        "collector": "clinician",
+        "method_note": "Counted for 30 seconds and multiplied by two",
+        "device": {"value": null, "status": "unknown"}
+      },
+      "provenance": [
+        {"assertion": "identity_and_value_representation", "source": "assets/codebook/v2/codebook.json"},
+        {"assertion": "validation_rule", "source": "assets/codebook/json/Codebook_Clinical.json"},
+        {"assertion": "clinical_semantics", "source": "assets/concept-mappings/Mappings_Clinical.json"}
+      ],
+      "review": {"status": "data_team_reviewed_mapping", "clinician_validated": false}
+    },
+    {
+      "identity": {
+        "variable_id": "VAR507",
+        "local_concept_id": 2000000507,
+        "source_field": "abi_abi_right_side",
+        "source_mapping_local_code": 200000000021,
+        "label": "Ankle brachial index, right side",
+        "description": "Clinician-measured ankle brachial pressure index on the right side, reflecting the ratio of ankle to brachial systolic blood pressure, assessed during the Blood Pressure Measurement examination"
+      },
+      "value_representation": {
+        "datatype": "float",
+        "unit": {"value": "ratio", "status": "derived_summary"},
+        "validation": {"rule": null, "status": "unknown"}
+      },
+      "clinical_semantics": {
+        "primary_concept": {
+          "label": "Ankle brachial pressure index",
+          "athena_concept_id": 40489833,
+          "vocabulary": "SNOMED",
+          "mapping_relation": "Maps To",
+          "relationship_concept_id": 44818977,
+          "status": "source_assertion"
+        },
+        "qualifiers": [
+          {
+            "role": "laterality",
+            "relation": "Has laterality (SNOMED)",
+            "relationship_concept_id": 44818752,
+            "target": {"label": "Right", "athena_concept_id": 4080761, "vocabulary": "SNOMED"},
+            "status": "source_assertion"
+          }
+        ]
+      },
+      "collection_context": {
+        "respondent": "participant",
+        "collector": "clinician",
+        "derivation": "Ratio of ankle to brachial systolic blood pressure",
+        "calculation_protocol": {"value": null, "status": "unknown"}
+      },
+      "provenance": [
+        {"assertion": "identity_and_value_representation", "source": "assets/codebook/v2/codebook.json"},
+        {"assertion": "clinical_semantics", "source": "assets/concept-mappings/Mappings_Clinical.json"}
+      ],
+      "review": {"status": "data_team_reviewed_mapping", "clinician_validated": false}
+    }
+  ],
+  "subgroup_summary": {
+    "status": "derived_summary",
+    "primary_constructs_represented": ["Systolic blood pressure", "Pulse rate", "Ankle brachial pressure index"],
+    "context_dimensions_represented": ["body position", "anatomical site", "laterality", "measurement method"],
+    "important_unknowns": ["recorded units", "device", "repeat-measurement protocol", "aggregation rule"],
+    "analytical_compatibility_claim": "not_assessed"
+  }
+}
