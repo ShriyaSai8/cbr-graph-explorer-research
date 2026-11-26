@@ -1,0 +1,93 @@
+{
+  "benchmark_version": "0.1",
+  "adjudication_status": "researcher_curated_not_clinician_validated",
+  "records": [
+    {
+      "case_id": "subgroup:bbc:1",
+      "pmid": "40826125",
+      "source_type": "systematic_review_and_meta_analysis",
+      "population": "Adults; eight randomized controlled trials; 573 participants",
+      "region": "Multiple/unspecified in abstract",
+      "relationship": "MEASURE_OF_DOMAIN_STATE",
+      "polarity": "support",
+      "scope": "variable_level",
+      "supported_variables": ["Glucose Fasting", "HbA1c- Glycated Haemoglobin"],
+      "exact_passage": "This study attempted to investigate and assess the effects of fasting on cardiometabolic risk factors in adults.",
+      "context_passage": "Findings revealed that fasting could significantly decreased fasting blood glucose (FBS) (WMD = -3.34; 95% CI: -6.24, -0.45, P\u2009=\u20090.024), HbA1c (WMD = -0.08; 95% CI: -0.13, -0.02; P\u2009=\u20090.005), and HOMA-IR (WMD= -0.60; 95% CI: -0.91, -0.28; P\u2009<\u20090.001) in adults.",
+      "judgement": "Supports fasting glucose and HbA1c as cardiometabolic outcome measures in this intervention literature; does not by itself cover eAG, fasting insulin, or C-peptide.",
+      "caveats": ["Intervention-specific evidence", "Does not justify whole-subgroup membership", "Population geography is not explicit in the abstract"]
+    },
+    {
+      "case_id": "subgroup:clinical:3",
+      "pmid": "32020062",
+      "source_type": "clinical_consensus_statement",
+      "population": "Adults with overweight or obesity; evidence synthesis and clinical recommendations",
+      "region": "International working group",
+      "relationship": "RISK_INDICATOR",
+      "polarity": "support",
+      "scope": "variable_level",
+      "supported_variables": ["Waist circumference"],
+      "exact_passage": "We argue that BMI alone is not sufficient to properly assess or manage the cardiometabolic risk associated with increased adiposity in adults and provide a thorough review of the evidence that will empower health practitioners and professional societies to routinely include waist circumference in the evaluation and management of patients with overweight or obesity.",
+      "judgement": "Strong practitioner-facing support for waist circumference as a cardiometabolic risk indicator.",
+      "caveats": ["Applies specifically to waist circumference", "Thresholds require refinement across age, sex, and ethnicity"]
+    },
+    {
+      "case_id": "subgroup:clinical:3",
+      "pmid": "42706700",
+      "source_type": "cross_sectional_study",
+      "population": "2,412 Korean adults aged 40-64 years",
+      "region": "South Korea",
+      "relationship": "RISK_INDICATOR",
+      "polarity": "support",
+      "scope": "variable_family",
+      "supported_variables": ["Standing height", "Waist circumference"],
+      "exact_passage": "All adiposity indicators were significantly associated with elevated CMR.",
+      "context_passage": "Although differences in discriminatory ability were modest, WHtR may provide a practical, low-cost complementary measure for cardiometabolic risk assessment among Korean adults.",
+      "judgement": "Supports waist circumference and a derived waist-to-height measure, but not every physical-examination measurement.",
+      "caveats": ["Cross-sectional", "Korean population", "Standing height contributes only as part of a derived ratio", "No automatic whole-subgroup propagation"]
+    },
+    {
+      "case_id": "subgroup:clinical:3",
+      "pmid": "35525679",
+      "source_type": "observational_population_study",
+      "population": "53,390 Health Survey for England participants, 2008-2018",
+      "region": "England",
+      "relationship": "RISK_INDICATOR",
+      "polarity": "support_with_qualification",
+      "scope": "variable_family",
+      "supported_variables": ["Waist circumference", "Standing height"],
+      "exact_passage": "Waist-circumference indices were superior to BMI when explaining/predicting our CMR factors, before and after controlling for age, sex and ethnicity.",
+      "judgement": "Supports waist-based indices while showing that choice of index depends on the outcome; this is not generic support for all anthropometry.",
+      "caveats": ["Population from England", "No single waist index was consistently superior", "Height is relevant through derived indices"]
+    },
+    {
+      "case_id": "subgroup:clinical:12",
+      "pmid": "42220241",
+      "source_type": "scientific_statement_for_clinicians",
+      "population": "Patients with overweight or obesity; evidence synthesis for clinicians and health professionals",
+      "region": "American Heart Association statement",
+      "relationship": "BEHAVIOURAL_DETERMINANT",
+      "secondary_relationship": "INTERVENTION_TARGET",
+      "polarity": "support",
+      "scope": "variable_family",
+      "supported_variables": ["Physical activity", "Moderate physical activity", "Vigorous physical activity"],
+      "exact_passage": "Independently of weight loss, physical activity and exercise programs improve major cardiometabolic risk factors, including hypertension, insulin resistance, and dyslipidemia, which are highly prevalent in patients with overweight or obesity.",
+      "judgement": "Strong practitioner-facing evidence for physical activity as a modifiable determinant/intervention route for cardiometabolic health.",
+      "caveats": ["Statement is framed around obesity treatment", "Does not establish that every GPAQ item has equal relevance"]
+    },
+    {
+      "case_id": "subgroup:clinical:12",
+      "pmid": "33054341",
+      "source_type": "overview_of_systematic_reviews",
+      "population": "Community-dwelling adults aged 18 years and older",
+      "region": "Multiple/unspecified in abstract",
+      "relationship": "BEHAVIOURAL_DETERMINANT",
+      "polarity": "support_with_low_certainty",
+      "scope": "variable_level",
+      "supported_variables": ["Sedentary behaviour"],
+      "exact_passage": "Reducing or breaking up sedentary behaviour may benefit body composition and markers of cardiometabolic risk.",
+      "judgement": "Supports sedentary behaviour as a candidate cardiometabolic relationship, but the certainty must be shown rather than hidden.",
+      "caveats": ["Certainty of evidence was low to very low", "Association and intervention evidence should not be conflated"]
+    }
+  ]
+}

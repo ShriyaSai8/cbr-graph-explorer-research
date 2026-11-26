@@ -1,0 +1,1049 @@
+{
+  "experiment": "005-literature-proposal-route",
+  "domain_id": "cardiometabolic_health",
+  "model": "qwen3.8:27b",
+  "cases": [
+    {
+      "subgroup_id": "subgroup:bbc:1",
+      "artifact": {
+        "schema_version": "0.1.0",
+        "status": "VALIDATED",
+        "subgroup_id": "subgroup:bbc:1",
+        "domain_id": "cardiometabolic_health",
+        "question": "Does published literature support a clinically meaningful relationship between the CBR subgroup 'Glucose Profile' and the predefined domain 'Cardiometabolic Health', and is that relationship direct, indirect, or contextual?",
+        "queries": [
+          "\"Glucose Profile\"[Title/Abstract] AND (\"cardiometabolic\"[Title/Abstract] OR \"cardiovascular\"[Title/Abstract] OR \"blood pressure\"[Title/Abstract] OR \"hypertension\"[Title/Abstract] OR \"glucose\"[Title/Abstract] OR \"diabetes\"[Title/Abstract] OR \"lipid\"[Title/Abstract] OR \"metabolic risk\"[Title/Abstract])",
+          "(\"C-Peptide - Fasting\"[Title/Abstract] OR \"Estimated Average Glucose eAG\"[Title/Abstract] OR \"Glucose Fasting\"[Title/Abstract] OR \"HbA1c- Glycated Haemoglobin\"[Title/Abstract] OR \"Insulin - Fasting\"[Title/Abstract]) AND (\"cardiometabolic\"[Title/Abstract] OR \"cardiovascular\"[Title/Abstract] OR \"blood pressure\"[Title/Abstract] OR \"hypertension\"[Title/Abstract] OR \"glucose\"[Title/Abstract] OR \"diabetes\"[Title/Abstract] OR \"lipid\"[Title/Abstract] OR \"metabolic risk\"[Title/Abstract])"
+        ],
+        "search_audit": [
+          {
+            "query": "\"Glucose Profile\"[Title/Abstract] AND (\"cardiometabolic\"[Title/Abstract] OR \"cardiovascular\"[Title/Abstract] OR \"blood pressure\"[Title/Abstract] OR \"hypertension\"[Title/Abstract] OR \"glucose\"[Title/Abstract] OR \"diabetes\"[Title/Abstract] OR \"lipid\"[Title/Abstract] OR \"metabolic risk\"[Title/Abstract])",
+            "returned_pmids": [
+              "33496979",
+              "42394455",
+              "36237192",
+              "35960941",
+              "38811015",
+              "34845158",
+              "33252264",
+              "33257275",
+              "34184589",
+              "39353661"
+            ]
+          },
+          {
+            "query": "(\"C-Peptide - Fasting\"[Title/Abstract] OR \"Estimated Average Glucose eAG\"[Title/Abstract] OR \"Glucose Fasting\"[Title/Abstract] OR \"HbA1c- Glycated Haemoglobin\"[Title/Abstract] OR \"Insulin - Fasting\"[Title/Abstract]) AND (\"cardiometabolic\"[Title/Abstract] OR \"cardiovascular\"[Title/Abstract] OR \"blood pressure\"[Title/Abstract] OR \"hypertension\"[Title/Abstract] OR \"glucose\"[Title/Abstract] OR \"diabetes\"[Title/Abstract] OR \"lipid\"[Title/Abstract] OR \"metabolic risk\"[Title/Abstract])",
+            "returned_pmids": [
+              "37101032",
+              "18540046",
+              "32553578",
+              "32304359",
+              "32685637",
+              "41010515",
+              "37866697",
+              "36588716",
+              "28130659",
+              "40943306"
+            ]
+          },
+          {
+            "source": "Europe PMC",
+            "query": "TITLE_ABS:\"Glucose Profile\" AND (TITLE_ABS:\"cardiometabolic\" OR TITLE_ABS:\"cardiovascular\" OR TITLE_ABS:\"blood pressure\" OR TITLE_ABS:\"hypertension\" OR TITLE_ABS:\"glucose\" OR TITLE_ABS:\"diabetes\" OR TITLE_ABS:\"lipid\" OR TITLE_ABS:\"metabolic risk\")",
+            "returned_count": 10
+          },
+          {
+            "source": "Europe PMC",
+            "query": "(TITLE_ABS:\"C-Peptide - Fasting\" OR TITLE_ABS:\"Estimated Average Glucose eAG\" OR TITLE_ABS:\"Glucose Fasting\" OR TITLE_ABS:\"HbA1c- Glycated Haemoglobin\" OR TITLE_ABS:\"Insulin - Fasting\") AND (TITLE_ABS:\"cardiometabolic\" OR TITLE_ABS:\"cardiovascular\" OR TITLE_ABS:\"blood pressure\" OR TITLE_ABS:\"hypertension\" OR TITLE_ABS:\"glucose\" OR TITLE_ABS:\"diabetes\" OR TITLE_ABS:\"lipid\" OR TITLE_ABS:\"metabolic risk\")",
+            "returned_count": 10
+          }
+        ],
+        "retrieved_records": [
+          {
+            "record_id": "PMID:33496979",
+            "source_databases": [
+              "PubMed"
+            ],
+            "pmid": "33496979",
+            "pmcid": null,
+            "doi": null,
+            "title": "Continuous glucose monitoring: A review of the evidence in type 1 and 2 diabetes mellitus.",
+            "abstract": "CONTEXT AND AIM: Continuous glucose monitoring (CGM) is becoming widely accepted as an adjunct to diabetes management. Compared to standard care, CGM can provide detailed information about glycaemic variability in an internationally standardised ambulatory glucose profile, enabling more informed user and clinician decision making. We aimed to review the evidence, user experience and cost-effectiveness of CGM.\nMETHODS: A literature search was conducted by combining subject headings 'CGM' and 'flash glucose monitoring', with key words 'type 1 diabetes' and 'type 2 diabetes', limited to '1999 to current'. Further evidence was obtained from relevant references of retrieved articles.\nRESULTS: There is a strong evidence for CGM use in people with type 1 diabetes, with benefits of reduced glycated haemoglobin and hypoglycaemia, and increased time in range. While the evidence for CGM use in type 2 diabetes is less robust, similar benefits have been demonstrated. CGM can improve diabetes-related satisfaction in people with diabetes (PWD) and parents of children with diabetes, as well as the clinician experience. However, CGM does have limitations including cost, accuracy and perceived inconvenience. Cost-effectiveness analyses have indicated that CGM is a cost-effective adjunct to type 1 diabetes management that is associated with reduced diabetes-related complications and hospitalisation.\nCONCLUSIONS: Continuous glucose monitoring is revolutionising diabetes management. It is a cost-effective adjunct to diabetes management that has the potential to improve glycaemic outcomes and quality of life in PWD, especially type 1 diabetes.",
+            "journal": "Diabetic medicine : a journal of the British Diabetic Association",
+            "publication_types": [
+              "Historical Article",
+              "Journal Article",
+              "Review"
+            ],
+            "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/33496979/",
+            "is_preprint": false
+          },
+          {
+            "record_id": "PMID:42394455",
+            "source_databases": [
+              "Europe PMC",
+              "PubMed"
+            ],
+            "pmid": "42394455",
+            "pmcid": null,
+            "doi": "10.61409/v09250780",
+            "title": "[Glucocorticoid-induced diabetes].",
+            "abstract": "Glucocorticoid-induced diabetes (GID) is a frequent and serious side effect of glucocorticoid treatment. Its distinct glucose profile - characterised by afternoon/evening postprandial hyperglycemia and often normal fasting blood sugar - necessitates a tailored treatment approach. Effective management requires proactive risk stratification, targeted screening, and early intervention to mitigate serious complications like increased mortality, cardiovascular events, and infections, as argued in this review.",
+            "journal": "Ugeskrift for laeger",
+            "publication_types": [
+              "English Abstract",
+              "Journal Article",
+              "Review"
+            ],
+            "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42394455/",
+            "is_preprint": false,
+            "europe_pmc_url": "https://europepmc.org/article/MED/42394455"
+          },
+          {
+            "record_id": "PMID:36237192",
+            "source_databases": [
+              "PubMed"
+            ],
+            "pmid": "36237192",
+            "pmcid": null,
+            "doi": null,
+            "title": "Metabolic effects of prolactin.",
+            "abstract": "Over the last years, the metabolic role of PRL has emerged. PRL excess is known to promote weight gain, obesity, metabolic syndrome, and impairment in gluco-insulinemic and lipid profiles, likely due to the suppression of physiologic dopaminergic tone. Prolactin receptors and dopamine receptors type 2 have been demonstrated to be expressed on both human pancreatic β- cell and adipocytes, supporting a key role of prolactin and dopamine in peripheral metabolic regulation. Medical treatment with the dopamine agonists bromocriptine and cabergoline has been demonstrated to decrease the prevalence of metabolic syndrome and obesity, and significantly improve gluco-insulinemic and lipid profiles. In hyperprolactinemic men with concomitant hypogonadism, correction of hyperprolactinaemia and testosterone replacement has been proven to restore metabolic impairment. In turn, low prolactin levels have also been demonstrated to exert a detrimental effect on weight gain, glucose and lipid metabolism, thus leading to an increased prevalence of metabolic syndrome. Therefore, PRL values ranging from 25 to 100 mg/L, in absence of other recognizable pathological causes, have been proposed to represent a physiological response to the request for an increase in metabolic activity, and nowadays classify the so-called HomeoFIT- PRL as a promoter of metabolic homeostasis. The current review focuses mainly on the effects of hyperprolactinemia and its control by medical treatment with DAs on the modulation of food intake, body weight, gluco-insulinemic and lipid profile. Furthermore, it provides the latest knowledge about the metabolic impact of hypoprolactinemia.",
+            "journal": "Frontiers in endocrinology",
+            "publication_types": [
+              "Journal Article",
+              "Review"
+            ],
+            "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/36237192/",
+            "is_preprint": false
+          },
+          {
+            "record_id": "PMID:35960941",
+            "source_databases": [
+              "PubMed"
+            ],
+            "pmid": "35960941",
+            "pmcid": null,
+            "doi": null,
+            "title": "Common Questions on Continuous Glucose Monitoring in Primary Care.",
+            "abstract": "Identify patients who are good candidates for a continuous glucose monitor (CGM) vs fingerstick self-monitoring of blood glucose (SMBG) Discuss the information provided by CGM systems Generate and interpret patient CGM data using the ambulatory glucose profile (AGP) to assess time targets established by the International Consensus on Time in Range Modify the treatment plan based on CGM data to improve patient outcomes.",
+            "journal": "The Journal of family practice",
+            "publication_types": [
+              "Journal Article"
+            ],
+            "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35960941/",
+            "is_preprint": false
+          },
+          {
+            "record_id": "PMID:38811015",
+            "source_databases": [
+              "PubMed"
+            ],
+            "pmid": "38811015",
+            "pmcid": null,
+            "doi": null,
+            "title": "Photoperiod-Dependent Effects on Blood Biochemical Markers of Phenolic-Enriched Fruit Extracts.",
+            "abstract": "Fruits are rich in bioactive compounds, such as (poly)phenols, and their intake is associated with health benefits, although recent animal studies have suggested that the photoperiod of consumption influences their properties. Fruit loss and waste are critical issues that can be reduced by obtaining functional fruit extracts. Therefore, the aim of this study was to obtain phenolic-enriched extracts from eight seasonal fruits that can modulate blood biochemical parameters and to investigate whether their effects depend on the photoperiod of consumption. Eight ethanol-based extracts were obtained and characterized, and their effects were studied in F344 rats exposed to short (6 h light, L6) and long (18 h light) photoperiods. Cherry and apricot extracts decreased blood triacylglyceride levels only when consumed under the L6 photoperiod. Pomegranate, grape, and orange extracts reduced cholesterol and fasting glucose levels during the L6 photoperiod; however, plum extract reduced fasting glucose levels only during the L18 photoperiod. The results showed the importance of photoperiod consumption in the effectiveness of phenolic-enriched fruit extracts and promising evidence regarding the use of some of the developed fruit extracts as potential functional ingredients for the management of several blood biomarkers.",
+            "journal": "Journal of agricultural and food chemistry",
+            "publication_types": [
+              "Journal Article"
+            ],
+            "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38811015/",
+            "is_preprint": false
+          },
+          {
+            "record_id": "PMID:42774048",
+            "source_databases": [
+              "Europe PMC"
+            ],
+            "pmid": "42774048",
+            "pmcid": "PMC13523782",
+            "doi": "10.33620/fc.2173-9218.2026.30",
+            "title": "Interpretation of the ambulatory glucose profile in diabetes: practical application in community pharmacy.",
+            "abstract": "<h4>Introduction</h4>The ambulatory glucose profile summarizes continuous glucose monitoring data and complements glycated hemoglobin by providing metrics of exposure, variability, and time spent in different glucose ranges.<h4>Objective</h4>To review the key elements of the ambulatory glucose profile and propose a practical interpretation sequence applicable to community pharmacy.<h4>Material and methods</h4>A targeted narrative review of PubMed/MEDLINE-indexed literature and scientific society recommendations was performed and complemented with official Spanish guidance, with the search updated through August 2026. Priority was given to consensus statements, clinical guidelines, validation studies of glucose metrics, and literature on pharmacist-led continuous glucose monitoring services.<h4>Results</h4>Interpretation should begin by assessing data sufficiency, then prioritize time below range, evaluate time in range and time above range, review the glucose management indicator and coefficient of variation, and identify reproducible time-of-day patterns. Four anonymized real-world clinical profiles are presented for educational purposes together with a proposed community-pharmacy workflow.<h4>Conclusions</h4>A structured review of the ambulatory glucose profile may support patient education, detection of glycemic-control problems, and interprofessional coordination without replacing clinical assessment or medication changes by the appropriate prescriber.",
+            "journal": "",
+            "publication_types": [
+              "review-article",
+              "Review",
+              "Journal Article"
+            ],
+            "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42774048/",
+            "europe_pmc_url": "https://europepmc.org/article/MED/42774048",
+            "is_preprint": false
+          },
+          {
+            "record_id": "DOI:10.64898/2026.10.27.26366633",
+            "source_databases": [
+              "Europe PMC"
+            ],
+            "pmid": null,
+            "pmcid": null,
+            "doi": "10.64898/2026.10.27.26366633",
+            "title": "Disruption of Anticipatory Insulin Secretion in Patients with Hyperglycemia and Obesity",
+            "abstract": "Pancreatic beta cells integrate numerous signals in addition to glucose to control insulin secretion rate (ISR). Anticipatory insulin secretion, in which insulin is secreted according to future glucose levels through cephalic and hormonal cues can be effective in minimizing glycemic excursions. We show that in healthy individuals, ISR profile was best correlated with the future blood glucose profile (6±1 minutes) throughout the postprandial period, demonstrating anticipatory insulin secretion. The glucagon-like peptide-1 (GLP-1) profile was shifted by 9±3 minutes compared to the blood glucose profile, providing beta cells with information on future glucose levels via a feed forward mechanism. Obesity and pre-diabetes were associated with disruption of anticipatory insulin secretion: The GLP-1 and ISR profiles declined prematurely, contributing to prolonged post-prandial hyperglycemia. Agonism of the GLP-1 Receptor by semaglutide increased ISR and curbed hyperglycemia. However, semaglutide treatment abolished the anticipatory insulin secretion altogether: ISR and glucose profiles overlapped, resulting in a delay between insulin and glucose levels which was associated with higher post-prandial glycemic undershoots. Our data reveal that dysglycaemia disrupts the fine-tuned anticipatory insulin secretion, contributing to glycemic excursions in obesity, prediabetes and type 2 diabetes.",
+            "journal": "",
+            "publication_types": [
+              "Preprint"
+            ],
+            "pubmed_url": null,
+            "europe_pmc_url": "https://europepmc.org/article/PPR/PPR1354213",
+            "is_preprint": true
+          },
+          {
+            "record_id": "PMID:42258635",
+            "source_databases": [
+              "Europe PMC"
+            ],
+            "pmid": "42258635",
+            "pmcid": "PMC13671772",
+            "doi": "10.1210/clinem/dgag224",
+            "title": "Classification of glucose profile in Japanese patients with type 1 diabetes and its association with complications.",
+            "abstract": "<h4>Context</h4>The importance of utilizing continuous glucose monitoring (CGM) to optimize glycemic profiles and thereby prevent the onset of diabetic complications in patients with type 1 diabetes has been increasingly recognized. Nevertheless, studies evaluating the risk of diabetic complications in patients with type 1 diabetes through machine learning approaches based on CGM data remain limited.<h4>Objective</h4>To classify the glycemic profiles of Japanese patients with type 1 diabetes using a data-driven cluster analysis based on CGM and clarify the association between these clusters and diabetic complications.<h4>Methods</h4>In this cross-sectional study, a cluster analysis using glycemic metrics from CGM of 153 Japanese patients with type 1 diabetes was performed. Logistic regression analysis adjusted for age, sex, and duration of diabetes was performed to compare the risk of diabetic complications by cluster.<h4>Results</h4>The cluster analysis identified four clusters. Cluster 1 (n = 53) exhibited an optimal glycemic profile. Cluster 2 (n = 46) demonstrated an extended duration of hyperglycemia and a higher risk of elevated brachial-ankle pulse wave velocity than Cluster 1. Cluster 3 (n = 39) demonstrated an extended duration of hypoglycemia and a higher risk of severe hypoglycemia than Cluster 1. Cluster 4 (n = 15) demonstrated large glycemic variability associated with hyperglycemia and hypoglycemia. Cluster 4 had higher risks of polyneuropathy, elevated brachial-ankle pulse wave velocity, and higher cardiovascular disease risk scores than Cluster 1.<h4>Conclusion</h4>High-risk diabetic complications were identified for each cluster classified by glycemic profile.",
+            "journal": "",
+            "publication_types": [
+              "research-article",
+              "Journal Article"
+            ],
+            "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42258635/",
+            "europe_pmc_url": "https://europepmc.org/article/MED/42258635",
+            "is_preprint": false
+          }
+        ],
+        "supporting_evidence": [
+          {
+            "evidence_ref": "RESEARCH_RECORD:PMID:33496979",
+            "record_id": "PMID:33496979",
+            "relevance": "DIRECT",
+            "claim_polarity": "SUPPORTS_RELATIONSHIP",
+            "supported_variable_ids": [
+              "variable:bbc:HbA1c- Glycated Haemoglobin",
+              "variable:bbc:Glucose Fasting"
+            ],
+            "supporting_passages": [
+              "There is a strong evidence for CGM use in people with type 1 diabetes, with benefits of reduced glycated haemoglobin and hypoglycaemia, and increased time in range.",
+              "Cost-effectiveness analyses have indicated that CGM is a cost-effective adjunct to type 1 diabetes management that is associated with reduced diabetes-related complications and hospitalisation."
+            ],
+            "rationale": "This review explicitly studies glucose profile measures (glycated haemoglobin, glucose monitoring) in relation to cardiometabolic outcomes (diabetes-related complications, hospitalisation). It directly links HbA1c and glucose regulation to cardiovascular and metabolic risk, supporting a direct relationship between the Glucose Profile subgroup and Cardiometabolic Health.",
+            "citation": {
+              "record_id": "PMID:33496979",
+              "source_databases": [
+                "PubMed"
+              ],
+              "pmid": "33496979",
+              "pmcid": null,
+              "doi": null,
+              "title": "Continuous glucose monitoring: A review of the evidence in type 1 and 2 diabetes mellitus.",
+              "abstract": "CONTEXT AND AIM: Continuous glucose monitoring (CGM) is becoming widely accepted as an adjunct to diabetes management. Compared to standard care, CGM can provide detailed information about glycaemic variability in an internationally standardised ambulatory glucose profile, enabling more informed user and clinician decision making. We aimed to review the evidence, user experience and cost-effectiveness of CGM.\nMETHODS: A literature search was conducted by combining subject headings 'CGM' and 'flash glucose monitoring', with key words 'type 1 diabetes' and 'type 2 diabetes', limited to '1999 to current'. Further evidence was obtained from relevant references of retrieved articles.\nRESULTS: There is a strong evidence for CGM use in people with type 1 diabetes, with benefits of reduced glycated haemoglobin and hypoglycaemia, and increased time in range. While the evidence for CGM use in type 2 diabetes is less robust, similar benefits have been demonstrated. CGM can improve diabetes-related satisfaction in people with diabetes (PWD) and parents of children with diabetes, as well as the clinician experience. However, CGM does have limitations including cost, accuracy and perceived inconvenience. Cost-effectiveness analyses have indicated that CGM is a cost-effective adjunct to type 1 diabetes management that is associated with reduced diabetes-related complications and hospitalisation.\nCONCLUSIONS: Continuous glucose monitoring is revolutionising diabetes management. It is a cost-effective adjunct to diabetes management that has the potential to improve glycaemic outcomes and quality of life in PWD, especially type 1 diabetes.",
+              "journal": "Diabetic medicine : a journal of the British Diabetic Association",
+              "publication_types": [
+                "Historical Article",
+                "Journal Article",
+                "Review"
+              ],
+              "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/33496979/",
+              "is_preprint": false
+            },
+            "validation_status": "VALID"
+          },
+          {
+            "evidence_ref": "RESEARCH_RECORD:PMID:42394455",
+            "record_id": "PMID:42394455",
+            "relevance": "DIRECT",
+            "claim_polarity": "SUPPORTS_RELATIONSHIP",
+            "supported_variable_ids": [
+              "variable:bbc:Glucose Fasting"
+            ],
+            "supporting_passages": [
+              "Its distinct glucose profile - characterised by afternoon/evening postprandial hyperglycemia and often normal fasting blood sugar - necessitates a tailored treatment approach.",
+              "early intervention to mitigate serious complications like increased mortality, cardiovascular events, and infections"
+            ],
+            "rationale": "This review explicitly characterises the glucose profile (fasting blood sugar, postprandial hyperglycemia) in glucocorticoid-induced diabetes and directly links it to cardiovascular events and mortality. It demonstrates a direct relationship between glucose profile measures and cardiometabolic health outcomes.",
+            "citation": {
+              "record_id": "PMID:42394455",
+              "source_databases": [
+                "Europe PMC",
+                "PubMed"
+              ],
+              "pmid": "42394455",
+              "pmcid": null,
+              "doi": "10.61409/v09250780",
+              "title": "[Glucocorticoid-induced diabetes].",
+              "abstract": "Glucocorticoid-induced diabetes (GID) is a frequent and serious side effect of glucocorticoid treatment. Its distinct glucose profile - characterised by afternoon/evening postprandial hyperglycemia and often normal fasting blood sugar - necessitates a tailored treatment approach. Effective management requires proactive risk stratification, targeted screening, and early intervention to mitigate serious complications like increased mortality, cardiovascular events, and infections, as argued in this review.",
+              "journal": "Ugeskrift for laeger",
+              "publication_types": [
+                "English Abstract",
+                "Journal Article",
+                "Review"
+              ],
+              "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42394455/",
+              "is_preprint": false,
+              "europe_pmc_url": "https://europepmc.org/article/MED/42394455"
+            },
+            "validation_status": "VALID"
+          },
+          {
+            "evidence_ref": "RESEARCH_RECORD:PMID:36237192",
+            "record_id": "PMID:36237192",
+            "relevance": "DIRECT",
+            "claim_polarity": "SUPPORTS_RELATIONSHIP",
+            "supported_variable_ids": [
+              "variable:bbc:Insulin - Fasting",
+              "variable:bbc:Glucose Fasting"
+            ],
+            "supporting_passages": [
+              "PRL excess is known to promote weight gain, obesity, metabolic syndrome, and impairment in gluco-insulinemic and lipid profiles, likely due to the suppression of physiologic dopaminergic tone."
+            ],
+            "rationale": "This review explicitly studies glucose and insulin profiles (gluco-insulinemic profiles) in relation to metabolic syndrome, obesity, and lipid metabolism. It directly links insulin and glucose regulation to cardiometabolic health outcomes, supporting a direct relationship between the Glucose Profile subgroup and Cardiometabolic Health.",
+            "citation": {
+              "record_id": "PMID:36237192",
+              "source_databases": [
+                "PubMed"
+              ],
+              "pmid": "36237192",
+              "pmcid": null,
+              "doi": null,
+              "title": "Metabolic effects of prolactin.",
+              "abstract": "Over the last years, the metabolic role of PRL has emerged. PRL excess is known to promote weight gain, obesity, metabolic syndrome, and impairment in gluco-insulinemic and lipid profiles, likely due to the suppression of physiologic dopaminergic tone. Prolactin receptors and dopamine receptors type 2 have been demonstrated to be expressed on both human pancreatic β- cell and adipocytes, supporting a key role of prolactin and dopamine in peripheral metabolic regulation. Medical treatment with the dopamine agonists bromocriptine and cabergoline has been demonstrated to decrease the prevalence of metabolic syndrome and obesity, and significantly improve gluco-insulinemic and lipid profiles. In hyperprolactinemic men with concomitant hypogonadism, correction of hyperprolactinaemia and testosterone replacement has been proven to restore metabolic impairment. In turn, low prolactin levels have also been demonstrated to exert a detrimental effect on weight gain, glucose and lipid metabolism, thus leading to an increased prevalence of metabolic syndrome. Therefore, PRL values ranging from 25 to 100 mg/L, in absence of other recognizable pathological causes, have been proposed to represent a physiological response to the request for an increase in metabolic activity, and nowadays classify the so-called HomeoFIT- PRL as a promoter of metabolic homeostasis. The current review focuses mainly on the effects of hyperprolactinemia and its control by medical treatment with DAs on the modulation of food intake, body weight, gluco-insulinemic and lipid profile. Furthermore, it provides the latest knowledge about the metabolic impact of hypoprolactinemia.",
+              "journal": "Frontiers in endocrinology",
+              "publication_types": [
+                "Journal Article",
+                "Review"
+              ],
+              "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/36237192/",
+              "is_preprint": false
+            },
+            "validation_status": "VALID"
+          },
+          {
+            "evidence_ref": "RESEARCH_RECORD:PMID:35960941",
+            "record_id": "PMID:35960941",
+            "relevance": "CONTEXTUAL",
+            "claim_polarity": "SUPPORTS_RELATIONSHIP",
+            "supported_variable_ids": [
+              "variable:bbc:Glucose Fasting"
+            ],
+            "supporting_passages": [
+              "Generate and interpret patient CGM data using the ambulatory glucose profile (AGP) to assess time targets established by the International Consensus on Time in Range"
+            ],
+            "rationale": "This article provides a practical clinical context for glucose profile measurement (ambulatory glucose profile) in primary care diabetes management. It supports the clinical relevance of glucose monitoring within cardiometabolic health but does not directly study the relationship between specific glucose profile variables and cardiometabolic outcomes.",
+            "citation": {
+              "record_id": "PMID:35960941",
+              "source_databases": [
+                "PubMed"
+              ],
+              "pmid": "35960941",
+              "pmcid": null,
+              "doi": null,
+              "title": "Common Questions on Continuous Glucose Monitoring in Primary Care.",
+              "abstract": "Identify patients who are good candidates for a continuous glucose monitor (CGM) vs fingerstick self-monitoring of blood glucose (SMBG) Discuss the information provided by CGM systems Generate and interpret patient CGM data using the ambulatory glucose profile (AGP) to assess time targets established by the International Consensus on Time in Range Modify the treatment plan based on CGM data to improve patient outcomes.",
+              "journal": "The Journal of family practice",
+              "publication_types": [
+                "Journal Article"
+              ],
+              "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35960941/",
+              "is_preprint": false
+            },
+            "validation_status": "VALID"
+          },
+          {
+            "evidence_ref": "RESEARCH_RECORD:PMID:38811015",
+            "record_id": "PMID:38811015",
+            "relevance": "CONTEXTUAL",
+            "claim_polarity": "SUPPORTS_RELATIONSHIP",
+            "supported_variable_ids": [
+              "variable:bbc:Glucose Fasting"
+            ],
+            "supporting_passages": [
+              "Pomegranate, grape, and orange extracts reduced cholesterol and fasting glucose levels during the L6 photoperiod"
+            ],
+            "rationale": "This animal study demonstrates that fasting glucose and cholesterol levels are modifiable metabolic parameters relevant to cardiometabolic health. It provides a population/animal context for the relationship between glucose and lipid profiles but does not directly study the CBR Glucose Profile variables in relation to human cardiometabolic outcomes.",
+            "citation": {
+              "record_id": "PMID:38811015",
+              "source_databases": [
+                "PubMed"
+              ],
+              "pmid": "38811015",
+              "pmcid": null,
+              "doi": null,
+              "title": "Photoperiod-Dependent Effects on Blood Biochemical Markers of Phenolic-Enriched Fruit Extracts.",
+              "abstract": "Fruits are rich in bioactive compounds, such as (poly)phenols, and their intake is associated with health benefits, although recent animal studies have suggested that the photoperiod of consumption influences their properties. Fruit loss and waste are critical issues that can be reduced by obtaining functional fruit extracts. Therefore, the aim of this study was to obtain phenolic-enriched extracts from eight seasonal fruits that can modulate blood biochemical parameters and to investigate whether their effects depend on the photoperiod of consumption. Eight ethanol-based extracts were obtained and characterized, and their effects were studied in F344 rats exposed to short (6 h light, L6) and long (18 h light) photoperiods. Cherry and apricot extracts decreased blood triacylglyceride levels only when consumed under the L6 photoperiod. Pomegranate, grape, and orange extracts reduced cholesterol and fasting glucose levels during the L6 photoperiod; however, plum extract reduced fasting glucose levels only during the L18 photoperiod. The results showed the importance of photoperiod consumption in the effectiveness of phenolic-enriched fruit extracts and promising evidence regarding the use of some of the developed fruit extracts as potential functional ingredients for the management of several blood biomarkers.",
+              "journal": "Journal of agricultural and food chemistry",
+              "publication_types": [
+                "Journal Article"
+              ],
+              "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38811015/",
+              "is_preprint": false
+            },
+            "validation_status": "VALID"
+          },
+          {
+            "evidence_ref": "RESEARCH_RECORD:PMID:42774048",
+            "record_id": "PMID:42774048",
+            "relevance": "CONTEXTUAL",
+            "claim_polarity": "SUPPORTS_RELATIONSHIP",
+            "supported_variable_ids": [
+              "variable:bbc:HbA1c- Glycated Haemoglobin",
+              "variable:bbc:Glucose Fasting"
+            ],
+            "supporting_passages": [
+              "The ambulatory glucose profile summarizes continuous glucose monitoring data and complements glycated hemoglobin by providing metrics of exposure, variability, and time spent in different glucose ranges."
+            ],
+            "rationale": "This review provides a clinical context for interpreting glucose profile data (including HbA1c and continuous glucose metrics) in diabetes management within community pharmacy. It supports the clinical relevance of glucose profile measurement in cardiometabolic health but does not directly study the causal relationship between specific glucose variables and cardiometabolic outcomes.",
+            "citation": {
+              "record_id": "PMID:42774048",
+              "source_databases": [
+                "Europe PMC"
+              ],
+              "pmid": "42774048",
+              "pmcid": "PMC13523782",
+              "doi": "10.33620/fc.2173-9218.2026.30",
+              "title": "Interpretation of the ambulatory glucose profile in diabetes: practical application in community pharmacy.",
+              "abstract": "<h4>Introduction</h4>The ambulatory glucose profile summarizes continuous glucose monitoring data and complements glycated hemoglobin by providing metrics of exposure, variability, and time spent in different glucose ranges.<h4>Objective</h4>To review the key elements of the ambulatory glucose profile and propose a practical interpretation sequence applicable to community pharmacy.<h4>Material and methods</h4>A targeted narrative review of PubMed/MEDLINE-indexed literature and scientific society recommendations was performed and complemented with official Spanish guidance, with the search updated through August 2026. Priority was given to consensus statements, clinical guidelines, validation studies of glucose metrics, and literature on pharmacist-led continuous glucose monitoring services.<h4>Results</h4>Interpretation should begin by assessing data sufficiency, then prioritize time below range, evaluate time in range and time above range, review the glucose management indicator and coefficient of variation, and identify reproducible time-of-day patterns. Four anonymized real-world clinical profiles are presented for educational purposes together with a proposed community-pharmacy workflow.<h4>Conclusions</h4>A structured review of the ambulatory glucose profile may support patient education, detection of glycemic-control problems, and interprofessional coordination without replacing clinical assessment or medication changes by the appropriate prescriber.",
+              "journal": "",
+              "publication_types": [
+                "review-article",
+                "Review",
+                "Journal Article"
+              ],
+              "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42774048/",
+              "europe_pmc_url": "https://europepmc.org/article/MED/42774048",
+              "is_preprint": false
+            },
+            "validation_status": "VALID"
+          },
+          {
+            "evidence_ref": "RESEARCH_RECORD:DOI:10.64898/2026.10.27.26366633",
+            "record_id": "DOI:10.64898/2026.10.27.26366633",
+            "relevance": "DIRECT",
+            "claim_polarity": "SUPPORTS_RELATIONSHIP",
+            "supported_variable_ids": [
+              "variable:bbc:Insulin - Fasting",
+              "variable:bbc:Glucose Fasting"
+            ],
+            "supporting_passages": [
+              "Obesity and pre-diabetes were associated with disruption of anticipatory insulin secretion: The GLP-1 and ISR profiles declined prematurely, contributing to prolonged post-prandial hyperglycemia."
+            ],
+            "rationale": "This study explicitly examines insulin secretion profiles and blood glucose profiles in the context of obesity, prediabetes, and type 2 diabetes. It directly links insulin and glucose regulation to metabolic dysregulation (cardiometabolic health), demonstrating a direct relationship between the Glucose Profile subgroup and Cardiometabolic Health.",
+            "citation": {
+              "record_id": "DOI:10.64898/2026.10.27.26366633",
+              "source_databases": [
+                "Europe PMC"
+              ],
+              "pmid": null,
+              "pmcid": null,
+              "doi": "10.64898/2026.10.27.26366633",
+              "title": "Disruption of Anticipatory Insulin Secretion in Patients with Hyperglycemia and Obesity",
+              "abstract": "Pancreatic beta cells integrate numerous signals in addition to glucose to control insulin secretion rate (ISR). Anticipatory insulin secretion, in which insulin is secreted according to future glucose levels through cephalic and hormonal cues can be effective in minimizing glycemic excursions. We show that in healthy individuals, ISR profile was best correlated with the future blood glucose profile (6±1 minutes) throughout the postprandial period, demonstrating anticipatory insulin secretion. The glucagon-like peptide-1 (GLP-1) profile was shifted by 9±3 minutes compared to the blood glucose profile, providing beta cells with information on future glucose levels via a feed forward mechanism. Obesity and pre-diabetes were associated with disruption of anticipatory insulin secretion: The GLP-1 and ISR profiles declined prematurely, contributing to prolonged post-prandial hyperglycemia. Agonism of the GLP-1 Receptor by semaglutide increased ISR and curbed hyperglycemia. However, semaglutide treatment abolished the anticipatory insulin secretion altogether: ISR and glucose profiles overlapped, resulting in a delay between insulin and glucose levels which was associated with higher post-prandial glycemic undershoots. Our data reveal that dysglycaemia disrupts the fine-tuned anticipatory insulin secretion, contributing to glycemic excursions in obesity, prediabetes and type 2 diabetes.",
+              "journal": "",
+              "publication_types": [
+                "Preprint"
+              ],
+              "pubmed_url": null,
+              "europe_pmc_url": "https://europepmc.org/article/PPR/PPR1354213",
+              "is_preprint": true
+            },
+            "validation_status": "VALID"
+          },
+          {
+            "evidence_ref": "RESEARCH_RECORD:PMID:42258635",
+            "record_id": "PMID:42258635",
+            "relevance": "DIRECT",
+            "claim_polarity": "SUPPORTS_RELATIONSHIP",
+            "supported_variable_ids": [
+              "variable:bbc:Glucose Fasting"
+            ],
+            "supporting_passages": [
+              "Cluster 4 had higher risks of polyneuropathy, elevated brachial-ankle pulse wave velocity, and higher cardiovascular disease risk scores than Cluster 1.",
+              "To classify the glycemic profiles of Japanese patients with type 1 diabetes using a data-driven cluster analysis based on CGM and clarify the association between these clusters and diabetic complications."
+            ],
+            "rationale": "This study explicitly classifies glucose profiles using CGM data and directly links specific glycemic profile clusters to cardiovascular disease risk scores, brachial-ankle pulse wave velocity (a cardiovascular measure), and other diabetic complications. It provides direct evidence of the relationship between glucose profile and cardiometabolic health outcomes.",
+            "citation": {
+              "record_id": "PMID:42258635",
+              "source_databases": [
+                "Europe PMC"
+              ],
+              "pmid": "42258635",
+              "pmcid": "PMC13671772",
+              "doi": "10.1210/clinem/dgag224",
+              "title": "Classification of glucose profile in Japanese patients with type 1 diabetes and its association with complications.",
+              "abstract": "<h4>Context</h4>The importance of utilizing continuous glucose monitoring (CGM) to optimize glycemic profiles and thereby prevent the onset of diabetic complications in patients with type 1 diabetes has been increasingly recognized. Nevertheless, studies evaluating the risk of diabetic complications in patients with type 1 diabetes through machine learning approaches based on CGM data remain limited.<h4>Objective</h4>To classify the glycemic profiles of Japanese patients with type 1 diabetes using a data-driven cluster analysis based on CGM and clarify the association between these clusters and diabetic complications.<h4>Methods</h4>In this cross-sectional study, a cluster analysis using glycemic metrics from CGM of 153 Japanese patients with type 1 diabetes was performed. Logistic regression analysis adjusted for age, sex, and duration of diabetes was performed to compare the risk of diabetic complications by cluster.<h4>Results</h4>The cluster analysis identified four clusters. Cluster 1 (n = 53) exhibited an optimal glycemic profile. Cluster 2 (n = 46) demonstrated an extended duration of hyperglycemia and a higher risk of elevated brachial-ankle pulse wave velocity than Cluster 1. Cluster 3 (n = 39) demonstrated an extended duration of hypoglycemia and a higher risk of severe hypoglycemia than Cluster 1. Cluster 4 (n = 15) demonstrated large glycemic variability associated with hyperglycemia and hypoglycemia. Cluster 4 had higher risks of polyneuropathy, elevated brachial-ankle pulse wave velocity, and higher cardiovascular disease risk scores than Cluster 1.<h4>Conclusion</h4>High-risk diabetic complications were identified for each cluster classified by glycemic profile.",
+              "journal": "",
+              "publication_types": [
+                "research-article",
+                "Journal Article"
+              ],
+              "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42258635/",
+              "europe_pmc_url": "https://europepmc.org/article/MED/42258635",
+              "is_preprint": false
+            },
+            "validation_status": "VALID"
+          }
+        ],
+        "counterevidence": [],
+        "mixed_evidence": [],
+        "validation_errors": [],
+        "model_audit": [
+          {
+            "model": "qwen3.8:27b",
+            "endpoint": "private_llm_endpoint",
+            "latency_seconds": 62.209,
+            "usage": {
+              "prompt_tokens": 4478,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "completion_tokens": 5110,
+              "total_tokens": 9588
+            },
+            "raw_content": "{\"subgroup_id\":\"subgroup:bbc:1\",\"domain_id\":\"cardiometabolic_health\",\"question\":\"Does published literature support a clinically meaningful relationship between the CBR subgroup 'Glucose Profile' and the predefined domain 'Cardiometabolic Health', and is that relationship direct, indirect, or contextual?\",\"article_assessments\":[{\"record_id\":\"PMID:33496979\",\"relevance\":\"DIRECT\",\"claim_polarity\":\"SUPPORTS_RELATIONSHIP\",\"supported_variable_ids\":[\"variable:bbc:HbA1c- Glycated Haemoglobin\",\"variable:bbc:Glucose Fasting\"],\"supporting_passages\":[\"There is a strong evidence for CGM use in people with type 1 diabetes, with benefits of reduced glycated haemoglobin and hypoglycaemia, and increased time in range.\",\"Cost-effectiveness analyses have indicated that CGM is a cost-effective adjunct to type 1 diabetes management that is associated with reduced diabetes-related complications and hospitalisation.\"],\"rationale\":\"This review explicitly studies glucose profile measures (glycated haemoglobin, glucose monitoring) in relation to cardiometabolic outcomes (diabetes-related complications, hospitalisation). It directly links HbA1c and glucose regulation to cardiovascular and metabolic risk, supporting a direct relationship between the Glucose Profile subgroup and Cardiometabolic Health.\"},{\"record_id\":\"PMID:42394455\",\"relevance\":\"DIRECT\",\"claim_polarity\":\"SUPPORTS_RELATIONSHIP\",\"supported_variable_ids\":[\"variable:bbc:Glucose Fasting\"],\"supporting_passages\":[\"Its distinct glucose profile - characterised by afternoon/evening postprandial hyperglycemia and often normal fasting blood sugar - necessitates a tailored treatment approach.\",\"early intervention to mitigate serious complications like increased mortality, cardiovascular events, and infections\"],\"rationale\":\"This review explicitly characterises the glucose profile (fasting blood sugar, postprandial hyperglycemia) in glucocorticoid-induced diabetes and directly links it to cardiovascular events and mortality. It demonstrates a direct relationship between glucose profile measures and cardiometabolic health outcomes.\"},{\"record_id\":\"PMID:36237192\",\"relevance\":\"DIRECT\",\"claim_polarity\":\"SUPPORTS_RELATIONSHIP\",\"supported_variable_ids\":[\"variable:bbc:Insulin - Fasting\",\"variable:bbc:Glucose Fasting\"],\"supporting_passages\":[\"PRL excess is known to promote weight gain, obesity, metabolic syndrome, and impairment in gluco-insulinemic and lipid profiles, likely due to the suppression of physiologic dopaminergic tone.\"],\"rationale\":\"This review explicitly studies glucose and insulin profiles (gluco-insulinemic profiles) in relation to metabolic syndrome, obesity, and lipid metabolism. It directly links insulin and glucose regulation to cardiometabolic health outcomes, supporting a direct relationship between the Glucose Profile subgroup and Cardiometabolic Health.\"},{\"record_id\":\"PMID:35960941\",\"relevance\":\"CONTEXTUAL\",\"claim_polarity\":\"SUPPORTS_RELATIONSHIP\",\"supported_variable_ids\":[\"variable:bbc:Glucose Fasting\"],\"supporting_passages\":[\"Generate and interpret patient CGM data using the ambulatory glucose profile (AGP) to assess time targets established by the International Consensus on Time in Range\"],\"rationale\":\"This article provides a practical clinical context for glucose profile measurement (ambulatory glucose profile) in primary care diabetes management. It supports the clinical relevance of glucose monitoring within cardiometabolic health but does not directly study the relationship between specific glucose profile variables and cardiometabolic outcomes.\"},{\"record_id\":\"PMID:38811015\",\"relevance\":\"CONTEXTUAL\",\"claim_polarity\":\"SUPPORTS_RELATIONSHIP\",\"supported_variable_ids\":[\"variable:bbc:Glucose Fasting\"],\"supporting_passages\":[\"Pomegranate, grape, and orange extracts reduced cholesterol and fasting glucose levels during the L6 photoperiod\"],\"rationale\":\"This animal study demonstrates that fasting glucose and cholesterol levels are modifiable metabolic parameters relevant to cardiometabolic health. It provides a population/animal context for the relationship between glucose and lipid profiles but does not directly study the CBR Glucose Profile variables in relation to human cardiometabolic outcomes.\"},{\"record_id\":\"PMID:42774048\",\"relevance\":\"CONTEXTUAL\",\"claim_polarity\":\"SUPPORTS_RELATIONSHIP\",\"supported_variable_ids\":[\"variable:bbc:HbA1c- Glycated Haemoglobin\",\"variable:bbc:Glucose Fasting\"],\"supporting_passages\":[\"The ambulatory glucose profile summarizes continuous glucose monitoring data and complements glycated hemoglobin by providing metrics of exposure, variability, and time spent in different glucose ranges.\"],\"rationale\":\"This review provides a clinical context for interpreting glucose profile data (including HbA1c and continuous glucose metrics) in diabetes management within community pharmacy. It supports the clinical relevance of glucose profile measurement in cardiometabolic health but does not directly study the causal relationship between specific glucose variables and cardiometabolic outcomes.\"},{\"record_id\":\"DOI:10.64898/2026.10.27.26366633\",\"relevance\":\"DIRECT\",\"claim_polarity\":\"SUPPORTS_RELATIONSHIP\",\"supported_variable_ids\":[\"variable:bbc:Insulin - Fasting\",\"variable:bbc:Glucose Fasting\"],\"supporting_passages\":[\"Obesity and pre-diabetes were associated with disruption of anticipatory insulin secretion: The GLP-1 and ISR profiles declined prematurely, contributing to prolonged post-prandial hyperglycemia.\"],\"rationale\":\"This study explicitly examines insulin secretion profiles and blood glucose profiles in the context of obesity, prediabetes, and type 2 diabetes. It directly links insulin and glucose regulation to metabolic dysregulation (cardiometabolic health), demonstrating a direct relationship between the Glucose Profile subgroup and Cardiometabolic Health.\"},{\"record_id\":\"PMID:42258635\",\"relevance\":\"DIRECT\",\"claim_polarity\":\"SUPPORTS_RELATIONSHIP\",\"supported_variable_ids\":[\"variable:bbc:Glucose Fasting\"],\"supporting_passages\":[\"Cluster 4 had higher risks of polyneuropathy, elevated brachial-ankle pulse wave velocity, and higher cardiovascular disease risk scores than Cluster 1.\",\"To classify the glycemic profiles of Japanese patients with type 1 diabetes using a data-driven cluster analysis based on CGM and clarify the association between these clusters and diabetic complications.\"],\"rationale\":\"This study explicitly classifies glucose profiles using CGM data and directly links specific glycemic profile clusters to cardiovascular disease risk scores, brachial-ankle pulse wave velocity (a cardiovascular measure), and other diabetic complications. It provides direct evidence of the relationship between glucose profile and cardiometabolic health outcomes.\"}]}",
+            "validation_errors_after_attempt": []
+          }
+        ],
+        "limitations": [
+          "Beta searches PubMed titles and abstracts only; absence of evidence is not evidence of no relationship.",
+          "Retrieval relevance and publication quality are not yet combined into an evidence-quality score.",
+          "Every accepted relationship remains a proposal requiring clinician review."
+        ]
+      }
+    },
+    {
+      "subgroup_id": "subgroup:clinical:3",
+      "artifact": {
+        "schema_version": "0.1.0",
+        "status": "VALIDATED",
+        "subgroup_id": "subgroup:clinical:3",
+        "domain_id": "cardiometabolic_health",
+        "question": "Does published literature support a clinically meaningful relationship between the CBR subgroup 'Body Physical Examination' and the predefined domain 'Cardiometabolic Health', and is that relationship direct, indirect, or contextual?",
+        "queries": [
+          "\"Body Physical Examination\"[Title/Abstract] AND (\"cardiometabolic\"[Title/Abstract] OR \"cardiovascular\"[Title/Abstract] OR \"blood pressure\"[Title/Abstract] OR \"hypertension\"[Title/Abstract] OR \"glucose\"[Title/Abstract] OR \"diabetes\"[Title/Abstract] OR \"lipid\"[Title/Abstract] OR \"metabolic risk\"[Title/Abstract])",
+          "(\"body fat percentage\"[Title/Abstract] OR \"total body water as a percentage of body weight\"[Title/Abstract] OR \"visceral fat level\"[Title/Abstract] OR \"body weight\"[Title/Abstract] OR \"body mass index\"[Title/Abstract] OR \"bone mass\"[Title/Abstract] OR \"muscle mass\"[Title/Abstract] OR \"waist to height ratio\"[Title/Abstract] OR \"waist to hip ratio\"[Title/Abstract] OR \"bodymeasure response\"[Title/Abstract] OR \"bodymeasure response rm\"[Title/Abstract] OR \"arm circumference on the left side\"[Title/Abstract]) AND (\"cardiometabolic\"[Title/Abstract] OR \"cardiovascular\"[Title/Abstract] OR \"blood pressure\"[Title/Abstract] OR \"hypertension\"[Title/Abstract] OR \"glucose\"[Title/Abstract] OR \"diabetes\"[Title/Abstract] OR \"lipid\"[Title/Abstract] OR \"metabolic risk\"[Title/Abstract])"
+        ],
+        "search_audit": [
+          {
+            "query": "\"Body Physical Examination\"[Title/Abstract] AND (\"cardiometabolic\"[Title/Abstract] OR \"cardiovascular\"[Title/Abstract] OR \"blood pressure\"[Title/Abstract] OR \"hypertension\"[Title/Abstract] OR \"glucose\"[Title/Abstract] OR \"diabetes\"[Title/Abstract] OR \"lipid\"[Title/Abstract] OR \"metabolic risk\"[Title/Abstract])",
+            "returned_pmids": []
+          },
+          {
+            "query": "(\"body fat percentage\"[Title/Abstract] OR \"total body water as a percentage of body weight\"[Title/Abstract] OR \"visceral fat level\"[Title/Abstract] OR \"body weight\"[Title/Abstract] OR \"body mass index\"[Title/Abstract] OR \"bone mass\"[Title/Abstract] OR \"muscle mass\"[Title/Abstract] OR \"waist to height ratio\"[Title/Abstract] OR \"waist to hip ratio\"[Title/Abstract] OR \"bodymeasure response\"[Title/Abstract] OR \"bodymeasure response rm\"[Title/Abstract] OR \"arm circumference on the left side\"[Title/Abstract]) AND (\"cardiometabolic\"[Title/Abstract] OR \"cardiovascular\"[Title/Abstract] OR \"blood pressure\"[Title/Abstract] OR \"hypertension\"[Title/Abstract] OR \"glucose\"[Title/Abstract] OR \"diabetes\"[Title/Abstract] OR \"lipid\"[Title/Abstract] OR \"metabolic risk\"[Title/Abstract])",
+            "returned_pmids": [
+              "36928809",
+              "24438734",
+              "22106927",
+              "35308730",
+              "40756600",
+              "30425288",
+              "32615706",
+              "38251049",
+              "30089337",
+              "41230027"
+            ]
+          },
+          {
+            "source": "Europe PMC",
+            "query": "TITLE_ABS:\"Body Physical Examination\" AND (TITLE_ABS:\"cardiometabolic\" OR TITLE_ABS:\"cardiovascular\" OR TITLE_ABS:\"blood pressure\" OR TITLE_ABS:\"hypertension\" OR TITLE_ABS:\"glucose\" OR TITLE_ABS:\"diabetes\" OR TITLE_ABS:\"lipid\" OR TITLE_ABS:\"metabolic risk\")",
+            "returned_count": 3
+          },
+          {
+            "source": "Europe PMC",
+            "query": "(TITLE_ABS:\"body fat percentage\" OR TITLE_ABS:\"total body water as a percentage of body weight\" OR TITLE_ABS:\"visceral fat level\" OR TITLE_ABS:\"body weight\" OR TITLE_ABS:\"body mass index\" OR TITLE_ABS:\"bone mass\" OR TITLE_ABS:\"muscle mass\" OR TITLE_ABS:\"waist to height ratio\" OR TITLE_ABS:\"waist to hip ratio\" OR TITLE_ABS:\"bodymeasure response\" OR TITLE_ABS:\"bodymeasure response rm\" OR TITLE_ABS:\"arm circumference on the left side\") AND (TITLE_ABS:\"cardiometabolic\" OR TITLE_ABS:\"cardiovascular\" OR TITLE_ABS:\"blood pressure\" OR TITLE_ABS:\"hypertension\" OR TITLE_ABS:\"glucose\" OR TITLE_ABS:\"diabetes\" OR TITLE_ABS:\"lipid\" OR TITLE_ABS:\"metabolic risk\")",
+            "returned_count": 10
+          }
+        ],
+        "retrieved_records": [
+          {
+            "record_id": "PMID:36928809",
+            "source_databases": [
+              "PubMed"
+            ],
+            "pmid": "36928809",
+            "pmcid": null,
+            "doi": null,
+            "title": "Relevance of body composition in phenotyping the obesities.",
+            "abstract": "Obesity is the most extended metabolic alteration worldwide increasing the risk for the development of cardiometabolic alterations such as type 2 diabetes, hypertension, and dyslipidemia. Body mass index (BMI) remains the most frequently used tool for classifying patients with obesity, but it does not accurately reflect body adiposity. In this document we review classical and new classification systems for phenotyping the obesities. Greater accuracy of and accessibility to body composition techniques at the same time as increased knowledge and use of cardiometabolic risk factors is leading to a more refined phenotyping of patients with obesity. It is time to incorporate these advances into routine clinical practice to better diagnose overweight and obesity, and to optimize the treatment of patients living with obesity.",
+            "journal": "Reviews in endocrine & metabolic disorders",
+            "publication_types": [
+              "Journal Article",
+              "Review",
+              "Research Support, Non-U.S. Gov't"
+            ],
+            "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/36928809/",
+            "is_preprint": false
+          },
+          {
+            "record_id": "PMID:24438734",
+            "source_databases": [
+              "PubMed"
+            ],
+            "pmid": "24438734",
+            "pmcid": null,
+            "doi": null,
+            "title": "The concept of normal weight obesity.",
+            "abstract": "Individuals with normal body weight by body mass index (BMI) and high body fat percentage show a high degree of metabolic dysregulation. This phenomenon, defined as normal weight obesity, is associated with a significantly higher risk of developing metabolic syndrome, cardiometabolic dysfunction and with higher mortality. Recently, we have also shown that coronary artery disease patients with normal BMI and central obesity have the highest mortality risk as compared to other adiposity patterns. Therefore, it is important to recognize these high-risk groups for better adiposity-based risk stratification. There is a need for an updated definition of obesity based on adiposity, not on body weight.",
+            "journal": "Progress in cardiovascular diseases",
+            "publication_types": [
+              "Journal Article",
+              "Research Support, Non-U.S. Gov't",
+              "Review"
+            ],
+            "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/24438734/",
+            "is_preprint": false
+          },
+          {
+            "record_id": "PMID:22106927",
+            "source_databases": [
+              "PubMed"
+            ],
+            "pmid": "22106927",
+            "pmcid": null,
+            "doi": null,
+            "title": "Waist-to-height ratio is a better screening tool than waist circumference and BMI for adult cardiometabolic risk factors: systematic review and meta-analysis.",
+            "abstract": "Our aim was to differentiate the screening potential of waist-to-height ratio (WHtR) and waist circumference (WC) for adult cardiometabolic risk in people of different nationalities and to compare both with body mass index (BMI). We undertook a systematic review and meta-analysis of studies that used receiver operating characteristics (ROC) curves for assessing the discriminatory power of anthropometric indices in distinguishing adults with hypertension, type-2 diabetes, dyslipidaemia, metabolic syndrome and general cardiovascular outcomes (CVD). Thirty one papers met the inclusion criteria. Using data on all outcomes, averaged within study group, WHtR had significantly greater discriminatory power compared with BMI. Compared with BMI, WC improved discrimination of adverse outcomes by 3% (P < 0.05) and WHtR improved discrimination by 4-5% over BMI (P < 0.01). Most importantly, statistical analysis of the within-study difference in AUC showed WHtR to be significantly better than WC for diabetes, hypertension, CVD and all outcomes (P < 0.005) in men and women. For the first time, robust statistical evidence from studies involving more than 300 000 adults in several ethnic groups, shows the superiority of WHtR over WC and BMI for detecting cardiometabolic risk factors in both sexes. Waist-to-height ratio should therefore be considered as a screening tool.",
+            "journal": "Obesity reviews : an official journal of the International Association for the Study of Obesity",
+            "publication_types": [
+              "Journal Article",
+              "Meta-Analysis",
+              "Systematic Review"
+            ],
+            "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/22106927/",
+            "is_preprint": false
+          },
+          {
+            "record_id": "PMID:35308730",
+            "source_databases": [
+              "PubMed"
+            ],
+            "pmid": "35308730",
+            "pmcid": null,
+            "doi": null,
+            "title": "Body Mass Index (BMI): A Screening Tool Analysis.",
+            "abstract": "Body mass index (BMI), a measurement based on a person's height and weight, allows the classification of individuals into categories such as obese or overweight. With these classifications, we can assess risk for hypertension, diabetes, cancer, hypercholesterolemia, and other chronic diseases. Furthermore, childhood BMI serves as a prediction method for health and disease later in life. Along with BMI, researchers also study waist circumference and waist-to-hip ratio in correlation with the above-mentioned chronic illnesses. This brief review explores the associations between body mass index, waist circumference, and the waist-hip ratio as measurements and their capability as predictors for persistent conditions like diabetes and hypertension.",
+            "journal": "Cureus",
+            "publication_types": [
+              "Journal Article",
+              "Review"
+            ],
+            "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35308730/",
+            "is_preprint": false
+          },
+          {
+            "record_id": "PMID:40756600",
+            "source_databases": [
+              "PubMed"
+            ],
+            "pmid": "40756600",
+            "pmcid": null,
+            "doi": null,
+            "title": "Research status of triglyceride glucose-body mass index (TyG-BMI index).",
+            "abstract": "Insulin resistance (IR) represents a pivotal metabolic risk factor, with metabolic abnormalities intricately linked to increased predisposition to cardiovascular, digestive, and immune system disorders. While the triglyceride glucose (TyG) index is widely recognized as a simple and specific surrogate marker for IR, the triglyceride glucose body mass index (TyG-BMI), incorporating obesity metrics, has emerged as a more robust predictor of IR. Growing evidence underscores the strong association between TyG-BMI index and multisystem diseases that span cardiovascular, metabolic, and neoplastic pathways. Monitoring TyG-BMI index enables proactive management of lifestyle modifications, dietary interventions, and physical health strategies, thereby reducing disease prevalence. This review synthesizes the pathophysiological mechanisms underlying TyG-BMI, alongside its clinical utility and cutting-edge research advancements in hypertension, coronary artery disease, stroke, diabetes, non-alcoholic fatty liver disease, hyperuricemia, and cancer. Particular emphasis is placed on the role of TyG-BMI index in influencing disease progression, highlighting its potential as a transformative biomarker for risk stratification and therapeutic targeting across diverse medical disciplines.",
+            "journal": "Frontiers in cardiovascular medicine",
+            "publication_types": [
+              "Journal Article",
+              "Review"
+            ],
+            "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40756600/",
+            "is_preprint": false
+          },
+          {
+            "record_id": "PMID:42433980",
+            "source_databases": [
+              "Europe PMC"
+            ],
+            "pmid": "42433980",
+            "pmcid": "PMC13349754",
+            "doi": "10.3389/fmed.2026.1870746",
+            "title": "Acquired reactive perforating collagenosis in a patient with multiple comorbidities: a case report from Palestine.",
+            "abstract": "<h4>Introduction</h4>Perforating dermatoses comprise a heterogeneous group of skin disorders characterized by transepidermal elimination of dermal components such as collagen, elastic fibers, or fibrin, resulting in pruritic papulonodular lesions. Four established subtypes are identified: reactive perforating collagenosis (RPC), elastosis perforans serpiginosa, perforating folliculitis, and Kyrle disease. RPC can be hereditary, manifesting in childhood, or acquired (ARPC), which generally develops in maturity and is closely associated with systemic diseases, particularly chronic renal failure and diabetes mellitus.<h4>Case presentation</h4>A 55-year-old male who presented with symptoms of decompensated heart failure, type-2 diabetes, chronic renal failure, and hyperparathyroidism. During hospitalization, he complained of cutaneous pruritus and skin lesions all over his body. Physical examination revealed papules of varying sizes; some progressed into umbilicated nodules featuring central keratotic plugs. Histopathology revealed cup-shaped epidermal invaginations with necrotic debris and transepidermal extrusion of modified collagen, as confirmed by Masson's trichrome stain (MTS). Therefore, a diagnosis of ARPC was established for the first time.<h4>Intervention and outcome</h4>The patient was treated with the Dermovate scalp application, S.C. omalizumab administered monthly, fexofenadine hydrochloride, and body moisturizers. Besides that, treatment for glucose control, fluid overload, and recovery of renal function was also applied. Following up after 1 month revealed minimal improvement in pruritus; however, there was no change in skin lesion status.<h4>Conclusion</h4>Acquired reactive perforating collagenosis remains a rare dermatologic disease. To the best of our knowledge, this represents the first reported case from Palestine. This case highlights the potential coexistence of ARPC with various systemic comorbidities, underscoring the need for comprehensive clinical assessment and exploration of underlying diseases in affected individuals. Furthermore, it highlights the importance of increased clinical awareness, particularly among physicians in similar settings, to consider ARPC in the differential diagnosis of pruritic cutaneous eruptions, especially in patients with associated comorbidities such as diabetes mellitus and chronic kidney disease.",
+            "journal": "",
+            "publication_types": [
+              "Journal Article",
+              "Case Reports",
+              "case-report"
+            ],
+            "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42433980/",
+            "europe_pmc_url": "https://europepmc.org/article/MED/42433980",
+            "is_preprint": false
+          },
+          {
+            "record_id": "PMID:39453079",
+            "source_databases": [
+              "Europe PMC"
+            ],
+            "pmid": "39453079",
+            "pmcid": "PMC11511512",
+            "doi": "10.3390/vetsci11100487",
+            "title": "A Case Report of Successful Treatment of Minoxidil Toxicosis Using Hemodialysis in a Cat.",
+            "abstract": "A 5-year-old castrated male American Shorthair cat presented with lethargy and anorexia after accidentally knocking over a bottle of topical minoxidil and spilling it onto its body. Physical examination revealed rapid shallow breathing, pale mucous membranes, hypothermia, tachycardia, and hypotension. Thoracic radiography revealed mild pulmonary infiltration and pleural effusion. Despite conservative treatment, including oxygen therapy, and intravenous fluid, furosemide, and dopamine administration, the patient showed no improvement. After two sessions of intermittent hemodialysis, the cat's respiratory pattern and overall condition gradually improved; normal body temperature and blood pressure were achieved. The cat recovered fully and was discharged on the 11th day of hospitalization. This is the first report on the use of hemodialysis in the treatment of a cat with minoxidil toxicosis.",
+            "journal": "",
+            "publication_types": [
+              "Journal Article",
+              "Case Reports",
+              "case-report"
+            ],
+            "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39453079/",
+            "europe_pmc_url": "https://europepmc.org/article/MED/39453079",
+            "is_preprint": false
+          },
+          {
+            "record_id": "PMID:8252829",
+            "source_databases": [
+              "Europe PMC"
+            ],
+            "pmid": "8252829",
+            "pmcid": null,
+            "doi": null,
+            "title": "[A case of pseudoxanthoma elasticum associated with asymptomatic multiple cerebral infarction, hypothyroidism, glucose tolerance abnormality and multiple congenital anomalies].",
+            "abstract": "We report a case of pseudoxanthoma elasticum (PXE) associated with asymptomatic multiple cerebral infarction on magnetic resonance imaging (MRI), endocrinological abnormalities and multiple congenital physical anomalies. A 40-year-old woman suddenly developed paresthesia in the right half of the body. Physical examination demonstrated loosening of the skin and yellowish papules in the neck and axilla, retinal angioid streaks, cardiac mitral regurgitation, congenital aplasia of the uterus and vagina, and congenital abduction palsy of the right eye. The biopsy of the papules in the neck showed typical features of PXE. Laboratory tests revealed positive antibodies to thyroglobulin and microsome, high TSH level with normal free T3 and T4, and impaired glucose tolerance. The laboratory data and the findings of ultrasonic examination on the thyroid suggested presence of Hashimoto's disease. MRI of the brain demonstrated multiple cerebral infarcts through they were asymptomatic. MRI failed to clarify the lesion responsible for the hemiparesthesia. Carotid arteriography showed slight stenosis with ulceration near the origin of the right internal carotid artery, and severe stenosis of the horizontal portion of the right middle cerebral artery. MRI study of the brain is recommended in PXE patients since the complication of brain pathology worsens the prognosis of the disease.",
+            "journal": "",
+            "publication_types": [
+              "Journal Article",
+              "English Abstract",
+              "Case Reports"
+            ],
+            "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/8252829/",
+            "europe_pmc_url": "https://europepmc.org/article/MED/8252829",
+            "is_preprint": false
+          },
+          {
+            "record_id": "PMID:42652372",
+            "source_databases": [
+              "Europe PMC"
+            ],
+            "pmid": "42652372",
+            "pmcid": "PMC13512408",
+            "doi": "10.3390/ijerph23081057",
+            "title": "Visceral Adiposity Is Independently Associated with Hypertension in Thai Adults: A Case-Control Study.",
+            "abstract": "<h4>Background</h4>Hypertension is a major public health challenge and a leading contributor to cardiovascular morbidity and mortality worldwide. Although obesity is a well-established risk factor for hypertension, the body composition characteristics most strongly associated with hypertension remain unclear. This study aimed to investigate the associations between body composition parameters and hypertension among Thai adults.<h4>Methods</h4>This case-control study included 208 Thai adults aged ≥18 years, comprising 103 normotensive individuals and 105 individuals with hypertension. Blood pressure indices included systolic blood pressure (SBP), diastolic blood pressure (DBP), pulse pressure (PP), mean arterial pressure (MAP), and rate-pressure product (RPP). Body composition was assessed using bioelectrical impedance analysis (BIA) and included overall and regional body composition parameters, including visceral fat level, fat mass, body fat percentage, and skeletal muscle mass. Differences between groups were examined, and multivariable logistic regression analyses were performed to identify factors independently associated with hypertension.<h4>Results</h4>Compared with normotensive participants, individuals with hypertension were significantly older (<i>p</i> < 0.001) and more likely to be male (<i>p</i> = 0.010). They also exhibited significantly greater adiposity-related characteristics, including higher body weight (<i>p</i> = 0.001), body mass index (<i>p</i> = 0.001), body fat percentage (<i>p</i> = 0.023), fat mass (<i>p</i> < 0.001), visceral fat level (<i>p</i> < 0.001), and waist-to-hip ratio (<i>p</i> = 0.037), together with higher SBP, DBP, PP, MAP, and RPP (all <i>p</i> < 0.001). In Model 3, older age (OR = 1.06, 95% CI: 1.04-1.09; <i>p</i> < 0.001), male sex (OR = 5.35, 95% CI: 1.69-16.95; <i>p</i> = 0.004), and higher visceral fat level (OR = 1.16, 95% CI: 1.06-1.26; <i>p</i> < 0.001) were associated with hypertension, whereas skeletal muscle mass was not (OR = 1.03, 95% CI: 0.95-1.12; <i>p</i> = 0.438). Each one-unit increase in visceral fat level was associated with a 16% increase in the odds of hypertension. The final model demonstrated acceptable discrimination (AUC = 0.79, 95% CI: 0.72-0.85).<h4>Conclusions</h4>A higher BIA-derived visceral fat level was associated with hypertension among Thai adults after adjustment for age, sex, and skeletal muscle mass, whereas skeletal muscle mass showed no independent association in the same model. These findings suggest that visceral fat distribution may provide complementary information in cardiometabolic assessment. However, prospective studies using imaging-based assessments are required to confirm these findings.",
+            "journal": "",
+            "publication_types": [
+              "Research Support, Non-U.S. Gov't",
+              "research-article",
+              "Journal Article"
+            ],
+            "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42652372/",
+            "europe_pmc_url": "https://europepmc.org/article/MED/42652372",
+            "is_preprint": false
+          },
+          {
+            "record_id": "DOI:10.21203/rs.3.rs-11065997/v1",
+            "source_databases": [
+              "Europe PMC"
+            ],
+            "pmid": null,
+            "pmcid": null,
+            "doi": "10.21203/rs.3.rs-11065997/v1",
+            "title": "Comparative Evaluation of Waist- to-Height Ratio, Body Mass Index, and Waist-to-Hip Ratio in an Adult Primary Care Population: A Cross-sectional Study",
+            "abstract": "<title>Abstract</title>  <p>Background  Body mass index (BMI) does not describe fat distribution. Waist-to-height ratio (WHtR) and waist-to-hip ratio (WHR) may provide complementary information about central adiposity in primary care. Objective  To compare the distributions and pairwise correlations of BMI, WHtR, and WHR and to describe the prevalence of dyslipidemia and hypertension in an adult primary care cohort. Methods  This cross-sectional study enrolled adults from two family medicine clinics affiliated with St. John Hospital and Medical Center in Detroit, Michigan. Standardized anthropometric measurements, blood pressure, and fasting laboratory values were obtained. Analyses used complete cases and included descriptive statistics and Pearson correlations among the three anthropometric indices. Results  Of 467 enrolled participants, 406 (86.9%) had complete data. The mean (SD) age was 50.1 (16.0) years; 193 (47.5%) were men and 213 (52.5%) were women. Mean (SD) BMI was 30.1 (6.9) kg/m2, WHtR was 0.61 (0.08), and WHR was 0.95 (0.09). Hypertension was present in 160 participants (39.4%) and dyslipidemia in 177 (43.6%). BMI and WHtR were strongly correlated (r = 0.893, p < 0.001); WHtR and WHR were moderately correlated (r = 0.346, p < 0.001); and BMI and WHR were weakly correlated (r = 0.156, p < 0.05). A WHtR threshold of 0.50 classified 57.6% of participants as having increased cardiometabolic risk, compared with 52.7% classified as obese by BMI. Conclusion  The three anthropometric indices were not interchangeable. WHtR tracked closely with BMI but produced a modestly higher screening yield, whereas WHR captured a less closely correlated dimension of body shape. WHtR may be a practical complement to BMI in primary care; outcome-specific regression or discrimination analyses are required before claiming predictive superiority for dyslipidemia or hypertension.</p>",
+            "journal": "",
+            "publication_types": [
+              "Preprint"
+            ],
+            "pubmed_url": null,
+            "europe_pmc_url": "https://europepmc.org/article/PPR/PPR1358239",
+            "is_preprint": true
+          }
+        ],
+        "supporting_evidence": [
+          {
+            "evidence_ref": "RESEARCH_RECORD:PMID:36928809",
+            "record_id": "PMID:36928809",
+            "relevance": "DIRECT",
+            "claim_polarity": "SUPPORTS_RELATIONSHIP",
+            "supported_variable_ids": [
+              "variable:clinical:body_measurements2_bmi",
+              "variable:clinical:body_measurements1_body_fat"
+            ],
+            "supporting_passages": [
+              "Obesity is the most extended metabolic alteration worldwide increasing the risk for the development of cardiometabolic alterations such as type 2 diabetes, hypertension, and dyslipidemia.",
+              "Greater accuracy of and accessibility to body composition techniques at the same time as increased knowledge and use of cardiometabolic risk factors is leading to a more refined phenotyping of patients with obesity."
+            ],
+            "rationale": "This review explicitly discusses body composition measurements (BMI, body adiposity) as tools for classifying obesity and assessing cardiometabolic risk (type 2 diabetes, hypertension, dyslipidemia). It directly links the Body Physical Examination variables (BMI, body fat) to the Cardiometabolic Health domain by arguing that body composition techniques improve cardiometabolic risk phenotyping.",
+            "citation": {
+              "record_id": "PMID:36928809",
+              "source_databases": [
+                "PubMed"
+              ],
+              "pmid": "36928809",
+              "pmcid": null,
+              "doi": null,
+              "title": "Relevance of body composition in phenotyping the obesities.",
+              "abstract": "Obesity is the most extended metabolic alteration worldwide increasing the risk for the development of cardiometabolic alterations such as type 2 diabetes, hypertension, and dyslipidemia. Body mass index (BMI) remains the most frequently used tool for classifying patients with obesity, but it does not accurately reflect body adiposity. In this document we review classical and new classification systems for phenotyping the obesities. Greater accuracy of and accessibility to body composition techniques at the same time as increased knowledge and use of cardiometabolic risk factors is leading to a more refined phenotyping of patients with obesity. It is time to incorporate these advances into routine clinical practice to better diagnose overweight and obesity, and to optimize the treatment of patients living with obesity.",
+              "journal": "Reviews in endocrine & metabolic disorders",
+              "publication_types": [
+                "Journal Article",
+                "Review",
+                "Research Support, Non-U.S. Gov't"
+              ],
+              "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/36928809/",
+              "is_preprint": false
+            },
+            "validation_status": "VALID"
+          },
+          {
+            "evidence_ref": "RESEARCH_RECORD:PMID:24438734",
+            "record_id": "PMID:24438734",
+            "relevance": "DIRECT",
+            "claim_polarity": "SUPPORTS_RELATIONSHIP",
+            "supported_variable_ids": [
+              "variable:clinical:body_measurements2_bmi",
+              "variable:clinical:body_measurements1_body_fat"
+            ],
+            "supporting_passages": [
+              "Individuals with normal body weight by body mass index (BMI) and high body fat percentage show a high degree of metabolic dysregulation.",
+              "This phenomenon, defined as normal weight obesity, is associated with a significantly higher risk of developing metabolic syndrome, cardiometabolic dysfunction and with higher mortality."
+            ],
+            "rationale": "This paper directly studies body fat percentage and BMI (both Body Physical Examination variables) in relation to cardiometabolic outcomes (metabolic syndrome, cardiometabolic dysfunction, mortality). It demonstrates that body composition measures beyond BMI are clinically meaningful for cardiometabolic risk stratification.",
+            "citation": {
+              "record_id": "PMID:24438734",
+              "source_databases": [
+                "PubMed"
+              ],
+              "pmid": "24438734",
+              "pmcid": null,
+              "doi": null,
+              "title": "The concept of normal weight obesity.",
+              "abstract": "Individuals with normal body weight by body mass index (BMI) and high body fat percentage show a high degree of metabolic dysregulation. This phenomenon, defined as normal weight obesity, is associated with a significantly higher risk of developing metabolic syndrome, cardiometabolic dysfunction and with higher mortality. Recently, we have also shown that coronary artery disease patients with normal BMI and central obesity have the highest mortality risk as compared to other adiposity patterns. Therefore, it is important to recognize these high-risk groups for better adiposity-based risk stratification. There is a need for an updated definition of obesity based on adiposity, not on body weight.",
+              "journal": "Progress in cardiovascular diseases",
+              "publication_types": [
+                "Journal Article",
+                "Research Support, Non-U.S. Gov't",
+                "Review"
+              ],
+              "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/24438734/",
+              "is_preprint": false
+            },
+            "validation_status": "VALID"
+          },
+          {
+            "evidence_ref": "RESEARCH_RECORD:PMID:22106927",
+            "record_id": "PMID:22106927",
+            "relevance": "DIRECT",
+            "claim_polarity": "SUPPORTS_RELATIONSHIP",
+            "supported_variable_ids": [
+              "variable:clinical:body_measurements2_waist_height_ratio",
+              "variable:clinical:body_measurements2_bmi",
+              "variable:clinical:phy_neu_exam_1_waistcirc_1"
+            ],
+            "supporting_passages": [
+              "For the first time, robust statistical evidence from studies involving more than 300 000 adults in several ethnic groups, shows the superiority of WHtR over WC and BMI for detecting cardiometabolic risk factors in both sexes.",
+              "WHtR had significantly greater discriminatory power compared with BMI."
+            ],
+            "rationale": "This meta-analysis directly evaluates waist-to-height ratio, waist circumference, and BMI (all Body Physical Examination variables) as screening tools for cardiometabolic risk factors including hypertension, type-2 diabetes, dyslipidaemia, metabolic syndrome, and cardiovascular outcomes. It provides strong evidence that these anthropometric measures are clinically meaningful for cardiometabolic risk detection.",
+            "citation": {
+              "record_id": "PMID:22106927",
+              "source_databases": [
+                "PubMed"
+              ],
+              "pmid": "22106927",
+              "pmcid": null,
+              "doi": null,
+              "title": "Waist-to-height ratio is a better screening tool than waist circumference and BMI for adult cardiometabolic risk factors: systematic review and meta-analysis.",
+              "abstract": "Our aim was to differentiate the screening potential of waist-to-height ratio (WHtR) and waist circumference (WC) for adult cardiometabolic risk in people of different nationalities and to compare both with body mass index (BMI). We undertook a systematic review and meta-analysis of studies that used receiver operating characteristics (ROC) curves for assessing the discriminatory power of anthropometric indices in distinguishing adults with hypertension, type-2 diabetes, dyslipidaemia, metabolic syndrome and general cardiovascular outcomes (CVD). Thirty one papers met the inclusion criteria. Using data on all outcomes, averaged within study group, WHtR had significantly greater discriminatory power compared with BMI. Compared with BMI, WC improved discrimination of adverse outcomes by 3% (P < 0.05) and WHtR improved discrimination by 4-5% over BMI (P < 0.01). Most importantly, statistical analysis of the within-study difference in AUC showed WHtR to be significantly better than WC for diabetes, hypertension, CVD and all outcomes (P < 0.005) in men and women. For the first time, robust statistical evidence from studies involving more than 300 000 adults in several ethnic groups, shows the superiority of WHtR over WC and BMI for detecting cardiometabolic risk factors in both sexes. Waist-to-height ratio should therefore be considered as a screening tool.",
+              "journal": "Obesity reviews : an official journal of the International Association for the Study of Obesity",
+              "publication_types": [
+                "Journal Article",
+                "Meta-Analysis",
+                "Systematic Review"
+              ],
+              "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/22106927/",
+              "is_preprint": false
+            },
+            "validation_status": "VALID"
+          },
+          {
+            "evidence_ref": "RESEARCH_RECORD:PMID:35308730",
+            "record_id": "PMID:35308730",
+            "relevance": "DIRECT",
+            "claim_polarity": "SUPPORTS_RELATIONSHIP",
+            "supported_variable_ids": [
+              "variable:clinical:body_measurements2_bmi",
+              "variable:clinical:phy_neu_exam_1_waistcirc_1",
+              "variable:clinical:body_measurements2_waist_hip_ratio"
+            ],
+            "supporting_passages": [
+              "With these classifications, we can assess risk for hypertension, diabetes, cancer, hypercholesterolemia, and other chronic diseases.",
+              "This brief review explores the associations between body mass index, waist circumference, and the waist-hip ratio as measurements and their capability as predictors for persistent conditions like diabetes and hypertension."
+            ],
+            "rationale": "This review directly examines BMI, waist circumference, and waist-hip ratio (all Body Physical Examination variables) as predictors of cardiometabolic conditions including hypertension, diabetes, and hypercholesterolemia. It supports the clinical utility of these anthropometric measures for cardiometabolic risk assessment.",
+            "citation": {
+              "record_id": "PMID:35308730",
+              "source_databases": [
+                "PubMed"
+              ],
+              "pmid": "35308730",
+              "pmcid": null,
+              "doi": null,
+              "title": "Body Mass Index (BMI): A Screening Tool Analysis.",
+              "abstract": "Body mass index (BMI), a measurement based on a person's height and weight, allows the classification of individuals into categories such as obese or overweight. With these classifications, we can assess risk for hypertension, diabetes, cancer, hypercholesterolemia, and other chronic diseases. Furthermore, childhood BMI serves as a prediction method for health and disease later in life. Along with BMI, researchers also study waist circumference and waist-to-hip ratio in correlation with the above-mentioned chronic illnesses. This brief review explores the associations between body mass index, waist circumference, and the waist-hip ratio as measurements and their capability as predictors for persistent conditions like diabetes and hypertension.",
+              "journal": "Cureus",
+              "publication_types": [
+                "Journal Article",
+                "Review"
+              ],
+              "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35308730/",
+              "is_preprint": false
+            },
+            "validation_status": "VALID"
+          },
+          {
+            "evidence_ref": "RESEARCH_RECORD:PMID:40756600",
+            "record_id": "PMID:40756600",
+            "relevance": "DIRECT",
+            "claim_polarity": "SUPPORTS_RELATIONSHIP",
+            "supported_variable_ids": [
+              "variable:clinical:body_measurements2_bmi"
+            ],
+            "supporting_passages": [
+              "the triglyceride glucose body mass index (TyG-BMI), incorporating obesity metrics, has emerged as a more robust predictor of IR.",
+              "This review synthesizes the pathophysiological mechanisms underlying TyG-BMI, alongside its clinical utility and cutting-edge research advancements in hypertension, coronary artery disease, stroke, diabetes, non-alcoholic fatty liver disease, hyperuricemia, and cancer."
+            ],
+            "rationale": "This review directly discusses BMI (a Body Physical Examination variable) as a component of the TyG-BMI index, which is used as a predictor of insulin resistance and associated with cardiometabolic conditions including hypertension, coronary artery disease, stroke, and diabetes. It supports the clinical relevance of BMI measurement for cardiometabolic risk stratification.",
+            "citation": {
+              "record_id": "PMID:40756600",
+              "source_databases": [
+                "PubMed"
+              ],
+              "pmid": "40756600",
+              "pmcid": null,
+              "doi": null,
+              "title": "Research status of triglyceride glucose-body mass index (TyG-BMI index).",
+              "abstract": "Insulin resistance (IR) represents a pivotal metabolic risk factor, with metabolic abnormalities intricately linked to increased predisposition to cardiovascular, digestive, and immune system disorders. While the triglyceride glucose (TyG) index is widely recognized as a simple and specific surrogate marker for IR, the triglyceride glucose body mass index (TyG-BMI), incorporating obesity metrics, has emerged as a more robust predictor of IR. Growing evidence underscores the strong association between TyG-BMI index and multisystem diseases that span cardiovascular, metabolic, and neoplastic pathways. Monitoring TyG-BMI index enables proactive management of lifestyle modifications, dietary interventions, and physical health strategies, thereby reducing disease prevalence. This review synthesizes the pathophysiological mechanisms underlying TyG-BMI, alongside its clinical utility and cutting-edge research advancements in hypertension, coronary artery disease, stroke, diabetes, non-alcoholic fatty liver disease, hyperuricemia, and cancer. Particular emphasis is placed on the role of TyG-BMI index in influencing disease progression, highlighting its potential as a transformative biomarker for risk stratification and therapeutic targeting across diverse medical disciplines.",
+              "journal": "Frontiers in cardiovascular medicine",
+              "publication_types": [
+                "Journal Article",
+                "Review"
+              ],
+              "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40756600/",
+              "is_preprint": false
+            },
+            "validation_status": "VALID"
+          },
+          {
+            "evidence_ref": "RESEARCH_RECORD:PMID:42652372",
+            "record_id": "PMID:42652372",
+            "relevance": "DIRECT",
+            "claim_polarity": "SUPPORTS_RELATIONSHIP",
+            "supported_variable_ids": [
+              "variable:clinical:body_measurements1_visceral_fat_level",
+              "variable:clinical:body_measurements1_body_fat",
+              "variable:clinical:body_measurements2_bmi",
+              "variable:clinical:body_measurements2_waist_hip_ratio",
+              "variable:clinical:body_measurements1_weight",
+              "variable:clinical:body_measurements2_muscle_mass"
+            ],
+            "supporting_passages": [
+              "In Model 3, older age (OR = 1.06, 95% CI: 1.04-1.09; <i>p</i> < 0.001), male sex (OR = 5.35, 95% CI: 1.69-16.95; <i>p</i> = 0.004), and higher visceral fat level (OR = 1.16, 95% CI: 1.06-1.26; <i>p</i> < 0.001) were associated with hypertension",
+              "A higher BIA-derived visceral fat level was associated with hypertension among Thai adults after adjustment for age, sex, and skeletal muscle mass, whereas skeletal muscle mass showed no independent association in the same model."
+            ],
+            "rationale": "This case-control study directly examines multiple Body Physical Examination variables (visceral fat level, body fat percentage, BMI, waist-to-hip ratio, body weight, skeletal muscle mass) in relation to hypertension (a core Cardiometabolic Health outcome). It provides quantitative evidence that visceral fat level is independently associated with hypertension, supporting the clinical meaningfulness of body composition measurements for cardiometabolic risk assessment.",
+            "citation": {
+              "record_id": "PMID:42652372",
+              "source_databases": [
+                "Europe PMC"
+              ],
+              "pmid": "42652372",
+              "pmcid": "PMC13512408",
+              "doi": "10.3390/ijerph23081057",
+              "title": "Visceral Adiposity Is Independently Associated with Hypertension in Thai Adults: A Case-Control Study.",
+              "abstract": "<h4>Background</h4>Hypertension is a major public health challenge and a leading contributor to cardiovascular morbidity and mortality worldwide. Although obesity is a well-established risk factor for hypertension, the body composition characteristics most strongly associated with hypertension remain unclear. This study aimed to investigate the associations between body composition parameters and hypertension among Thai adults.<h4>Methods</h4>This case-control study included 208 Thai adults aged ≥18 years, comprising 103 normotensive individuals and 105 individuals with hypertension. Blood pressure indices included systolic blood pressure (SBP), diastolic blood pressure (DBP), pulse pressure (PP), mean arterial pressure (MAP), and rate-pressure product (RPP). Body composition was assessed using bioelectrical impedance analysis (BIA) and included overall and regional body composition parameters, including visceral fat level, fat mass, body fat percentage, and skeletal muscle mass. Differences between groups were examined, and multivariable logistic regression analyses were performed to identify factors independently associated with hypertension.<h4>Results</h4>Compared with normotensive participants, individuals with hypertension were significantly older (<i>p</i> < 0.001) and more likely to be male (<i>p</i> = 0.010). They also exhibited significantly greater adiposity-related characteristics, including higher body weight (<i>p</i> = 0.001), body mass index (<i>p</i> = 0.001), body fat percentage (<i>p</i> = 0.023), fat mass (<i>p</i> < 0.001), visceral fat level (<i>p</i> < 0.001), and waist-to-hip ratio (<i>p</i> = 0.037), together with higher SBP, DBP, PP, MAP, and RPP (all <i>p</i> < 0.001). In Model 3, older age (OR = 1.06, 95% CI: 1.04-1.09; <i>p</i> < 0.001), male sex (OR = 5.35, 95% CI: 1.69-16.95; <i>p</i> = 0.004), and higher visceral fat level (OR = 1.16, 95% CI: 1.06-1.26; <i>p</i> < 0.001) were associated with hypertension, whereas skeletal muscle mass was not (OR = 1.03, 95% CI: 0.95-1.12; <i>p</i> = 0.438). Each one-unit increase in visceral fat level was associated with a 16% increase in the odds of hypertension. The final model demonstrated acceptable discrimination (AUC = 0.79, 95% CI: 0.72-0.85).<h4>Conclusions</h4>A higher BIA-derived visceral fat level was associated with hypertension among Thai adults after adjustment for age, sex, and skeletal muscle mass, whereas skeletal muscle mass showed no independent association in the same model. These findings suggest that visceral fat distribution may provide complementary information in cardiometabolic assessment. However, prospective studies using imaging-based assessments are required to confirm these findings.",
+              "journal": "",
+              "publication_types": [
+                "Research Support, Non-U.S. Gov't",
+                "research-article",
+                "Journal Article"
+              ],
+              "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42652372/",
+              "europe_pmc_url": "https://europepmc.org/article/MED/42652372",
+              "is_preprint": false
+            },
+            "validation_status": "VALID"
+          },
+          {
+            "evidence_ref": "RESEARCH_RECORD:DOI:10.21203/rs.3.rs-11065997/v1",
+            "record_id": "DOI:10.21203/rs.3.rs-11065997/v1",
+            "relevance": "DIRECT",
+            "claim_polarity": "SUPPORTS_RELATIONSHIP",
+            "supported_variable_ids": [
+              "variable:clinical:body_measurements2_waist_height_ratio",
+              "variable:clinical:body_measurements2_bmi",
+              "variable:clinical:body_measurements2_waist_hip_ratio"
+            ],
+            "supporting_passages": [
+              "A WHtR threshold of 0.50 classified 57.6% of participants as having increased cardiometabolic risk, compared with 52.7% classified as obese by BMI.",
+              "Hypertension was present in 160 participants (39.4%) and dyslipidemia in 177 (43.6%)."
+            ],
+            "rationale": "This cross-sectional study directly compares waist-to-height ratio, BMI, and waist-to-hip ratio (all Body Physical Examination variables) in relation to cardiometabolic outcomes (hypertension, dyslipidemia). It demonstrates that WHtR identifies a higher proportion of participants with increased cardiometabolic risk than BMI alone, supporting the clinical utility of these anthropometric measures for cardiometabolic screening.",
+            "citation": {
+              "record_id": "DOI:10.21203/rs.3.rs-11065997/v1",
+              "source_databases": [
+                "Europe PMC"
+              ],
+              "pmid": null,
+              "pmcid": null,
+              "doi": "10.21203/rs.3.rs-11065997/v1",
+              "title": "Comparative Evaluation of Waist- to-Height Ratio, Body Mass Index, and Waist-to-Hip Ratio in an Adult Primary Care Population: A Cross-sectional Study",
+              "abstract": "<title>Abstract</title>  <p>Background  Body mass index (BMI) does not describe fat distribution. Waist-to-height ratio (WHtR) and waist-to-hip ratio (WHR) may provide complementary information about central adiposity in primary care. Objective  To compare the distributions and pairwise correlations of BMI, WHtR, and WHR and to describe the prevalence of dyslipidemia and hypertension in an adult primary care cohort. Methods  This cross-sectional study enrolled adults from two family medicine clinics affiliated with St. John Hospital and Medical Center in Detroit, Michigan. Standardized anthropometric measurements, blood pressure, and fasting laboratory values were obtained. Analyses used complete cases and included descriptive statistics and Pearson correlations among the three anthropometric indices. Results  Of 467 enrolled participants, 406 (86.9%) had complete data. The mean (SD) age was 50.1 (16.0) years; 193 (47.5%) were men and 213 (52.5%) were women. Mean (SD) BMI was 30.1 (6.9) kg/m2, WHtR was 0.61 (0.08), and WHR was 0.95 (0.09). Hypertension was present in 160 participants (39.4%) and dyslipidemia in 177 (43.6%). BMI and WHtR were strongly correlated (r = 0.893, p < 0.001); WHtR and WHR were moderately correlated (r = 0.346, p < 0.001); and BMI and WHR were weakly correlated (r = 0.156, p < 0.05). A WHtR threshold of 0.50 classified 57.6% of participants as having increased cardiometabolic risk, compared with 52.7% classified as obese by BMI. Conclusion  The three anthropometric indices were not interchangeable. WHtR tracked closely with BMI but produced a modestly higher screening yield, whereas WHR captured a less closely correlated dimension of body shape. WHtR may be a practical complement to BMI in primary care; outcome-specific regression or discrimination analyses are required before claiming predictive superiority for dyslipidemia or hypertension.</p>",
+              "journal": "",
+              "publication_types": [
+                "Preprint"
+              ],
+              "pubmed_url": null,
+              "europe_pmc_url": "https://europepmc.org/article/PPR/PPR1358239",
+              "is_preprint": true
+            },
+            "validation_status": "VALID"
+          }
+        ],
+        "counterevidence": [],
+        "mixed_evidence": [],
+        "validation_errors": [],
+        "model_audit": [
+          {
+            "model": "qwen3.8:27b",
+            "endpoint": "private_llm_endpoint",
+            "latency_seconds": 56.015,
+            "usage": {
+              "prompt_tokens": 7904,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "completion_tokens": 4471,
+              "total_tokens": 12375
+            },
+            "raw_content": "{\"subgroup_id\":\"subgroup:clinical:3\",\"domain_id\":\"cardiometabolic_health\",\"question\":\"Does published literature support a clinically meaningful relationship between the CBR subgroup 'Body Physical Examination' and the predefined domain 'Cardiometabolic Health', and is that relationship direct, indirect, or contextual?\",\"article_assessments\":[{\"record_id\":\"PMID:36928809\",\"relevance\":\"DIRECT\",\"claim_polarity\":\"SUPPORTS_RELATIONSHIP\",\"supported_variable_ids\":[\"variable:clinical:body_measurements2_bmi\",\"variable:clinical:body_measurements1_body_fat\"],\"supporting_passages\":[\"Obesity is the most extended metabolic alteration worldwide increasing the risk for the development of cardiometabolic alterations such as type 2 diabetes, hypertension, and dyslipidemia.\",\"Greater accuracy of and accessibility to body composition techniques at the same time as increased knowledge and use of cardiometabolic risk factors is leading to a more refined phenotyping of patients with obesity.\"],\"rationale\":\"This review explicitly discusses body composition measurements (BMI, body adiposity) as tools for classifying obesity and assessing cardiometabolic risk (type 2 diabetes, hypertension, dyslipidemia). It directly links the Body Physical Examination variables (BMI, body fat) to the Cardiometabolic Health domain by arguing that body composition techniques improve cardiometabolic risk phenotyping.\"},{\"record_id\":\"PMID:24438734\",\"relevance\":\"DIRECT\",\"claim_polarity\":\"SUPPORTS_RELATIONSHIP\",\"supported_variable_ids\":[\"variable:clinical:body_measurements2_bmi\",\"variable:clinical:body_measurements1_body_fat\"],\"supporting_passages\":[\"Individuals with normal body weight by body mass index (BMI) and high body fat percentage show a high degree of metabolic dysregulation.\",\"This phenomenon, defined as normal weight obesity, is associated with a significantly higher risk of developing metabolic syndrome, cardiometabolic dysfunction and with higher mortality.\"],\"rationale\":\"This paper directly studies body fat percentage and BMI (both Body Physical Examination variables) in relation to cardiometabolic outcomes (metabolic syndrome, cardiometabolic dysfunction, mortality). It demonstrates that body composition measures beyond BMI are clinically meaningful for cardiometabolic risk stratification.\"},{\"record_id\":\"PMID:22106927\",\"relevance\":\"DIRECT\",\"claim_polarity\":\"SUPPORTS_RELATIONSHIP\",\"supported_variable_ids\":[\"variable:clinical:body_measurements2_waist_height_ratio\",\"variable:clinical:body_measurements2_bmi\",\"variable:clinical:phy_neu_exam_1_waistcirc_1\"],\"supporting_passages\":[\"For the first time, robust statistical evidence from studies involving more than 300 000 adults in several ethnic groups, shows the superiority of WHtR over WC and BMI for detecting cardiometabolic risk factors in both sexes.\",\"WHtR had significantly greater discriminatory power compared with BMI.\"],\"rationale\":\"This meta-analysis directly evaluates waist-to-height ratio, waist circumference, and BMI (all Body Physical Examination variables) as screening tools for cardiometabolic risk factors including hypertension, type-2 diabetes, dyslipidaemia, metabolic syndrome, and cardiovascular outcomes. It provides strong evidence that these anthropometric measures are clinically meaningful for cardiometabolic risk detection.\"},{\"record_id\":\"PMID:35308730\",\"relevance\":\"DIRECT\",\"claim_polarity\":\"SUPPORTS_RELATIONSHIP\",\"supported_variable_ids\":[\"variable:clinical:body_measurements2_bmi\",\"variable:clinical:phy_neu_exam_1_waistcirc_1\",\"variable:clinical:body_measurements2_waist_hip_ratio\"],\"supporting_passages\":[\"With these classifications, we can assess risk for hypertension, diabetes, cancer, hypercholesterolemia, and other chronic diseases.\",\"This brief review explores the associations between body mass index, waist circumference, and the waist-hip ratio as measurements and their capability as predictors for persistent conditions like diabetes and hypertension.\"],\"rationale\":\"This review directly examines BMI, waist circumference, and waist-hip ratio (all Body Physical Examination variables) as predictors of cardiometabolic conditions including hypertension, diabetes, and hypercholesterolemia. It supports the clinical utility of these anthropometric measures for cardiometabolic risk assessment.\"},{\"record_id\":\"PMID:40756600\",\"relevance\":\"DIRECT\",\"claim_polarity\":\"SUPPORTS_RELATIONSHIP\",\"supported_variable_ids\":[\"variable:clinical:body_measurements2_bmi\"],\"supporting_passages\":[\"the triglyceride glucose body mass index (TyG-BMI), incorporating obesity metrics, has emerged as a more robust predictor of IR.\",\"This review synthesizes the pathophysiological mechanisms underlying TyG-BMI, alongside its clinical utility and cutting-edge research advancements in hypertension, coronary artery disease, stroke, diabetes, non-alcoholic fatty liver disease, hyperuricemia, and cancer.\"],\"rationale\":\"This review directly discusses BMI (a Body Physical Examination variable) as a component of the TyG-BMI index, which is used as a predictor of insulin resistance and associated with cardiometabolic conditions including hypertension, coronary artery disease, stroke, and diabetes. It supports the clinical relevance of BMI measurement for cardiometabolic risk stratification.\"},{\"record_id\":\"PMID:42433980\",\"relevance\":\"NOT_RELEVANT\",\"claim_polarity\":\"NOT_APPLICABLE\",\"supported_variable_ids\":[],\"supporting_passages\":[],\"rationale\":\"This case report describes a dermatological condition (acquired reactive perforating collagenosis) in a patient with comorbidities including diabetes and heart failure. The physical examination described is dermatological (skin lesions, papules, keratotic plugs) and not related to body composition or anthropometric measurements. The cardiometabolic comorbidities are incidental context for the skin condition, not the subject of study. The paper does not study Body Physical Examination variables in relation to Cardiometabolic Health.\"},{\"record_id\":\"PMID:39453079\",\"relevance\":\"NOT_RELEVANT\",\"claim_polarity\":\"NOT_APPLICABLE\",\"supported_variable_ids\":[],\"supporting_passages\":[],\"rationale\":\"This is a veterinary case report about minoxidil toxicosis in a cat treated with hemodialysis. It does not involve human Body Physical Examination variables or the Cardiometabolic Health domain. The physical examination described (respiratory pattern, mucous membranes, temperature) is acute toxicological assessment in an animal, not anthropometric or body composition measurement.\"},{\"record_id\":\"PMID:8252829\",\"relevance\":\"NOT_RELEVANT\",\"claim_polarity\":\"NOT_APPLICABLE\",\"supported_variable_ids\":[],\"supporting_passages\":[],\"rationale\":\"This case report describes pseudoxanthoma elasticum (a genetic skin disorder) with incidental findings of impaired glucose tolerance and cerebral infarcts. The physical examination described is dermatological (skin loosening, yellowish papules, retinal angioid streaks) and congenital anomaly assessment. It does not study body composition or anthropometric measurements as predictors of cardiometabolic health. The glucose tolerance abnormality is a comorbidity finding, not a studied relationship between examination measures and cardiometabolic outcomes.\"},{\"record_id\":\"PMID:42652372\",\"relevance\":\"DIRECT\",\"claim_polarity\":\"SUPPORTS_RELATIONSHIP\",\"supported_variable_ids\":[\"variable:clinical:body_measurements1_visceral_fat_level\",\"variable:clinical:body_measurements1_body_fat\",\"variable:clinical:body_measurements2_bmi\",\"variable:clinical:body_measurements2_waist_hip_ratio\",\"variable:clinical:body_measurements1_weight\",\"variable:clinical:body_measurements2_muscle_mass\"],\"supporting_passages\":[\"In Model 3, older age (OR = 1.06, 95% CI: 1.04-1.09; p < 0.001), male sex (OR = 5.35, 95% CI: 1.69-16.95; p = 0.004), and higher visceral fat level (OR = 1.16, 95% CI: 1.06-1.26; p < 0.001) were associated with hypertension\",\"A higher BIA-derived visceral fat level was associated with hypertension among Thai adults after adjustment for age, sex, and skeletal muscle mass, whereas skeletal muscle mass showed no independent association in the same model.\"],\"rationale\":\"This case-control study directly examines multiple Body Physical Examination variables (visceral fat level, body fat percentage, BMI, waist-to-hip ratio, body weight, skeletal muscle mass) in relation to hypertension (a core Cardiometabolic Health outcome). It provides quantitative evidence that visceral fat level is independently associated with hypertension, supporting the clinical meaningfulness of body composition measurements for cardiometabolic risk assessment.\"},{\"record_id\":\"DOI:10.21203/rs.3.rs-11065997/v1\",\"relevance\":\"DIRECT\",\"claim_polarity\":\"SUPPORTS_RELATIONSHIP\",\"supported_variable_ids\":[\"variable:clinical:body_measurements2_waist_height_ratio\",\"variable:clinical:body_measurements2_bmi\",\"variable:clinical:body_measurements2_waist_hip_ratio\"],\"supporting_passages\":[\"A WHtR threshold of 0.50 classified 57.6% of participants as having increased cardiometabolic risk, compared with 52.7% classified as obese by BMI.\",\"Hypertension was present in 160 participants (39.4%) and dyslipidemia in 177 (43.6%).\"],\"rationale\":\"This cross-sectional study directly compares waist-to-height ratio, BMI, and waist-to-hip ratio (all Body Physical Examination variables) in relation to cardiometabolic outcomes (hypertension, dyslipidemia). It demonstrates that WHtR identifies a higher proportion of participants with increased cardiometabolic risk than BMI alone, supporting the clinical utility of these anthropometric measures for cardiometabolic screening.\"}]}",
+            "validation_errors_after_attempt": [
+              "PMID PMID:42652372 passage is not an exact substring of the supplied record: 'In Model 3, older age (OR = 1.06, 95% CI: 1.04-1.09; p < 0.001), male sex (OR = 5.35, 95% CI: 1.69-16.95; p = 0.004), and higher visceral fat level (OR = 1.16, 95% CI: 1.06-1.26; p < 0.001) were associated with hypertension'"
+            ]
+          },
+          {
+            "model": "qwen3.8:27b",
+            "endpoint": "private_llm_endpoint",
+            "latency_seconds": 48.85,
+            "usage": {
+              "prompt_tokens": 10343,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "completion_tokens": 3843,
+              "total_tokens": 14186
+            },
+            "raw_content": "{\"subgroup_id\": \"subgroup:clinical:3\", \"domain_id\": \"cardiometabolic_health\", \"question\": \"Does published literature support a clinically meaningful relationship between the CBR subgroup 'Body Physical Examination' and the predefined domain 'Cardiometabolic Health', and is that relationship direct, indirect, or contextual?\", \"article_assessments\": [{\"record_id\": \"PMID:36928809\", \"relevance\": \"DIRECT\", \"claim_polarity\": \"SUPPORTS_RELATIONSHIP\", \"supported_variable_ids\": [\"variable:clinical:body_measurements2_bmi\", \"variable:clinical:body_measurements1_body_fat\"], \"supporting_passages\": [\"Obesity is the most extended metabolic alteration worldwide increasing the risk for the development of cardiometabolic alterations such as type 2 diabetes, hypertension, and dyslipidemia.\", \"Greater accuracy of and accessibility to body composition techniques at the same time as increased knowledge and use of cardiometabolic risk factors is leading to a more refined phenotyping of patients with obesity.\"], \"rationale\": \"This review explicitly discusses body composition measurements (BMI, body adiposity) as tools for classifying obesity and assessing cardiometabolic risk (type 2 diabetes, hypertension, dyslipidemia). It directly links the Body Physical Examination variables (BMI, body fat) to the Cardiometabolic Health domain by arguing that body composition techniques improve cardiometabolic risk phenotyping.\"}, {\"record_id\": \"PMID:24438734\", \"relevance\": \"DIRECT\", \"claim_polarity\": \"SUPPORTS_RELATIONSHIP\", \"supported_variable_ids\": [\"variable:clinical:body_measurements2_bmi\", \"variable:clinical:body_measurements1_body_fat\"], \"supporting_passages\": [\"Individuals with normal body weight by body mass index (BMI) and high body fat percentage show a high degree of metabolic dysregulation.\", \"This phenomenon, defined as normal weight obesity, is associated with a significantly higher risk of developing metabolic syndrome, cardiometabolic dysfunction and with higher mortality.\"], \"rationale\": \"This paper directly studies body fat percentage and BMI (both Body Physical Examination variables) in relation to cardiometabolic outcomes (metabolic syndrome, cardiometabolic dysfunction, mortality). It demonstrates that body composition measures beyond BMI are clinically meaningful for cardiometabolic risk stratification.\"}, {\"record_id\": \"PMID:22106927\", \"relevance\": \"DIRECT\", \"claim_polarity\": \"SUPPORTS_RELATIONSHIP\", \"supported_variable_ids\": [\"variable:clinical:body_measurements2_waist_height_ratio\", \"variable:clinical:body_measurements2_bmi\", \"variable:clinical:phy_neu_exam_1_waistcirc_1\"], \"supporting_passages\": [\"For the first time, robust statistical evidence from studies involving more than 300 000 adults in several ethnic groups, shows the superiority of WHtR over WC and BMI for detecting cardiometabolic risk factors in both sexes.\", \"WHtR had significantly greater discriminatory power compared with BMI.\"], \"rationale\": \"This meta-analysis directly evaluates waist-to-height ratio, waist circumference, and BMI (all Body Physical Examination variables) as screening tools for cardiometabolic risk factors including hypertension, type-2 diabetes, dyslipidaemia, metabolic syndrome, and cardiovascular outcomes. It provides strong evidence that these anthropometric measures are clinically meaningful for cardiometabolic risk detection.\"}, {\"record_id\": \"PMID:35308730\", \"relevance\": \"DIRECT\", \"claim_polarity\": \"SUPPORTS_RELATIONSHIP\", \"supported_variable_ids\": [\"variable:clinical:body_measurements2_bmi\", \"variable:clinical:phy_neu_exam_1_waistcirc_1\", \"variable:clinical:body_measurements2_waist_hip_ratio\"], \"supporting_passages\": [\"With these classifications, we can assess risk for hypertension, diabetes, cancer, hypercholesterolemia, and other chronic diseases.\", \"This brief review explores the associations between body mass index, waist circumference, and the waist-hip ratio as measurements and their capability as predictors for persistent conditions like diabetes and hypertension.\"], \"rationale\": \"This review directly examines BMI, waist circumference, and waist-hip ratio (all Body Physical Examination variables) as predictors of cardiometabolic conditions including hypertension, diabetes, and hypercholesterolemia. It supports the clinical utility of these anthropometric measures for cardiometabolic risk assessment.\"}, {\"record_id\": \"PMID:40756600\", \"relevance\": \"DIRECT\", \"claim_polarity\": \"SUPPORTS_RELATIONSHIP\", \"supported_variable_ids\": [\"variable:clinical:body_measurements2_bmi\"], \"supporting_passages\": [\"the triglyceride glucose body mass index (TyG-BMI), incorporating obesity metrics, has emerged as a more robust predictor of IR.\", \"This review synthesizes the pathophysiological mechanisms underlying TyG-BMI, alongside its clinical utility and cutting-edge research advancements in hypertension, coronary artery disease, stroke, diabetes, non-alcoholic fatty liver disease, hyperuricemia, and cancer.\"], \"rationale\": \"This review directly discusses BMI (a Body Physical Examination variable) as a component of the TyG-BMI index, which is used as a predictor of insulin resistance and associated with cardiometabolic conditions including hypertension, coronary artery disease, stroke, and diabetes. It supports the clinical relevance of BMI measurement for cardiometabolic risk stratification.\"}, {\"record_id\": \"PMID:42433980\", \"relevance\": \"NOT_RELEVANT\", \"claim_polarity\": \"NOT_APPLICABLE\", \"supported_variable_ids\": [], \"supporting_passages\": [], \"rationale\": \"This case report describes a dermatological condition (acquired reactive perforating collagenosis) in a patient with comorbidities including diabetes and heart failure. The physical examination described is dermatological (skin lesions, papules, keratotic plugs) and not related to body composition or anthropometric measurements. The cardiometabolic comorbidities are incidental context for the skin condition, not the subject of study. The paper does not study Body Physical Examination variables in relation to Cardiometabolic Health.\"}, {\"record_id\": \"PMID:39453079\", \"relevance\": \"NOT_RELEVANT\", \"claim_polarity\": \"NOT_APPLICABLE\", \"supported_variable_ids\": [], \"supporting_passages\": [], \"rationale\": \"This is a veterinary case report about minoxidil toxicosis in a cat treated with hemodialysis. It does not involve human Body Physical Examination variables or the Cardiometabolic Health domain. The physical examination described (respiratory pattern, mucous membranes, temperature) is acute toxicological assessment in an animal, not anthropometric or body composition measurement.\"}, {\"record_id\": \"PMID:8252829\", \"relevance\": \"NOT_RELEVANT\", \"claim_polarity\": \"NOT_APPLICABLE\", \"supported_variable_ids\": [], \"supporting_passages\": [], \"rationale\": \"This case report describes pseudoxanthoma elasticum (a genetic skin disorder) with incidental findings of impaired glucose tolerance and cerebral infarcts. The physical examination described is dermatological (skin loosening, yellowish papules, retinal angioid streaks) and congenital anomaly assessment. It does not study body composition or anthropometric measurements as predictors of cardiometabolic health. The glucose tolerance abnormality is a comorbidity finding, not a studied relationship between examination measures and cardiometabolic outcomes.\"}, {\"record_id\": \"PMID:42652372\", \"relevance\": \"DIRECT\", \"claim_polarity\": \"SUPPORTS_RELATIONSHIP\", \"supported_variable_ids\": [\"variable:clinical:body_measurements1_visceral_fat_level\", \"variable:clinical:body_measurements1_body_fat\", \"variable:clinical:body_measurements2_bmi\", \"variable:clinical:body_measurements2_waist_hip_ratio\", \"variable:clinical:body_measurements1_weight\", \"variable:clinical:body_measurements2_muscle_mass\"], \"supporting_passages\": [\"In Model 3, older age (OR = 1.06, 95% CI: 1.04-1.09; <i>p</i> < 0.001), male sex (OR = 5.35, 95% CI: 1.69-16.95; <i>p</i> = 0.004), and higher visceral fat level (OR = 1.16, 95% CI: 1.06-1.26; <i>p</i> < 0.001) were associated with hypertension\", \"A higher BIA-derived visceral fat level was associated with hypertension among Thai adults after adjustment for age, sex, and skeletal muscle mass, whereas skeletal muscle mass showed no independent association in the same model.\"], \"rationale\": \"This case-control study directly examines multiple Body Physical Examination variables (visceral fat level, body fat percentage, BMI, waist-to-hip ratio, body weight, skeletal muscle mass) in relation to hypertension (a core Cardiometabolic Health outcome). It provides quantitative evidence that visceral fat level is independently associated with hypertension, supporting the clinical meaningfulness of body composition measurements for cardiometabolic risk assessment.\"}, {\"record_id\": \"DOI:10.21203/rs.3.rs-11065997/v1\", \"relevance\": \"DIRECT\", \"claim_polarity\": \"SUPPORTS_RELATIONSHIP\", \"supported_variable_ids\": [\"variable:clinical:body_measurements2_waist_height_ratio\", \"variable:clinical:body_measurements2_bmi\", \"variable:clinical:body_measurements2_waist_hip_ratio\"], \"supporting_passages\": [\"A WHtR threshold of 0.50 classified 57.6% of participants as having increased cardiometabolic risk, compared with 52.7% classified as obese by BMI.\", \"Hypertension was present in 160 participants (39.4%) and dyslipidemia in 177 (43.6%).\"], \"rationale\": \"This cross-sectional study directly compares waist-to-height ratio, BMI, and waist-to-hip ratio (all Body Physical Examination variables) in relation to cardiometabolic outcomes (hypertension, dyslipidemia). It demonstrates that WHtR identifies a higher proportion of participants with increased cardiometabolic risk than BMI alone, supporting the clinical utility of these anthropometric measures for cardiometabolic screening.\"}]}",
+            "validation_errors_after_attempt": []
+          }
+        ],
+        "limitations": [
+          "Beta searches PubMed titles and abstracts only; absence of evidence is not evidence of no relationship.",
+          "Retrieval relevance and publication quality are not yet combined into an evidence-quality score.",
+          "Every accepted relationship remains a proposal requiring clinician review."
+        ]
+      }
+    }
+  ],
+  "failures": [
+    {
+      "subgroup_id": "subgroup:clinical:12",
+      "error_type": "JSONDecodeError",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    }
+  ],
+  "elapsed_seconds": 342.89,
+  "membership_decision_made": false
+}

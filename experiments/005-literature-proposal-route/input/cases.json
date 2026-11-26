@@ -1,0 +1,49 @@
+{
+  "domain": {
+    "id": "domain:cardiometabolic_health",
+    "label": "Cardiometabolic Health"
+  },
+  "source_catalogue": "external_local_catalogue/subgroup_evidence.jsonl",
+  "cases": [
+    {
+      "subgroup_id": "subgroup:bbc:1",
+      "subgroup_label": "Glucose Profile",
+      "instrument": "Blood Biochemistry",
+      "expected_scope": "variable_level_or_partial_subgroup",
+      "target_variables": [
+        "HbA1c- Glycated Haemoglobin",
+        "Estimated Average Glucose (eAG)",
+        "Glucose Fasting",
+        "Insulin - Fasting",
+        "C-Peptide - Fasting"
+      ]
+    },
+    {
+      "subgroup_id": "subgroup:clinical:3",
+      "subgroup_label": "Body Physical Examination",
+      "instrument": "Clinical Assessment",
+      "expected_scope": "partial_subgroup",
+      "target_variables": [
+        "Standing height",
+        "Waist circumference",
+        "Hip circumference",
+        "Mid upper arm circumference",
+        "Calf circumference",
+        "Skin-fold thickness"
+      ],
+      "scope_warning": "The subgroup contains 46 heterogeneous variables; evidence for waist or adiposity must not be propagated to every variable."
+    },
+    {
+      "subgroup_id": "subgroup:clinical:12",
+      "subgroup_label": "Global Physical Activity Questionnaire",
+      "instrument": "Clinical Assessment",
+      "expected_scope": "variable_family_or_partial_subgroup",
+      "target_variables": [
+        "Physical activity",
+        "Moderate physical activity",
+        "Vigorous physical activity",
+        "Sedentary behaviour"
+      ]
+    }
+  ]
+}

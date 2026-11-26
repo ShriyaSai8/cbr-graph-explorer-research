@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["subgroup_id", "domain_id", "question", "article_assessments"],
+  "additionalProperties": false,
+  "properties": {
+    "subgroup_id": {"type": "string", "minLength": 1},
+    "domain_id": {"type": "string", "minLength": 1},
+    "question": {"type": "string", "minLength": 1},
+    "article_assessments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["record_id", "relevance", "claim_polarity", "supported_variable_ids", "supporting_passages", "rationale"],
+        "additionalProperties": false,
+        "properties": {
+          "record_id": {"type": "string", "pattern": "^(PMID|PMCID|DOI|EPMC):.+$"},
+          "relevance": {"enum": ["DIRECT", "INDIRECT", "CONTEXTUAL", "NOT_RELEVANT"]},
+          "claim_polarity": {"enum": ["SUPPORTS_RELATIONSHIP", "DOES_NOT_SUPPORT", "MIXED", "NOT_APPLICABLE"]},
+          "supported_variable_ids": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {"type": "string", "minLength": 1}
+          },
+          "supporting_passages": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {"type": "string", "minLength": 8}
+          },
+          "rationale": {"type": "string", "minLength": 1}
+        }
+      }
+    }
+  }
+}

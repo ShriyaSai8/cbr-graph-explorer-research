@@ -1,0 +1,15 @@
+{
+  "experiment": "005-literature-proposal-route",
+  "domain_id": "cardiometabolic_health",
+  "model": "qwen3.8:27b",
+  "cases": [],
+  "failures": [
+    {
+      "subgroup_id": "subgroup:clinical:12",
+      "error_type": "JSONDecodeError",
+      "error": "Unterminated string starting at: line 1 column 13762 (char 13761)"
+    }
+  ],
+  "elapsed_seconds": 142.44,
+  "membership_decision_made": false
+}

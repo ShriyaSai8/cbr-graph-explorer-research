@@ -1,0 +1,20 @@
+{
+  "schema_version": "0.1.0",
+  "proposal_generation": {
+    "model": "qwen3.8:27b",
+    "temperature": 0,
+    "max_output_tokens": 6000,
+    "maximum_attempts": 2
+  },
+  "confidence_caps": {
+    "metadata_only": 0.7,
+    "metadata_plus_ontology": 0.85,
+    "metadata_plus_research": 0.85,
+    "multiple_independent_supporting_channels": 0.95
+  },
+  "notes": [
+    "Agent confidence is advisory and never replaces deterministic recommendation scoring.",
+    "A proposal supported only by CBR metadata or mappings cannot exceed the metadata-only cap.",
+    "All proposals require human review regardless of confidence."
+  ]
+}

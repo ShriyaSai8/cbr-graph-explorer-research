@@ -1,0 +1,30 @@
+{
+  "schema_version": "0.1.0",
+  "sources": ["PubMed", "Europe PMC"],
+  "europe_pmc_retmax_per_query": 10,
+  "retmax_per_query": 10,
+  "maximum_articles_for_llm": 15,
+  "maximum_articles_per_source_for_llm": 3,
+  "maximum_queries": 3,
+  "domain_search_terms": {
+    "cardiometabolic_health": ["cardiometabolic", "cardiovascular", "blood pressure", "hypertension", "glucose", "diabetes", "lipid", "metabolic risk"],
+    "physical_function_frailty": ["physical function", "frailty", "mobility", "gait", "balance", "muscle strength", "functional decline"],
+    "brain_cognitive_health": ["cognitive function", "cognition", "brain health", "memory", "executive function", "neurological status", "cognitive impairment"],
+    "mental_health_wellbeing": ["mental health", "psychological wellbeing", "depression", "anxiety", "mood", "quality of life", "neuropsychiatric symptoms"],
+    "respiratory_health": ["respiratory health", "pulmonary function", "lung function", "spirometry", "airway", "respiratory symptoms", "respiratory disease"]
+  },
+  "publication_types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review",
+    "Clinical Trial",
+    "Observational Study"
+  ],
+  "relevance_labels": ["DIRECT", "INDIRECT", "CONTEXTUAL", "NOT_RELEVANT"],
+  "notes": [
+    "The beta is domain-neutral and must not assume neurodegeneration, ageing, or any researcher hypothesis.",
+    "PubMed title and abstract text are the only literature evidence used in the beta.",
+    "An exact supporting passage is required for every supported claim.",
+    "Literature evidence proposes subgroup-domain relevance; it never approves membership."
+  ]
+}

@@ -1,0 +1,479 @@
+{
+  "experiment": "005-literature-proposal-route",
+  "domain_id": "cardiometabolic_health",
+  "model": "qwen3.8:27b",
+  "cases": [
+    {
+      "subgroup_id": "subgroup:clinical:12",
+      "artifact": {
+        "schema_version": "0.1.0",
+        "status": "VALIDATED",
+        "subgroup_id": "subgroup:clinical:12",
+        "domain_id": "cardiometabolic_health",
+        "question": "Does published literature support a clinically meaningful relationship between the CBR subgroup 'Global Physical Activity Questionnaire' and the predefined domain 'Cardiometabolic Health', and is that relationship direct, indirect, or contextual?",
+        "queries": [
+          "\"Global Physical Activity Questionnaire\"[Title/Abstract] AND (\"cardiometabolic\"[Title/Abstract] OR \"cardiovascular\"[Title/Abstract] OR \"blood pressure\"[Title/Abstract] OR \"hypertension\"[Title/Abstract] OR \"glucose\"[Title/Abstract] OR \"diabetes\"[Title/Abstract] OR \"lipid\"[Title/Abstract] OR \"metabolic risk\"[Title/Abstract])",
+          "(\"family history family response\"[Title/Abstract] OR \"family history family response rm\"[Title/Abstract] OR \"gpaq0 comments\"[Title/Abstract] OR \"gpaq0 early life\"[Title/Abstract] OR \"gpaq0 increase heartrate sports vigorous intensity\"[Title/Abstract] OR \"gpaq0 late life\"[Title/Abstract] OR \"gpaq0 mid life\"[Title/Abstract] OR \"gpaq0 n days early life\"[Title/Abstract] OR \"gpaq0 n days late life\"[Title/Abstract] OR \"gpaq0 n days mid life\"[Title/Abstract] OR \"gpaq0 sitting recline day\"[Title/Abstract] OR \"gpaq0 sports vigorous intensity\"[Title/Abstract]) AND (\"cardiometabolic\"[Title/Abstract] OR \"cardiovascular\"[Title/Abstract] OR \"blood pressure\"[Title/Abstract] OR \"hypertension\"[Title/Abstract] OR \"glucose\"[Title/Abstract] OR \"diabetes\"[Title/Abstract] OR \"lipid\"[Title/Abstract] OR \"metabolic risk\"[Title/Abstract])"
+        ],
+        "search_audit": [
+          {
+            "query": "\"Global Physical Activity Questionnaire\"[Title/Abstract] AND (\"cardiometabolic\"[Title/Abstract] OR \"cardiovascular\"[Title/Abstract] OR \"blood pressure\"[Title/Abstract] OR \"hypertension\"[Title/Abstract] OR \"glucose\"[Title/Abstract] OR \"diabetes\"[Title/Abstract] OR \"lipid\"[Title/Abstract] OR \"metabolic risk\"[Title/Abstract])",
+            "returned_pmids": [
+              "36014830",
+              "36834222",
+              "33484984",
+              "38648906",
+              "41394024",
+              "37167293",
+              "39138393",
+              "41664007",
+              "36756685",
+              "40993636"
+            ]
+          },
+          {
+            "query": "(\"family history family response\"[Title/Abstract] OR \"family history family response rm\"[Title/Abstract] OR \"gpaq0 comments\"[Title/Abstract] OR \"gpaq0 early life\"[Title/Abstract] OR \"gpaq0 increase heartrate sports vigorous intensity\"[Title/Abstract] OR \"gpaq0 late life\"[Title/Abstract] OR \"gpaq0 mid life\"[Title/Abstract] OR \"gpaq0 n days early life\"[Title/Abstract] OR \"gpaq0 n days late life\"[Title/Abstract] OR \"gpaq0 n days mid life\"[Title/Abstract] OR \"gpaq0 sitting recline day\"[Title/Abstract] OR \"gpaq0 sports vigorous intensity\"[Title/Abstract]) AND (\"cardiometabolic\"[Title/Abstract] OR \"cardiovascular\"[Title/Abstract] OR \"blood pressure\"[Title/Abstract] OR \"hypertension\"[Title/Abstract] OR \"glucose\"[Title/Abstract] OR \"diabetes\"[Title/Abstract] OR \"lipid\"[Title/Abstract] OR \"metabolic risk\"[Title/Abstract])",
+            "returned_pmids": []
+          },
+          {
+            "source": "Europe PMC",
+            "query": "TITLE_ABS:\"Global Physical Activity Questionnaire\" AND (TITLE_ABS:\"cardiometabolic\" OR TITLE_ABS:\"cardiovascular\" OR TITLE_ABS:\"blood pressure\" OR TITLE_ABS:\"hypertension\" OR TITLE_ABS:\"glucose\" OR TITLE_ABS:\"diabetes\" OR TITLE_ABS:\"lipid\" OR TITLE_ABS:\"metabolic risk\")",
+            "returned_count": 10
+          },
+          {
+            "source": "Europe PMC",
+            "query": "(TITLE_ABS:\"family history family response\" OR TITLE_ABS:\"family history family response rm\" OR TITLE_ABS:\"gpaq0 comments\" OR TITLE_ABS:\"gpaq0 early life\" OR TITLE_ABS:\"gpaq0 increase heartrate sports vigorous intensity\" OR TITLE_ABS:\"gpaq0 late life\" OR TITLE_ABS:\"gpaq0 mid life\" OR TITLE_ABS:\"gpaq0 n days early life\" OR TITLE_ABS:\"gpaq0 n days late life\" OR TITLE_ABS:\"gpaq0 n days mid life\" OR TITLE_ABS:\"gpaq0 sitting recline day\" OR TITLE_ABS:\"gpaq0 sports vigorous intensity\") AND (TITLE_ABS:\"cardiometabolic\" OR TITLE_ABS:\"cardiovascular\" OR TITLE_ABS:\"blood pressure\" OR TITLE_ABS:\"hypertension\" OR TITLE_ABS:\"glucose\" OR TITLE_ABS:\"diabetes\" OR TITLE_ABS:\"lipid\" OR TITLE_ABS:\"metabolic risk\")",
+            "returned_count": 0
+          }
+        ],
+        "retrieved_records": [
+          {
+            "record_id": "PMID:36014830",
+            "source_databases": [
+              "PubMed"
+            ],
+            "pmid": "36014830",
+            "pmcid": null,
+            "doi": null,
+            "title": "The Relationship of Physical Activity and Dietary Quality and Diabetes Prevalence in US Adults: Findings from NHANES 2011-2018.",
+            "abstract": "This study aimed to examine the relationship of physical activity and/or dietary quality and diabetes prevalence in the general population and within specific age groups. It was a cross-sectional study using 2011−2018 National Health and Nutrition Examination Survey and the US Department of Agriculture’s Food Patterns Equivalents data (n = 15,674). Physical activity was measured by Global Physical Activity questionnaire; dietary quality was analyzed using the Healthy Eating Index 2015; diabetes prevalence was determined by reported diagnosis and glycohemoglobin or fasting glucose. Data were analyzed using multiple logistic regression adjusted for demographic variables and weight status. Results revealed that although no statistically significant or non-substantial relationships were observed between dietary quality or physical activity and diabetes prevalence, respondents who did not meet physical activity recommendations regardless of dietary quality had a higher odds of diabetes prevalence than those who met physical activity recommendations and had a higher dietary quality (p < 0.05). In conclusion, meeting physical activity recommendations is an important protective factor for diabetes especially in combination with a higher quality diet. A healthy lifestyle appears to have the greater impact on diabetes prevention in middle-aged men and women.",
+            "journal": "Nutrients",
+            "publication_types": [
+              "Journal Article"
+            ],
+            "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/36014830/",
+            "is_preprint": false
+          },
+          {
+            "record_id": "PMID:36834222",
+            "source_databases": [
+              "PubMed"
+            ],
+            "pmid": "36834222",
+            "pmcid": null,
+            "doi": null,
+            "title": "The Urgent Need for Cardiopulmonary Fitness Evaluation among Wildland Firefighters in Thailand.",
+            "abstract": "Wildland firefighting is a high-risk occupation. The level of cardiopulmonary fitness can indicate whether wildland firefighters are ready to perform their job duties. This study's objective was to determine wildland firefighters' cardiopulmonary fitness using practical methods. This cross-sectional descriptive study aimed to enroll all 610 active wildland firefighters in Chiang Mai. The participants' cardiopulmonary fitness was assessed using an EKG, a chest X-ray, a spirometry test, a global physical activity questionnaire, and the Thai score-based cardiovascular risk assessment. The NFPA 1582 was used to determine \"fitness\" and \"job restriction\". Fisher's exact and Wilcoxon rank-sum tests were used to compare cardiopulmonary parameters. With a response rate of 10.16%, only eight wildland firefighters met the cardiopulmonary fitness requirements. Eighty-seven percent of participants were in the job-restriction group. An aerobic threshold of eight METs, an abnormal EKG, an intermediate CV risk, and an abnormal CXR were the causes of restriction. The job-restriction group had a higher 10-year CV risk and higher systolic blood pressure, although these differences were not statistically significant. The wildland firefighters were unfit for their task requirements and were more at risk of cardiovascular health compared to the estimated risk of the general Thai population. To improve the health and safety of wildland firefighters, pre-placement exams and health surveillance are urgently needed.",
+            "journal": "International journal of environmental research and public health",
+            "publication_types": [
+              "Journal Article",
+              "Research Support, Non-U.S. Gov't"
+            ],
+            "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/36834222/",
+            "is_preprint": false
+          },
+          {
+            "record_id": "PMID:33484984",
+            "source_databases": [
+              "PubMed"
+            ],
+            "pmid": "33484984",
+            "pmcid": null,
+            "doi": null,
+            "title": "Diabetes mellitus, metabolic syndrome, and physical activity among Ethiopians: A systematic review.",
+            "abstract": "BACKGROUND AND AIMS: The incidence of diabetes mellitus (DM) is increasing worldwide, and there is growing appreciation for the impact of limited physical activity on the disease. This study aimed to determine whether the current research on DM in Ethiopia has sufficiently identified and focused on the importance of limited physical activity according to the Global Physical Activity Questionnaire (GPAQ) in the disease etiology.\nMETHODS: This was a systematic review, performed according to the PRISMA checklist. We searched primary studies of diabetes, diabetes-related complications, determinants, and magnitude of related morbidities in Ethiopia in PubMed, Medline, and ISI Web of Science databases. Reviews, editorial communications, reports, and letters were excluded.\nRESULTS: Among 363 articles that were identified from all databases, 28 were included. It was found that 39% of the studies measured and included limited physical activity as a predisposing lifestyle factor in diabetes, while 17.86% either did not report or did not include this variable at all. Although 42.86% of the studies identified limited physical activity as an etiological factor in diabetes, it was not measured according to the GPAQ guidelines.\nCONCLUSIONS: These data suggest that Ethiopian researchers do not give sufficient attention to the role of physical activity and its definition per GPAQ as a preventative factor for reducing the severity of diabetes symptoms. We suggest that physical activity research and promotion should be advocated in Ethiopia, and that researchers should seek advice on how to re-frame their work in the future.",
+            "journal": "Diabetes & metabolic syndrome",
+            "publication_types": [
+              "Journal Article",
+              "Systematic Review"
+            ],
+            "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/33484984/",
+            "is_preprint": false
+          },
+          {
+            "record_id": "DOI:10.21203/rs.3.rs-10225695/v1",
+            "source_databases": [
+              "Europe PMC"
+            ],
+            "pmid": null,
+            "pmcid": null,
+            "doi": "10.21203/rs.3.rs-10225695/v1",
+            "title": "Hypertension, Physical Inactivity, and NCD Risk Clustering Among Government Officers in Kathmandu, Nepal: A Cross-Sectional Study",
+            "abstract": "<title>Abstract</title>  <p>Background  Hypertension is the leading modifiable cardiovascular risk factor, and its burden is rising across urban South Asia. Government officers in desk-based roles are a large but understudied occupational group. This study assessed the prevalence, awareness, and associated factors of hypertension, alongside physical-activity patterns and non-communicable disease (NCD) risk-factor clustering, among civil-service officers in Kathmandu, Nepal. Methods  In this cross-sectional study, 283 officers from four government offices were assessed using the WHO STEPS framework and the Global Physical Activity Questionnaire. Presence of hypertension was defined as elevated blood pressure on measurement and/or a prior physician diagnosis. Associated factors were examined by modified Poisson regression estimating prevalence ratios, risk-factor clustering was modelled by binomial regression. Results  Hypertension prevalence was 41.7% (118/283), of whom only 50.8% were previously aware. Overweight/obesity was present in 52.3% of participants and low physical activity in 43.1%. In the parsimonious model, hypertension was independently associated with age 40–49 years (adjusted prevalence ratio [APR] 2.38, 95% CI 1.73–3.28), age ≥ 50 years (APR 2.24, 95% CI 1.58–3.18), and overweight/obesity (APR 1.74, 95% CI 1.31–2.32; all p < 0.001). Gazetted officers were more sedentary than non-gazetted officers (7.08 vs. 6.42 hours/day; p = 0.009), though hypertension prevalence did not differ significantly by grade. Male and Janajati ethnic group officers carried significantly greater NCD risk-factor clustering burdens (adjusted count ratios 1.34 and 1.21, respectively; both p < 0.001). Conclusion  Kathmandu’s civil servants bear a high, largely under-recognised hypertension burden driven by age and adiposity, warranting workplace screening and targeted, grade-sensitive risk-factor interventions.</p>",
+            "journal": "",
+            "publication_types": [
+              "Preprint"
+            ],
+            "pubmed_url": null,
+            "europe_pmc_url": "https://europepmc.org/article/PPR/PPR1289034",
+            "is_preprint": true
+          },
+          {
+            "record_id": "DOI:10.12688/f1000research.169441.2",
+            "source_databases": [
+              "Europe PMC"
+            ],
+            "pmid": null,
+            "pmcid": null,
+            "doi": "10.12688/f1000research.169441.2",
+            "title": "Multicenter study of blood pressure control and its determinants in 1004 hypertensive patients followed in primary health care facilities in Settat/Morocco",
+            "abstract": "<h4>Background: </h4> and Objectives Controlling blood pressure is a central objective in the management of hypertension. However, it is often inadequate due to environmental and/or patient-related factors. The aim of this study is to estimate the prevalence of uncontrolled blood pressure and to identify the associated risk factors in hypertensive patients followed up in health centers in Settat city. Materials and Methods A multicenter cross-sectional study was conducted from March 2023 to February 2024 in 21 primary care facilities (12 urban and 9 rural) in Settat, including 1004 hypertensive patients. Data were collected using a validated questionnaire covering medical, therapeutic and knowledge aspects of hypertension. Compliance medication was assessed by the Girerd test, and physical activity by the Global Physical Activity questionnaire recommended by the World Health Organization. Blood pressure and anthropometric measurements were taken in accordance with international standards. Results Uncontrolled blood pressure affected 57.9% (n=581) of patients. Multivariable analysis revealed a significant association with rural environment (OR = 3.13; 95% CI [2.06-4.74]), advanced age (OR = 1.39; CI95% [1.09-1.63]), low monthly income (OR = 1.37; CI95% [1.21-1.56]), high-salt diet (OR = 1.39; CI95% [1.15-1.69]) and poor compliance with medication (OR = 7.24; CI95% [5.09-10.31]). Conclusion Unsatisfactory blood pressure control in Moroccan hypertensive patients has highlighted the need to take into account the sociodemographic dimension in the management of hypertension, and the role of health centers in supplying patients with antihypertensive drugs and therapeutic and behavioral education to optimize blood pressure control.",
+            "journal": "",
+            "publication_types": [
+              "Preprint"
+            ],
+            "pubmed_url": null,
+            "europe_pmc_url": "https://europepmc.org/article/PPR/PPR1160588",
+            "is_preprint": true
+          },
+          {
+            "record_id": "PMID:42738996",
+            "source_databases": [
+              "Europe PMC"
+            ],
+            "pmid": "42738996",
+            "pmcid": "PMC13566991",
+            "doi": "10.3390/nu18172825",
+            "title": "Cross-Sectional Associations of Dietary Pattern, Physical Activity with Hypertension Among Adults in Southwestern Nigeria.",
+            "abstract": "<h4>Background</h4>Hypertension and unhealthy traditional diets often coexist among Nigerian adults, but limited regional evidence clarifies how local dietary patterns correlate with hypertension prevalence, leading to fragmented, culturally insensitive prevention guidelines.<h4>Objectives</h4>This cross-sectional analysis examined cross-sectional associations between PCA-derived dietary patterns and physical activity levels and hypertension prevalence among adults residing in Oyo and Kwara States, southwestern Nigeria.<h4>Methods</h4>A total of 608 eligible adults completed a culturally validated 7-day Food Frequency Questionnaire (FFQ) and Global Physical Activity Questionnaire (GPAQ). Standardized single-visit blood pressure measurements defined hypertension per WHO criteria. Robust cluster-adjusted Poisson regression was used to estimate prevalence ratios (PR) and 95% confidence intervals (95% CI, all two-sided <i>p</i> < 0.05).<h4>Results</h4>The overall prevalence of hypertension was 24.34%, with significantly higher prevalence among males (29.78%) compared to females (16.67%). Four distinct dietary patterns were extracted via Varimax-rotated PCA: diversified traditional pattern, typical traditional pattern, fruits and vegetables pattern, and fats and soft drinks pattern. After full covariate adjustment, highest adherence to the typical traditional pattern was significantly associated with higher hypertension prevalence (PR = 1.642, 95% CI: 1.069-2.252, <i>p</i> = 0.024). In contrast, maximum adherence to the fruit and vegetable pattern was associated with lower hypertension prevalence (PR = 0.408, 95% CI: 0.258-0.646, <i>p</i> < 0.001). No significant cross-sectional associations were detected for diversified traditional or fats and soft drinks patterns. The crude positive activity-hypertension association turned non-significant after adjusting for all dietary patterns.<h4>Conclusions</h4>Distinct local dietary patterns displayed consistent cross-sectional associations with hypertension prevalence in this population, while physical activity showed no independent correlation with hypertension after accounting for habitual diet.",
+            "journal": "",
+            "publication_types": [
+              "research-article",
+              "Journal Article"
+            ],
+            "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42738996/",
+            "europe_pmc_url": "https://europepmc.org/article/MED/42738996",
+            "is_preprint": false
+          }
+        ],
+        "supporting_evidence": [
+          {
+            "evidence_ref": "RESEARCH_RECORD:PMID:36014830",
+            "record_id": "PMID:36014830",
+            "relevance": "DIRECT",
+            "claim_polarity": "SUPPORTS_RELATIONSHIP",
+            "supported_variable_ids": [
+              "variable:clinical:gpaq0_early_life_1",
+              "variable:clinical:gpaq0_early_life_2",
+              "variable:clinical:gpaq0_late_life_1",
+              "variable:clinical:gpaq0_late_life_2",
+              "variable:clinical:gpaq0_mid_life_1",
+              "variable:clinical:gpaq0_mid_life_2",
+              "variable:clinical:gpaq1_early_life_3",
+              "variable:clinical:gpaq1_late_life_3",
+              "variable:clinical:gpaq1_mid_life_3",
+              "variable:clinical:gpaq2_early_life_4",
+              "variable:clinical:gpaq2_early_life_5",
+              "variable:clinical:gpaq2_late_life_4",
+              "variable:clinical:gpaq2_late_life_5",
+              "variable:clinical:gpaq2_mid_life_4",
+              "variable:clinical:gpaq2_mid_life_5",
+              "variable:clinical:gpaq3_time_early_life_5",
+              "variable:clinical:gpaq3_time_late_life_5",
+              "variable:clinical:gpaq3_time_mid_life_5"
+            ],
+            "supporting_passages": [
+              "Physical activity was measured by Global Physical Activity questionnaire; dietary quality was analyzed using the Healthy Eating Index 2015; diabetes prevalence was determined by reported diagnosis and glycohemoglobin or fasting glucose.",
+              "respondents who did not meet physical activity recommendations regardless of dietary quality had a higher odds of diabetes prevalence than those who met physical activity recommendations and had a higher dietary quality (p < 0.05)."
+            ],
+            "rationale": "This study directly uses the Global Physical Activity Questionnaire to measure physical activity and examines its relationship with diabetes prevalence (glycaemic regulation, a core cardiometabolic health outcome). The finding that not meeting PA recommendations is associated with higher diabetes odds supports a clinically meaningful GPAQ-to-cardiometabolic relationship.",
+            "citation": {
+              "record_id": "PMID:36014830",
+              "source_databases": [
+                "PubMed"
+              ],
+              "pmid": "36014830",
+              "pmcid": null,
+              "doi": null,
+              "title": "The Relationship of Physical Activity and Dietary Quality and Diabetes Prevalence in US Adults: Findings from NHANES 2011-2018.",
+              "abstract": "This study aimed to examine the relationship of physical activity and/or dietary quality and diabetes prevalence in the general population and within specific age groups. It was a cross-sectional study using 2011−2018 National Health and Nutrition Examination Survey and the US Department of Agriculture’s Food Patterns Equivalents data (n = 15,674). Physical activity was measured by Global Physical Activity questionnaire; dietary quality was analyzed using the Healthy Eating Index 2015; diabetes prevalence was determined by reported diagnosis and glycohemoglobin or fasting glucose. Data were analyzed using multiple logistic regression adjusted for demographic variables and weight status. Results revealed that although no statistically significant or non-substantial relationships were observed between dietary quality or physical activity and diabetes prevalence, respondents who did not meet physical activity recommendations regardless of dietary quality had a higher odds of diabetes prevalence than those who met physical activity recommendations and had a higher dietary quality (p < 0.05). In conclusion, meeting physical activity recommendations is an important protective factor for diabetes especially in combination with a higher quality diet. A healthy lifestyle appears to have the greater impact on diabetes prevention in middle-aged men and women.",
+              "journal": "Nutrients",
+              "publication_types": [
+                "Journal Article"
+              ],
+              "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/36014830/",
+              "is_preprint": false
+            },
+            "validation_status": "VALID"
+          },
+          {
+            "evidence_ref": "RESEARCH_RECORD:PMID:36834222",
+            "record_id": "PMID:36834222",
+            "relevance": "DIRECT",
+            "claim_polarity": "SUPPORTS_RELATIONSHIP",
+            "supported_variable_ids": [
+              "variable:clinical:gpaq0_early_life_1",
+              "variable:clinical:gpaq0_early_life_2",
+              "variable:clinical:gpaq0_late_life_1",
+              "variable:clinical:gpaq0_late_life_2",
+              "variable:clinical:gpaq0_mid_life_1",
+              "variable:clinical:gpaq0_mid_life_2",
+              "variable:clinical:gpaq4_work_vigorous_intensity"
+            ],
+            "supporting_passages": [
+              "The participants' cardiopulmonary fitness was assessed using an EKG, a chest X-ray, a spirometry test, a global physical activity questionnaire, and the Thai score-based cardiovascular risk assessment.",
+              "The job-restriction group had a higher 10-year CV risk and higher systolic blood pressure, although these differences were not statistically significant."
+            ],
+            "rationale": "This study explicitly uses the Global Physical Activity Questionnaire as part of assessing cardiopulmonary fitness and cardiovascular risk (blood pressure, 10-year CV risk), which are core cardiometabolic health outcomes. The finding that the unfit group carries higher CV risk supports the relevance of GPAQ-measured activity to cardiometabolic health, though the GPAQ is one of several assessment tools.",
+            "citation": {
+              "record_id": "PMID:36834222",
+              "source_databases": [
+                "PubMed"
+              ],
+              "pmid": "36834222",
+              "pmcid": null,
+              "doi": null,
+              "title": "The Urgent Need for Cardiopulmonary Fitness Evaluation among Wildland Firefighters in Thailand.",
+              "abstract": "Wildland firefighting is a high-risk occupation. The level of cardiopulmonary fitness can indicate whether wildland firefighters are ready to perform their job duties. This study's objective was to determine wildland firefighters' cardiopulmonary fitness using practical methods. This cross-sectional descriptive study aimed to enroll all 610 active wildland firefighters in Chiang Mai. The participants' cardiopulmonary fitness was assessed using an EKG, a chest X-ray, a spirometry test, a global physical activity questionnaire, and the Thai score-based cardiovascular risk assessment. The NFPA 1582 was used to determine \"fitness\" and \"job restriction\". Fisher's exact and Wilcoxon rank-sum tests were used to compare cardiopulmonary parameters. With a response rate of 10.16%, only eight wildland firefighters met the cardiopulmonary fitness requirements. Eighty-seven percent of participants were in the job-restriction group. An aerobic threshold of eight METs, an abnormal EKG, an intermediate CV risk, and an abnormal CXR were the causes of restriction. The job-restriction group had a higher 10-year CV risk and higher systolic blood pressure, although these differences were not statistically significant. The wildland firefighters were unfit for their task requirements and were more at risk of cardiovascular health compared to the estimated risk of the general Thai population. To improve the health and safety of wildland firefighters, pre-placement exams and health surveillance are urgently needed.",
+              "journal": "International journal of environmental research and public health",
+              "publication_types": [
+                "Journal Article",
+                "Research Support, Non-U.S. Gov't"
+              ],
+              "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/36834222/",
+              "is_preprint": false
+            },
+            "validation_status": "VALID"
+          },
+          {
+            "evidence_ref": "RESEARCH_RECORD:PMID:33484984",
+            "record_id": "PMID:33484984",
+            "relevance": "CONTEXTUAL",
+            "claim_polarity": "SUPPORTS_RELATIONSHIP",
+            "supported_variable_ids": [
+              "variable:clinical:gpaq0_early_life_1",
+              "variable:clinical:gpaq0_early_life_2",
+              "variable:clinical:gpaq0_late_life_1",
+              "variable:clinical:gpaq0_late_life_2",
+              "variable:clinical:gpaq0_mid_life_1",
+              "variable:clinical:gpaq0_mid_life_2",
+              "variable:clinical:gpaq2_early_life_4",
+              "variable:clinical:gpaq2_early_life_5",
+              "variable:clinical:gpaq2_late_life_4",
+              "variable:clinical:gpaq2_late_life_5",
+              "variable:clinical:gpaq2_mid_life_4",
+              "variable:clinical:gpaq2_mid_life_5"
+            ],
+            "supporting_passages": [
+              "This study aimed to determine whether the current research on DM in Ethiopia has sufficiently identified and focused on the importance of limited physical activity according to the Global Physical Activity Questionnaire (GPAQ) in the disease etiology.",
+              "Although 42.86% of the studies identified limited physical activity as an etiological factor in diabetes, it was not measured according to the GPAQ guidelines."
+            ],
+            "rationale": "This systematic review examines the use of GPAQ in diabetes research in Ethiopia. It does not directly measure the GPAQ-cardiometabolic relationship but provides contextual evidence that GPAQ is the recommended instrument for assessing physical activity in relation to diabetes (a cardiometabolic outcome) and highlights a measurement gap in the literature.",
+            "citation": {
+              "record_id": "PMID:33484984",
+              "source_databases": [
+                "PubMed"
+              ],
+              "pmid": "33484984",
+              "pmcid": null,
+              "doi": null,
+              "title": "Diabetes mellitus, metabolic syndrome, and physical activity among Ethiopians: A systematic review.",
+              "abstract": "BACKGROUND AND AIMS: The incidence of diabetes mellitus (DM) is increasing worldwide, and there is growing appreciation for the impact of limited physical activity on the disease. This study aimed to determine whether the current research on DM in Ethiopia has sufficiently identified and focused on the importance of limited physical activity according to the Global Physical Activity Questionnaire (GPAQ) in the disease etiology.\nMETHODS: This was a systematic review, performed according to the PRISMA checklist. We searched primary studies of diabetes, diabetes-related complications, determinants, and magnitude of related morbidities in Ethiopia in PubMed, Medline, and ISI Web of Science databases. Reviews, editorial communications, reports, and letters were excluded.\nRESULTS: Among 363 articles that were identified from all databases, 28 were included. It was found that 39% of the studies measured and included limited physical activity as a predisposing lifestyle factor in diabetes, while 17.86% either did not report or did not include this variable at all. Although 42.86% of the studies identified limited physical activity as an etiological factor in diabetes, it was not measured according to the GPAQ guidelines.\nCONCLUSIONS: These data suggest that Ethiopian researchers do not give sufficient attention to the role of physical activity and its definition per GPAQ as a preventative factor for reducing the severity of diabetes symptoms. We suggest that physical activity research and promotion should be advocated in Ethiopia, and that researchers should seek advice on how to re-frame their work in the future.",
+              "journal": "Diabetes & metabolic syndrome",
+              "publication_types": [
+                "Journal Article",
+                "Systematic Review"
+              ],
+              "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/33484984/",
+              "is_preprint": false
+            },
+            "validation_status": "VALID"
+          }
+        ],
+        "counterevidence": [
+          {
+            "evidence_ref": "RESEARCH_RECORD:DOI:10.12688/f1000research.169441.2",
+            "record_id": "DOI:10.12688/f1000research.169441.2",
+            "relevance": "DIRECT",
+            "claim_polarity": "DOES_NOT_SUPPORT",
+            "supported_variable_ids": [
+              "variable:clinical:gpaq0_early_life_1",
+              "variable:clinical:gpaq0_early_life_2",
+              "variable:clinical:gpaq0_late_life_1",
+              "variable:clinical:gpaq0_late_life_2",
+              "variable:clinical:gpaq0_mid_life_1",
+              "variable:clinical:gpaq0_mid_life_2",
+              "variable:clinical:gpaq2_early_life_4",
+              "variable:clinical:gpaq2_early_life_5",
+              "variable:clinical:gpaq2_late_life_4",
+              "variable:clinical:gpaq2_late_life_5",
+              "variable:clinical:gpaq2_mid_life_4",
+              "variable:clinical:gpaq2_mid_life_5"
+            ],
+            "supporting_passages": [
+              "Compliance medication was assessed by the Girerd test, and physical activity by the Global Physical Activity questionnaire recommended by the World Health Organization.",
+              "Multivariable analysis revealed a significant association with rural environment (OR = 3.13; 95% CI [2.06-4.74]), advanced age (OR = 1.39; CI95% [1.09-1.63]), low monthly income (OR = 1.37; CI95% [1.21-1.56]), high-salt diet (OR = 1.39; CI95% [1.15-1.69]) and poor compliance with medication (OR = 7.24; CI95% [5.09-10.31])."
+            ],
+            "rationale": "This study directly uses the GPAQ to measure physical activity in hypertensive patients and examines determinants of blood pressure control (a cardiometabolic outcome). However, physical activity did not emerge as a significant factor in the multivariable analysis; the significant predictors were rural environment, age, income, diet, and medication compliance. This does not support a direct GPAQ-to-blood-pressure-control relationship in this population.",
+            "citation": {
+              "record_id": "DOI:10.12688/f1000research.169441.2",
+              "source_databases": [
+                "Europe PMC"
+              ],
+              "pmid": null,
+              "pmcid": null,
+              "doi": "10.12688/f1000research.169441.2",
+              "title": "Multicenter study of blood pressure control and its determinants in 1004 hypertensive patients followed in primary health care facilities in Settat/Morocco",
+              "abstract": "<h4>Background: </h4> and Objectives Controlling blood pressure is a central objective in the management of hypertension. However, it is often inadequate due to environmental and/or patient-related factors. The aim of this study is to estimate the prevalence of uncontrolled blood pressure and to identify the associated risk factors in hypertensive patients followed up in health centers in Settat city. Materials and Methods A multicenter cross-sectional study was conducted from March 2023 to February 2024 in 21 primary care facilities (12 urban and 9 rural) in Settat, including 1004 hypertensive patients. Data were collected using a validated questionnaire covering medical, therapeutic and knowledge aspects of hypertension. Compliance medication was assessed by the Girerd test, and physical activity by the Global Physical Activity questionnaire recommended by the World Health Organization. Blood pressure and anthropometric measurements were taken in accordance with international standards. Results Uncontrolled blood pressure affected 57.9% (n=581) of patients. Multivariable analysis revealed a significant association with rural environment (OR = 3.13; 95% CI [2.06-4.74]), advanced age (OR = 1.39; CI95% [1.09-1.63]), low monthly income (OR = 1.37; CI95% [1.21-1.56]), high-salt diet (OR = 1.39; CI95% [1.15-1.69]) and poor compliance with medication (OR = 7.24; CI95% [5.09-10.31]). Conclusion Unsatisfactory blood pressure control in Moroccan hypertensive patients has highlighted the need to take into account the sociodemographic dimension in the management of hypertension, and the role of health centers in supplying patients with antihypertensive drugs and therapeutic and behavioral education to optimize blood pressure control.",
+              "journal": "",
+              "publication_types": [
+                "Preprint"
+              ],
+              "pubmed_url": null,
+              "europe_pmc_url": "https://europepmc.org/article/PPR/PPR1160588",
+              "is_preprint": true
+            },
+            "validation_status": "VALID"
+          },
+          {
+            "evidence_ref": "RESEARCH_RECORD:PMID:42738996",
+            "record_id": "PMID:42738996",
+            "relevance": "DIRECT",
+            "claim_polarity": "DOES_NOT_SUPPORT",
+            "supported_variable_ids": [
+              "variable:clinical:gpaq0_early_life_1",
+              "variable:clinical:gpaq0_early_life_2",
+              "variable:clinical:gpaq0_late_life_1",
+              "variable:clinical:gpaq0_late_life_2",
+              "variable:clinical:gpaq0_mid_life_1",
+              "variable:clinical:gpaq0_mid_life_2",
+              "variable:clinical:gpaq1_early_life_3",
+              "variable:clinical:gpaq1_late_life_3",
+              "variable:clinical:gpaq1_mid_life_3",
+              "variable:clinical:gpaq2_early_life_4",
+              "variable:clinical:gpaq2_early_life_5",
+              "variable:clinical:gpaq2_late_life_4",
+              "variable:clinical:gpaq2_late_life_5",
+              "variable:clinical:gpaq2_mid_life_4",
+              "variable:clinical:gpaq2_mid_life_5",
+              "variable:clinical:gpaq3_time_early_life_5",
+              "variable:clinical:gpaq3_time_late_life_5",
+              "variable:clinical:gpaq3_time_mid_life_5"
+            ],
+            "supporting_passages": [
+              "A total of 608 eligible adults completed a culturally validated 7-day Food Frequency Questionnaire (FFQ) and Global Physical Activity Questionnaire (GPAQ).",
+              "The crude positive activity-hypertension association turned non-significant after adjusting for all dietary patterns."
+            ],
+            "rationale": "This study directly uses the GPAQ to measure physical activity and examines its association with hypertension (a cardiometabolic outcome). The finding explicitly states that the PA-hypertension association became non-significant after adjusting for dietary patterns, and the conclusion notes 'physical activity showed no independent correlation with hypertension after accounting for habitual diet.' This does not support an independent GPAQ-to-hypertension relationship in this population.",
+            "citation": {
+              "record_id": "PMID:42738996",
+              "source_databases": [
+                "Europe PMC"
+              ],
+              "pmid": "42738996",
+              "pmcid": "PMC13566991",
+              "doi": "10.3390/nu18172825",
+              "title": "Cross-Sectional Associations of Dietary Pattern, Physical Activity with Hypertension Among Adults in Southwestern Nigeria.",
+              "abstract": "<h4>Background</h4>Hypertension and unhealthy traditional diets often coexist among Nigerian adults, but limited regional evidence clarifies how local dietary patterns correlate with hypertension prevalence, leading to fragmented, culturally insensitive prevention guidelines.<h4>Objectives</h4>This cross-sectional analysis examined cross-sectional associations between PCA-derived dietary patterns and physical activity levels and hypertension prevalence among adults residing in Oyo and Kwara States, southwestern Nigeria.<h4>Methods</h4>A total of 608 eligible adults completed a culturally validated 7-day Food Frequency Questionnaire (FFQ) and Global Physical Activity Questionnaire (GPAQ). Standardized single-visit blood pressure measurements defined hypertension per WHO criteria. Robust cluster-adjusted Poisson regression was used to estimate prevalence ratios (PR) and 95% confidence intervals (95% CI, all two-sided <i>p</i> < 0.05).<h4>Results</h4>The overall prevalence of hypertension was 24.34%, with significantly higher prevalence among males (29.78%) compared to females (16.67%). Four distinct dietary patterns were extracted via Varimax-rotated PCA: diversified traditional pattern, typical traditional pattern, fruits and vegetables pattern, and fats and soft drinks pattern. After full covariate adjustment, highest adherence to the typical traditional pattern was significantly associated with higher hypertension prevalence (PR = 1.642, 95% CI: 1.069-2.252, <i>p</i> = 0.024). In contrast, maximum adherence to the fruit and vegetable pattern was associated with lower hypertension prevalence (PR = 0.408, 95% CI: 0.258-0.646, <i>p</i> < 0.001). No significant cross-sectional associations were detected for diversified traditional or fats and soft drinks patterns. The crude positive activity-hypertension association turned non-significant after adjusting for all dietary patterns.<h4>Conclusions</h4>Distinct local dietary patterns displayed consistent cross-sectional associations with hypertension prevalence in this population, while physical activity showed no independent correlation with hypertension after accounting for habitual diet.",
+              "journal": "",
+              "publication_types": [
+                "research-article",
+                "Journal Article"
+              ],
+              "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42738996/",
+              "europe_pmc_url": "https://europepmc.org/article/MED/42738996",
+              "is_preprint": false
+            },
+            "validation_status": "VALID"
+          }
+        ],
+        "mixed_evidence": [
+          {
+            "evidence_ref": "RESEARCH_RECORD:DOI:10.21203/rs.3.rs-10225695/v1",
+            "record_id": "DOI:10.21203/rs.3.rs-10225695/v1",
+            "relevance": "DIRECT",
+            "claim_polarity": "MIXED",
+            "supported_variable_ids": [
+              "variable:clinical:gpaq0_early_life_1",
+              "variable:clinical:gpaq0_early_life_2",
+              "variable:clinical:gpaq0_late_life_1",
+              "variable:clinical:gpaq0_late_life_2",
+              "variable:clinical:gpaq0_mid_life_1",
+              "variable:clinical:gpaq0_mid_life_2",
+              "variable:clinical:gpaq3_time_early_life_5",
+              "variable:clinical:gpaq3_time_late_life_5",
+              "variable:clinical:gpaq3_time_mid_life_5"
+            ],
+            "supporting_passages": [
+              "In this cross-sectional study, 283 officers from four government offices were assessed using the WHO STEPS framework and the Global Physical Activity Questionnaire.",
+              "Overweight/obesity was present in 52.3% of participants and low physical activity in 43.1%."
+            ],
+            "rationale": "This study directly uses the GPAQ to assess physical activity in relation to hypertension (a cardiometabolic outcome). However, the significant associations were with age and obesity rather than physical activity per se, and the sedentary behavior finding (gazetted vs non-gazetted officers) did not show a significant hypertension difference. The relationship is mixed: PA is measured and relevant contextually, but it is not the primary significant predictor.",
+            "citation": {
+              "record_id": "DOI:10.21203/rs.3.rs-10225695/v1",
+              "source_databases": [
+                "Europe PMC"
+              ],
+              "pmid": null,
+              "pmcid": null,
+              "doi": "10.21203/rs.3.rs-10225695/v1",
+              "title": "Hypertension, Physical Inactivity, and NCD Risk Clustering Among Government Officers in Kathmandu, Nepal: A Cross-Sectional Study",
+              "abstract": "<title>Abstract</title>  <p>Background  Hypertension is the leading modifiable cardiovascular risk factor, and its burden is rising across urban South Asia. Government officers in desk-based roles are a large but understudied occupational group. This study assessed the prevalence, awareness, and associated factors of hypertension, alongside physical-activity patterns and non-communicable disease (NCD) risk-factor clustering, among civil-service officers in Kathmandu, Nepal. Methods  In this cross-sectional study, 283 officers from four government offices were assessed using the WHO STEPS framework and the Global Physical Activity Questionnaire. Presence of hypertension was defined as elevated blood pressure on measurement and/or a prior physician diagnosis. Associated factors were examined by modified Poisson regression estimating prevalence ratios, risk-factor clustering was modelled by binomial regression. Results  Hypertension prevalence was 41.7% (118/283), of whom only 50.8% were previously aware. Overweight/obesity was present in 52.3% of participants and low physical activity in 43.1%. In the parsimonious model, hypertension was independently associated with age 40–49 years (adjusted prevalence ratio [APR] 2.38, 95% CI 1.73–3.28), age ≥ 50 years (APR 2.24, 95% CI 1.58–3.18), and overweight/obesity (APR 1.74, 95% CI 1.31–2.32; all p < 0.001). Gazetted officers were more sedentary than non-gazetted officers (7.08 vs. 6.42 hours/day; p = 0.009), though hypertension prevalence did not differ significantly by grade. Male and Janajati ethnic group officers carried significantly greater NCD risk-factor clustering burdens (adjusted count ratios 1.34 and 1.21, respectively; both p < 0.001). Conclusion  Kathmandu’s civil servants bear a high, largely under-recognised hypertension burden driven by age and adiposity, warranting workplace screening and targeted, grade-sensitive risk-factor interventions.</p>",
+              "journal": "",
+              "publication_types": [
+                "Preprint"
+              ],
+              "pubmed_url": null,
+              "europe_pmc_url": "https://europepmc.org/article/PPR/PPR1289034",
+              "is_preprint": true
+            },
+            "validation_status": "VALID"
+          }
+        ],
+        "validation_errors": [],
+        "model_audit": [
+          {
+            "model": "qwen3.8:27b",
+            "endpoint": "private_llm_endpoint",
+            "latency_seconds": 73.921,
+            "usage": {
+              "prompt_tokens": 7912,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "completion_tokens": 5805,
+              "total_tokens": 13717
+            },
+            "raw_content": "{\"subgroup_id\":\"subgroup:clinical:12\",\"domain_id\":\"cardiometabolic_health\",\"question\":\"Does published literature support a clinically meaningful relationship between the CBR subgroup 'Global Physical Activity Questionnaire' and the predefined domain 'Cardiometabolic Health', and is that relationship direct, indirect, or contextual?\",\"article_assessments\":[{\"record_id\":\"PMID:36014830\",\"relevance\":\"DIRECT\",\"claim_polarity\":\"SUPPORTS_RELATIONSHIP\",\"supported_variable_ids\":[\"variable:clinical:gpaq0_early_life_1\",\"variable:clinical:gpaq0_early_life_2\",\"variable:clinical:gpaq0_late_life_1\",\"variable:clinical:gpaq0_late_life_2\",\"variable:clinical:gpaq0_mid_life_1\",\"variable:clinical:gpaq0_mid_life_2\",\"variable:clinical:gpaq1_early_life_3\",\"variable:clinical:gpaq1_late_life_3\",\"variable:clinical:gpaq1_mid_life_3\",\"variable:clinical:gpaq2_early_life_4\",\"variable:clinical:gpaq2_early_life_5\",\"variable:clinical:gpaq2_late_life_4\",\"variable:clinical:gpaq2_late_life_5\",\"variable:clinical:gpaq2_mid_life_4\",\"variable:clinical:gpaq2_mid_life_5\",\"variable:clinical:gpaq3_time_early_life_5\",\"variable:clinical:gpaq3_time_late_life_5\",\"variable:clinical:gpaq3_time_mid_life_5\"],\"supporting_passages\":[\"Physical activity was measured by Global Physical Activity questionnaire; dietary quality was analyzed using the Healthy Eating Index 2015; diabetes prevalence was determined by reported diagnosis and glycohemoglobin or fasting glucose.\",\"respondents who did not meet physical activity recommendations regardless of dietary quality had a higher odds of diabetes prevalence than those who met physical activity recommendations and had a higher dietary quality (p < 0.05).\"],\"rationale\":\"This study directly uses the Global Physical Activity Questionnaire to measure physical activity and examines its relationship with diabetes prevalence (glycaemic regulation, a core cardiometabolic health outcome). The finding that not meeting PA recommendations is associated with higher diabetes odds supports a clinically meaningful GPAQ-to-cardiometabolic relationship.\"},{\"record_id\":\"PMID:36834222\",\"relevance\":\"DIRECT\",\"claim_polarity\":\"SUPPORTS_RELATIONSHIP\",\"supported_variable_ids\":[\"variable:clinical:gpaq0_early_life_1\",\"variable:clinical:gpaq0_early_life_2\",\"variable:clinical:gpaq0_late_life_1\",\"variable:clinical:gpaq0_late_life_2\",\"variable:clinical:gpaq0_mid_life_1\",\"variable:clinical:gpaq0_mid_life_2\",\"variable:clinical:gpaq4_work_vigorous_intensity\"],\"supporting_passages\":[\"The participants' cardiopulmonary fitness was assessed using an EKG, a chest X-ray, a spirometry test, a global physical activity questionnaire, and the Thai score-based cardiovascular risk assessment.\",\"The job-restriction group had a higher 10-year CV risk and higher systolic blood pressure, although these differences were not statistically significant.\"],\"rationale\":\"This study explicitly uses the Global Physical Activity Questionnaire as part of assessing cardiopulmonary fitness and cardiovascular risk (blood pressure, 10-year CV risk), which are core cardiometabolic health outcomes. The finding that the unfit group carries higher CV risk supports the relevance of GPAQ-measured activity to cardiometabolic health, though the GPAQ is one of several assessment tools.\"},{\"record_id\":\"PMID:33484984\",\"relevance\":\"CONTEXTUAL\",\"claim_polarity\":\"SUPPORTS_RELATIONSHIP\",\"supported_variable_ids\":[\"variable:clinical:gpaq0_early_life_1\",\"variable:clinical:gpaq0_early_life_2\",\"variable:clinical:gpaq0_late_life_1\",\"variable:clinical:gpaq0_late_life_2\",\"variable:clinical:gpaq0_mid_life_1\",\"variable:clinical:gpaq0_mid_life_2\",\"variable:clinical:gpaq2_early_life_4\",\"variable:clinical:gpaq2_early_life_5\",\"variable:clinical:gpaq2_late_life_4\",\"variable:clinical:gpaq2_late_life_5\",\"variable:clinical:gpaq2_mid_life_4\",\"variable:clinical:gpaq2_mid_life_5\"],\"supporting_passages\":[\"This study aimed to determine whether the current research on DM in Ethiopia has sufficiently identified and focused on the importance of limited physical activity according to the Global Physical Activity Questionnaire (GPAQ) in the disease etiology.\",\"Although 42.86% of the studies identified limited physical activity as an etiological factor in diabetes, it was not measured according to the GPAQ guidelines.\"],\"rationale\":\"This systematic review examines the use of GPAQ in diabetes research in Ethiopia. It does not directly measure the GPAQ-cardiometabolic relationship but provides contextual evidence that GPAQ is the recommended instrument for assessing physical activity in relation to diabetes (a cardiometabolic outcome) and highlights a measurement gap in the literature.\"},{\"record_id\":\"DOI:10.21203/rs.3.rs-10225695/v1\",\"relevance\":\"DIRECT\",\"claim_polarity\":\"MIXED\",\"supported_variable_ids\":[\"variable:clinical:gpaq0_early_life_1\",\"variable:clinical:gpaq0_early_life_2\",\"variable:clinical:gpaq0_late_life_1\",\"variable:clinical:gpaq0_late_life_2\",\"variable:clinical:gpaq0_mid_life_1\",\"variable:clinical:gpaq0_mid_life_2\",\"variable:clinical:gpaq3_time_early_life_5\",\"variable:clinical:gpaq3_time_late_life_5\",\"variable:clinical:gpaq3_time_mid_life_5\"],\"supporting_passages\":[\"In this cross-sectional study, 283 officers from four government offices were assessed using the WHO STEPS framework and the Global Physical Activity Questionnaire.\",\"In the parsimonious model, hypertension was independently associated with age 40–49 years (adjusted prevalence ratio [APR] 2.38, 95% CI 1.73–3.28), age ≥ 50 years (APR 2.24, 95% CI 1.58–3.18), and overweight/obesity (APR 1.74, 95% CI 1.31–2.32; all p < 0.001).\"],\"rationale\":\"This study directly uses the GPAQ to assess physical activity in relation to hypertension (a cardiometabolic outcome). However, the significant associations were with age and obesity rather than physical activity per se, and the sedentary behavior finding (gazetted vs non-gazetted officers) did not show a significant hypertension difference. The relationship is mixed: PA is measured and relevant contextually, but it is not the primary significant predictor.\"},{\"record_id\":\"DOI:10.12688/f1000research.169441.2\",\"relevance\":\"DIRECT\",\"claim_polarity\":\"DOES_NOT_SUPPORT\",\"supported_variable_ids\":[\"variable:clinical:gpaq0_early_life_1\",\"variable:clinical:gpaq0_early_life_2\",\"variable:clinical:gpaq0_late_life_1\",\"variable:clinical:gpaq0_late_life_2\",\"variable:clinical:gpaq0_mid_life_1\",\"variable:clinical:gpaq0_mid_life_2\",\"variable:clinical:gpaq2_early_life_4\",\"variable:clinical:gpaq2_early_life_5\",\"variable:clinical:gpaq2_late_life_4\",\"variable:clinical:gpaq2_late_life_5\",\"variable:clinical:gpaq2_mid_life_4\",\"variable:clinical:gpaq2_mid_life_5\"],\"supporting_passages\":[\"Compliance medication was assessed by the Girerd test, and physical activity by the Global Physical Activity questionnaire recommended by the World Health Organization.\",\"Multivariable analysis revealed a significant association with rural environment (OR = 3.13; 95% CI [2.06-4.74]), advanced age (OR = 1.39; CI95% [1.09-1.63]), low monthly income (OR = 1.37; CI95% [1.21-1.56]), high-salt diet (OR = 1.39; CI95% [1.15-1.69]) and poor compliance with medication (OR = 7.24; CI95% [5.09-10.31]).\"],\"rationale\":\"This study directly uses the GPAQ to measure physical activity in hypertensive patients and examines determinants of blood pressure control (a cardiometabolic outcome). However, physical activity did not emerge as a significant factor in the multivariable analysis; the significant predictors were rural environment, age, income, diet, and medication compliance. This does not support a direct GPAQ-to-blood-pressure-control relationship in this population.\"},{\"record_id\":\"PMID:42738996\",\"relevance\":\"DIRECT\",\"claim_polarity\":\"DOES_NOT_SUPPORT\",\"supported_variable_ids\":[\"variable:clinical:gpaq0_early_life_1\",\"variable:clinical:gpaq0_early_life_2\",\"variable:clinical:gpaq0_late_life_1\",\"variable:clinical:gpaq0_late_life_2\",\"variable:clinical:gpaq0_mid_life_1\",\"variable:clinical:gpaq0_mid_life_2\",\"variable:clinical:gpaq1_early_life_3\",\"variable:clinical:gpaq1_late_life_3\",\"variable:clinical:gpaq1_mid_life_3\",\"variable:clinical:gpaq2_early_life_4\",\"variable:clinical:gpaq2_early_life_5\",\"variable:clinical:gpaq2_late_life_4\",\"variable:clinical:gpaq2_late_life_5\",\"variable:clinical:gpaq2_mid_life_4\",\"variable:clinical:gpaq2_mid_life_5\",\"variable:clinical:gpaq3_time_early_life_5\",\"variable:clinical:gpaq3_time_late_life_5\",\"variable:clinical:gpaq3_time_mid_life_5\"],\"supporting_passages\":[\"A total of 608 eligible adults completed a culturally validated 7-day Food Frequency Questionnaire (FFQ) and Global Physical Activity Questionnaire (GPAQ).\",\"The crude positive activity-hypertension association turned non-significant after adjusting for all dietary patterns.\"],\"rationale\":\"This study directly uses the GPAQ to measure physical activity and examines its association with hypertension (a cardiometabolic outcome). The finding explicitly states that the PA-hypertension association became non-significant after adjusting for dietary patterns, and the conclusion notes 'physical activity showed no independent correlation with hypertension after accounting for habitual diet.' This does not support an independent GPAQ-to-hypertension relationship in this population.\"}]}",
+            "validation_errors_after_attempt": [
+              "PMID DOI:10.21203/rs.3.rs-10225695/v1 passage is not an exact substring of the supplied record: 'In the parsimonious model, hypertension was independently associated with age 40–49 years (adjusted prevalence ratio [APR] 2.38, 95% CI 1.73–3.28), age ≥ 50 years (APR 2.24, 95% CI 1.58–3.18), and overweight/obesity (APR 1.74, 95% CI 1.31–2.32; all p < 0.001).'"
+            ]
+          },
+          {
+            "model": "qwen3.8:27b",
+            "endpoint": "private_llm_endpoint",
+            "latency_seconds": 75.533,
+            "usage": {
+              "prompt_tokens": 10656,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "completion_tokens": 5903,
+              "total_tokens": 16559
+            },
+            "raw_content": "{\"subgroup_id\": \"subgroup:clinical:12\", \"domain_id\": \"cardiometabolic_health\", \"question\": \"Does published literature support a clinically meaningful relationship between the CBR subgroup 'Global Physical Activity Questionnaire' and the predefined domain 'Cardiometabolic Health', and is that relationship direct, indirect, or contextual?\", \"article_assessments\": [{\"record_id\": \"PMID:36014830\", \"relevance\": \"DIRECT\", \"claim_polarity\": \"SUPPORTS_RELATIONSHIP\", \"supported_variable_ids\": [\"variable:clinical:gpaq0_early_life_1\", \"variable:clinical:gpaq0_early_life_2\", \"variable:clinical:gpaq0_late_life_1\", \"variable:clinical:gpaq0_late_life_2\", \"variable:clinical:gpaq0_mid_life_1\", \"variable:clinical:gpaq0_mid_life_2\", \"variable:clinical:gpaq1_early_life_3\", \"variable:clinical:gpaq1_late_life_3\", \"variable:clinical:gpaq1_mid_life_3\", \"variable:clinical:gpaq2_early_life_4\", \"variable:clinical:gpaq2_early_life_5\", \"variable:clinical:gpaq2_late_life_4\", \"variable:clinical:gpaq2_late_life_5\", \"variable:clinical:gpaq2_mid_life_4\", \"variable:clinical:gpaq2_mid_life_5\", \"variable:clinical:gpaq3_time_early_life_5\", \"variable:clinical:gpaq3_time_late_life_5\", \"variable:clinical:gpaq3_time_mid_life_5\"], \"supporting_passages\": [\"Physical activity was measured by Global Physical Activity questionnaire; dietary quality was analyzed using the Healthy Eating Index 2015; diabetes prevalence was determined by reported diagnosis and glycohemoglobin or fasting glucose.\", \"respondents who did not meet physical activity recommendations regardless of dietary quality had a higher odds of diabetes prevalence than those who met physical activity recommendations and had a higher dietary quality (p < 0.05).\"], \"rationale\": \"This study directly uses the Global Physical Activity Questionnaire to measure physical activity and examines its relationship with diabetes prevalence (glycaemic regulation, a core cardiometabolic health outcome). The finding that not meeting PA recommendations is associated with higher diabetes odds supports a clinically meaningful GPAQ-to-cardiometabolic relationship.\"}, {\"record_id\": \"PMID:36834222\", \"relevance\": \"DIRECT\", \"claim_polarity\": \"SUPPORTS_RELATIONSHIP\", \"supported_variable_ids\": [\"variable:clinical:gpaq0_early_life_1\", \"variable:clinical:gpaq0_early_life_2\", \"variable:clinical:gpaq0_late_life_1\", \"variable:clinical:gpaq0_late_life_2\", \"variable:clinical:gpaq0_mid_life_1\", \"variable:clinical:gpaq0_mid_life_2\", \"variable:clinical:gpaq4_work_vigorous_intensity\"], \"supporting_passages\": [\"The participants' cardiopulmonary fitness was assessed using an EKG, a chest X-ray, a spirometry test, a global physical activity questionnaire, and the Thai score-based cardiovascular risk assessment.\", \"The job-restriction group had a higher 10-year CV risk and higher systolic blood pressure, although these differences were not statistically significant.\"], \"rationale\": \"This study explicitly uses the Global Physical Activity Questionnaire as part of assessing cardiopulmonary fitness and cardiovascular risk (blood pressure, 10-year CV risk), which are core cardiometabolic health outcomes. The finding that the unfit group carries higher CV risk supports the relevance of GPAQ-measured activity to cardiometabolic health, though the GPAQ is one of several assessment tools.\"}, {\"record_id\": \"PMID:33484984\", \"relevance\": \"CONTEXTUAL\", \"claim_polarity\": \"SUPPORTS_RELATIONSHIP\", \"supported_variable_ids\": [\"variable:clinical:gpaq0_early_life_1\", \"variable:clinical:gpaq0_early_life_2\", \"variable:clinical:gpaq0_late_life_1\", \"variable:clinical:gpaq0_late_life_2\", \"variable:clinical:gpaq0_mid_life_1\", \"variable:clinical:gpaq0_mid_life_2\", \"variable:clinical:gpaq2_early_life_4\", \"variable:clinical:gpaq2_early_life_5\", \"variable:clinical:gpaq2_late_life_4\", \"variable:clinical:gpaq2_late_life_5\", \"variable:clinical:gpaq2_mid_life_4\", \"variable:clinical:gpaq2_mid_life_5\"], \"supporting_passages\": [\"This study aimed to determine whether the current research on DM in Ethiopia has sufficiently identified and focused on the importance of limited physical activity according to the Global Physical Activity Questionnaire (GPAQ) in the disease etiology.\", \"Although 42.86% of the studies identified limited physical activity as an etiological factor in diabetes, it was not measured according to the GPAQ guidelines.\"], \"rationale\": \"This systematic review examines the use of GPAQ in diabetes research in Ethiopia. It does not directly measure the GPAQ-cardiometabolic relationship but provides contextual evidence that GPAQ is the recommended instrument for assessing physical activity in relation to diabetes (a cardiometabolic outcome) and highlights a measurement gap in the literature.\"}, {\"record_id\": \"DOI:10.21203/rs.3.rs-10225695/v1\", \"relevance\": \"DIRECT\", \"claim_polarity\": \"MIXED\", \"supported_variable_ids\": [\"variable:clinical:gpaq0_early_life_1\", \"variable:clinical:gpaq0_early_life_2\", \"variable:clinical:gpaq0_late_life_1\", \"variable:clinical:gpaq0_late_life_2\", \"variable:clinical:gpaq0_mid_life_1\", \"variable:clinical:gpaq0_mid_life_2\", \"variable:clinical:gpaq3_time_early_life_5\", \"variable:clinical:gpaq3_time_late_life_5\", \"variable:clinical:gpaq3_time_mid_life_5\"], \"supporting_passages\": [\"In this cross-sectional study, 283 officers from four government offices were assessed using the WHO STEPS framework and the Global Physical Activity Questionnaire.\", \"Overweight/obesity was present in 52.3% of participants and low physical activity in 43.1%.\"], \"rationale\": \"This study directly uses the GPAQ to assess physical activity in relation to hypertension (a cardiometabolic outcome). However, the significant associations were with age and obesity rather than physical activity per se, and the sedentary behavior finding (gazetted vs non-gazetted officers) did not show a significant hypertension difference. The relationship is mixed: PA is measured and relevant contextually, but it is not the primary significant predictor.\"}, {\"record_id\": \"DOI:10.12688/f1000research.169441.2\", \"relevance\": \"DIRECT\", \"claim_polarity\": \"DOES_NOT_SUPPORT\", \"supported_variable_ids\": [\"variable:clinical:gpaq0_early_life_1\", \"variable:clinical:gpaq0_early_life_2\", \"variable:clinical:gpaq0_late_life_1\", \"variable:clinical:gpaq0_late_life_2\", \"variable:clinical:gpaq0_mid_life_1\", \"variable:clinical:gpaq0_mid_life_2\", \"variable:clinical:gpaq2_early_life_4\", \"variable:clinical:gpaq2_early_life_5\", \"variable:clinical:gpaq2_late_life_4\", \"variable:clinical:gpaq2_late_life_5\", \"variable:clinical:gpaq2_mid_life_4\", \"variable:clinical:gpaq2_mid_life_5\"], \"supporting_passages\": [\"Compliance medication was assessed by the Girerd test, and physical activity by the Global Physical Activity questionnaire recommended by the World Health Organization.\", \"Multivariable analysis revealed a significant association with rural environment (OR = 3.13; 95% CI [2.06-4.74]), advanced age (OR = 1.39; CI95% [1.09-1.63]), low monthly income (OR = 1.37; CI95% [1.21-1.56]), high-salt diet (OR = 1.39; CI95% [1.15-1.69]) and poor compliance with medication (OR = 7.24; CI95% [5.09-10.31]).\"], \"rationale\": \"This study directly uses the GPAQ to measure physical activity in hypertensive patients and examines determinants of blood pressure control (a cardiometabolic outcome). However, physical activity did not emerge as a significant factor in the multivariable analysis; the significant predictors were rural environment, age, income, diet, and medication compliance. This does not support a direct GPAQ-to-blood-pressure-control relationship in this population.\"}, {\"record_id\": \"PMID:42738996\", \"relevance\": \"DIRECT\", \"claim_polarity\": \"DOES_NOT_SUPPORT\", \"supported_variable_ids\": [\"variable:clinical:gpaq0_early_life_1\", \"variable:clinical:gpaq0_early_life_2\", \"variable:clinical:gpaq0_late_life_1\", \"variable:clinical:gpaq0_late_life_2\", \"variable:clinical:gpaq0_mid_life_1\", \"variable:clinical:gpaq0_mid_life_2\", \"variable:clinical:gpaq1_early_life_3\", \"variable:clinical:gpaq1_late_life_3\", \"variable:clinical:gpaq1_mid_life_3\", \"variable:clinical:gpaq2_early_life_4\", \"variable:clinical:gpaq2_early_life_5\", \"variable:clinical:gpaq2_late_life_4\", \"variable:clinical:gpaq2_late_life_5\", \"variable:clinical:gpaq2_mid_life_4\", \"variable:clinical:gpaq2_mid_life_5\", \"variable:clinical:gpaq3_time_early_life_5\", \"variable:clinical:gpaq3_time_late_life_5\", \"variable:clinical:gpaq3_time_mid_life_5\"], \"supporting_passages\": [\"A total of 608 eligible adults completed a culturally validated 7-day Food Frequency Questionnaire (FFQ) and Global Physical Activity Questionnaire (GPAQ).\", \"The crude positive activity-hypertension association turned non-significant after adjusting for all dietary patterns.\"], \"rationale\": \"This study directly uses the GPAQ to measure physical activity and examines its association with hypertension (a cardiometabolic outcome). The finding explicitly states that the PA-hypertension association became non-significant after adjusting for dietary patterns, and the conclusion notes 'physical activity showed no independent correlation with hypertension after accounting for habitual diet.' This does not support an independent GPAQ-to-hypertension relationship in this population.\"}]}",
+            "validation_errors_after_attempt": []
+          }
+        ],
+        "limitations": [
+          "Beta searches PubMed titles and abstracts only; absence of evidence is not evidence of no relationship.",
+          "Retrieval relevance and publication quality are not yet combined into an evidence-quality score.",
+          "Every accepted relationship remains a proposal requiring clinician review."
+        ]
+      }
+    }
+  ],
+  "failures": [],
+  "elapsed_seconds": 187.02,
+  "membership_decision_made": false
+}

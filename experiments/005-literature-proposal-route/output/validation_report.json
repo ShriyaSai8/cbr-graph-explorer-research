@@ -1,0 +1,80 @@
+{
+  "benchmark_records": 6,
+  "passed": 6,
+  "failed": 0,
+  "all_passed": true,
+  "checks": [
+    {
+      "index": 0,
+      "case_id": "subgroup:bbc:1",
+      "pmid": "40826125",
+      "missing_required_fields": [],
+      "pubmed_record_found": true,
+      "exact_passage_found": true,
+      "context_passage_found": true,
+      "supported_variables_nonempty": true,
+      "caveats_nonempty": true,
+      "passed": true
+    },
+    {
+      "index": 1,
+      "case_id": "subgroup:clinical:3",
+      "pmid": "32020062",
+      "missing_required_fields": [],
+      "pubmed_record_found": true,
+      "exact_passage_found": true,
+      "context_passage_found": true,
+      "supported_variables_nonempty": true,
+      "caveats_nonempty": true,
+      "passed": true
+    },
+    {
+      "index": 2,
+      "case_id": "subgroup:clinical:3",
+      "pmid": "42706700",
+      "missing_required_fields": [],
+      "pubmed_record_found": true,
+      "exact_passage_found": true,
+      "context_passage_found": true,
+      "supported_variables_nonempty": true,
+      "caveats_nonempty": true,
+      "passed": true
+    },
+    {
+      "index": 3,
+      "case_id": "subgroup:clinical:3",
+      "pmid": "35525679",
+      "missing_required_fields": [],
+      "pubmed_record_found": true,
+      "exact_passage_found": true,
+      "context_passage_found": true,
+      "supported_variables_nonempty": true,
+      "caveats_nonempty": true,
+      "passed": true
+    },
+    {
+      "index": 4,
+      "case_id": "subgroup:clinical:12",
+      "pmid": "42220241",
+      "missing_required_fields": [],
+      "pubmed_record_found": true,
+      "exact_passage_found": true,
+      "context_passage_found": true,
+      "supported_variables_nonempty": true,
+      "caveats_nonempty": true,
+      "passed": true
+    },
+    {
+      "index": 5,
+      "case_id": "subgroup:clinical:12",
+      "pmid": "33054341",
+      "missing_required_fields": [],
+      "pubmed_record_found": true,
+      "exact_passage_found": true,
+      "context_passage_found": true,
+      "supported_variables_nonempty": true,
+      "caveats_nonempty": true,
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "phase": "B_agent_comparison",
+  "status": "completed_after_bounded_batch_fix",
+  "checked_at": "2026-11-24",
+  "endpoint": "private_llm_endpoint",
+  "model": "qwen3.8:27b",
+  "completed_cases": 3,
+  "initial_completed_cases": 2,
+  "initial_failed_cases": 1,
+  "failure_observed": "GPAQ produced empty or truncated JSON in a ten-paper monolithic screen.",
+  "mitigation": "Bound screening to three records per source (six total); GPAQ then validated.",
+  "result_files": [
+    "output/live_agent_results.json",
+    "output/gpaq_final_retry.json"
+  ]
+}

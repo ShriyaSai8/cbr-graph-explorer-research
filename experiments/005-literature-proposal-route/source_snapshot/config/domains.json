@@ -1,0 +1,159 @@
+{
+  "schema_version": "0.1.0",
+  "domains": [
+    {
+      "id": "cardiometabolic_health",
+      "label": "Cardiometabolic Health",
+      "definition": "Cardiovascular function, glycaemic regulation, lipid metabolism, body composition, and related vascular or metabolic risk and protection.",
+      "includes": [
+        "cardiovascular structure and function",
+        "blood pressure and haemodynamic measurements",
+        "glucose regulation and diabetes-related biomarkers",
+        "lipid metabolism",
+        "anthropometry and body composition relevant to metabolic risk",
+        "reviewed behavioural and clinical risk or protective factors"
+      ],
+      "excludes": [
+        "administrative measurement metadata without clinical meaning",
+        "anatomical concepts connected only through broad or incidental ontology paths",
+        "conditions with no reviewed cardiometabolic relevance"
+      ],
+      "panel_seeds": [
+        {
+          "label": "Structure of cardiovascular system",
+          "omop_concept_id": 4014241,
+          "snomed_code": "113257007",
+          "role": "PRIMARY_DISCOVERY_PANEL",
+          "identifier_status": "RESOLVED_LOCAL_ATHENA"
+        },
+        {
+          "label": "Arterial system structure",
+          "omop_concept_id": 4019498,
+          "snomed_code": "11527006",
+          "role": "SUPPORTING_STRUCTURE",
+          "identifier_status": "RESOLVED_LOCAL_ATHENA"
+        },
+        {
+          "label": "Blood vessel structure",
+          "omop_concept_id": 4242893,
+          "snomed_code": "59820001",
+          "role": "SUPPORTING_STRUCTURE",
+          "identifier_status": "RESOLVED_LOCAL_ATHENA"
+        },
+        {
+          "label": "Cardiopulmonary circulatory system structure",
+          "omop_concept_id": 4166540,
+          "snomed_code": "480000",
+          "role": "SUPPORTING_STRUCTURE",
+          "identifier_status": "RESOLVED_LOCAL_ATHENA"
+        },
+        {
+          "label": "Cardiovascular organ part",
+          "omop_concept_id": 4000500,
+          "snomed_code": "119201007",
+          "role": "SUPPORTING_STRUCTURE",
+          "identifier_status": "RESOLVED_LOCAL_ATHENA"
+        },
+        {
+          "label": "Cardiovascular system subdivision",
+          "omop_concept_id": 4040725,
+          "snomed_code": "118970008",
+          "role": "SUPPORTING_STRUCTURE",
+          "identifier_status": "RESOLVED_LOCAL_ATHENA"
+        },
+        {
+          "label": "Entire cardiovascular system",
+          "omop_concept_id": 4175690,
+          "snomed_code": "278198007",
+          "role": "SUPPORTING_STRUCTURE",
+          "identifier_status": "RESOLVED_LOCAL_ATHENA"
+        },
+        {
+          "label": "Regional cardiovascular structure",
+          "omop_concept_id": 4085225,
+          "snomed_code": "281827007",
+          "role": "SUPPORTING_STRUCTURE",
+          "identifier_status": "RESOLVED_LOCAL_ATHENA"
+        },
+        {
+          "label": "Systemic circulatory system structure",
+          "omop_concept_id": 4199013,
+          "snomed_code": "51840005",
+          "role": "SUPPORTING_STRUCTURE",
+          "identifier_status": "RESOLVED_LOCAL_ATHENA"
+        },
+        {
+          "label": "Venous system structure",
+          "omop_concept_id": 4003033,
+          "snomed_code": "119553000",
+          "role": "SUPPORTING_STRUCTURE",
+          "identifier_status": "RESOLVED_LOCAL_ATHENA"
+        }
+      ]
+    },
+    {
+      "id": "physical_function_frailty",
+      "label": "Physical Function & Frailty",
+      "definition": "Mobility, strength, balance, physical capability, body structure and composition, participation, and vulnerability to functional decline.",
+      "includes": [
+        "gait, balance, strength, and timed performance",
+        "activities of daily living and participation",
+        "muscle and limb measurements",
+        "frailty, falls, disability, and reviewed behavioural influences"
+      ],
+      "excludes": [
+        "administrative assessment metadata",
+        "anatomical measurements without plausible physical-function relevance"
+      ],
+      "panel_seeds": []
+    },
+    {
+      "id": "brain_cognitive_health",
+      "label": "Brain & Cognitive Health",
+      "definition": "Brain structure, cognitive performance, neurological status, and reviewed vascular, functional, behavioural, or genetic context relevant to cognitive ageing.",
+      "includes": [
+        "brain and central nervous system structures",
+        "memory, attention, language, executive function, and processing speed",
+        "cognitive screening and impairment",
+        "reviewed neurological, vascular, genetic, sleep, and behavioural context"
+      ],
+      "excludes": [
+        "generic psychological variables without reviewed cognitive relevance",
+        "incidental brain-connected ontology paths"
+      ],
+      "panel_seeds": []
+    },
+    {
+      "id": "mental_health_wellbeing",
+      "label": "Mental Health & Wellbeing",
+      "definition": "Mood, anxiety, sleep, neuropsychiatric symptoms, psychological wellbeing, social participation, and quality of life.",
+      "includes": [
+        "depression and anxiety assessments",
+        "sleep and neuropsychiatric symptoms",
+        "psychological wellbeing and quality of life",
+        "reviewed social and behavioural context"
+      ],
+      "excludes": [
+        "neurological findings without mental-health relevance",
+        "general administrative or demographic data without reviewed contextual value"
+      ],
+      "panel_seeds": []
+    },
+    {
+      "id": "respiratory_health",
+      "label": "Respiratory Health",
+      "definition": "Pulmonary structure and function, respiratory symptoms and conditions, and reviewed behavioural or environmental influences on airway and lung health.",
+      "includes": [
+        "lung, airway, and respiratory-system structures",
+        "spirometry, pulmonary volumes, and expiratory flow",
+        "respiratory symptoms and disorders",
+        "smoking and reviewed environmental or occupational exposures"
+      ],
+      "excludes": [
+        "devices or procedures connected to respiratory structures without relevance to collected CBR data",
+        "broad environmental variables without reviewed respiratory relevance"
+      ],
+      "panel_seeds": []
+    }
+  ]
+}

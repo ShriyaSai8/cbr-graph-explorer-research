@@ -1,0 +1,70 @@
+{
+  "records": {
+    "32020062": {
+      "pmid": "32020062",
+      "title": "Waist circumference as a vital sign in clinical practice: a Consensus Statement from the IAS and ICCR Working Group on Visceral Obesity.",
+      "abstract": "Despite decades of unequivocal evidence that waist circumference provides both independent and additive information to BMI for predicting morbidity and risk of death, this measurement is not routinely obtained in clinical practice. This Consensus Statement proposes that measurements of waist circumference afford practitioners with an important opportunity to improve the management and health of patients. We argue that BMI alone is not sufficient to properly assess or manage the cardiometabolic risk associated with increased adiposity in adults and provide a thorough review of the evidence that will empower health practitioners and professional societies to routinely include waist circumference in the evaluation and management of patients with overweight or obesity. We recommend that decreases in waist circumference are a critically important treatment target for reducing adverse health risks for both men and women. Moreover, we describe evidence that clinically relevant reductions in waist circumference can be achieved by routine, moderate-intensity exercise and/or dietary interventions. We identify gaps in the knowledge, including the refinement of waist circumference threshold values for a given BMI category, to optimize obesity risk stratification across age, sex and ethnicity. We recommend that health professionals are trained to properly perform this simple measurement and consider it as an important 'vital sign' in clinical practice.",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't",
+        "Review",
+        "Consensus Statement"
+      ],
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/32020062/",
+      "retrieval_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=32020062%2C33054341%2C35525679%2C40826125%2C42220241%2C42706700&retmode=xml"
+    },
+    "33054341": {
+      "pmid": "33054341",
+      "title": "Sedentary behaviour and health in adults: an overview of systematic reviews.",
+      "abstract": "The purpose of this overview of systematic reviews was to determine the relationship between different types and patterns of sedentary behaviour and selected health outcomes in adults and older adults. Five electronic databases were last searched in May, 2019, with a 10-year search limit. Included reviews met the a priori population (community-dwelling adults aged 18 years and older), intervention/exposure/comparator (various types and/or patterns of sedentary behaviour), and outcomes criteria. Eighteen systematic reviews were included in the evidence synthesis. High levels of sedentary behaviour are unfavourably associated with cognitive function, depression, function and disability, physical activity levels, and physical health-related quality of life in adults. Reducing or breaking up sedentary behaviour may benefit body composition and markers of cardiometabolic risk. Total sedentary behaviour and TV viewing were most consistently associated with unfavourable health outcomes, while computer and Internet use may be favourably associated with cognitive function for older adults. The quality of evidence within individual reviews (as assessed by review authors) varied from low to high, while the certainty of evidence was low to very low. These findings have important public health implications, suggesting that adults should avoid high levels of sedentary behaviour and break-up periods of prolonged sitting. (PROSPERO registration nos.: CRD42019123121 and CRD42019127157.) Novelty High levels of sedentary behaviour are unfavourably associated with important health outcomes in adults. Reducing or breaking up sedentary behaviour may benefit body composition and markers of cardiometabolic risk. Computer and Internet use may be favourably associated with cognitive function in older adults.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/33054341/",
+      "retrieval_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=32020062%2C33054341%2C35525679%2C40826125%2C42220241%2C42706700&retmode=xml"
+    },
+    "35525679": {
+      "pmid": "35525679",
+      "title": "BMI is dead; long live waist-circumference indices: But which index should we choose to predict cardio-metabolic risk?",
+      "abstract": "There is growing evidence that Body Mass Index (BMI) is unfit for purpose. Waist circumference (WC) indices appear to be the preferred alternative, although it is not clear which WC index is optimal at predicting cardio-metabolic risk (CMR) and associated health outcomes. We obtained a stratified random probability sample of 53,390 participants from the Health Survey for England (HSE), 2008-2018. The four available CMR factors were; high-density lipoproteins (HDL) cholesterol, glycated haemoglobin (HbA1c), systolic (SBP) and diastolic blood pressure (DBP). Strength of association between the four cardio-metabolic risk factors and competing anthropometric indicators of weight status [BMI, Waist-to-height ratio (WHTR), unadjusted WC, and a new WC index independent of height, WHT·5R = WC/height0.5] was assessed separately, using simple correlations and ANCOVAs, and together (combined) using MANCOVA, controlling for age, sex and ethnicity. Centile curves for the new index WHT·5R = WC/height0.5were also provided. Waist-circumference indices were superior to BMI when explaining/predicting our CMR factors, before and after controlling for age, sex and ethnicity. No single WC index was consistently superior. Results suggest that WHTR is the strongest predictor of HbA1c, confirming that shorter individuals are at great risk of diabetes. The most appropriate WC index associated with blood pressure was WHT·5R for DBP, or unadjusted WC for SBP. Given HDL cholesterol is independent of height, the best predictor of HDL was WHT.5R. Clearly, \"no one size fits all!\". MANCOVA identified WHT·5R to be the best single WC index associated with a composite of all four CMR factors.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/35525679/",
+      "retrieval_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=32020062%2C33054341%2C35525679%2C40826125%2C42220241%2C42706700&retmode=xml"
+    },
+    "40826125": {
+      "pmid": "40826125",
+      "title": "The effect of intermittent fasting on insulin resistance, lipid profile, and inflammation on metabolic syndrome: a GRADE assessed systematic review and meta-analysis.",
+      "abstract": "Evidence revealed that fasting intervention may have favorable effects on metabolic and inflammation profile. However, the results are controversial. This study attempted to investigate and assess the effects of fasting on cardiometabolic risk factors in adults. We searched PubMed, Embase, Cochrane, Scopus, and Web of Science databases until March 2025 for randomized controlled trials (RCTs) which have evaluated the effect of fasting intervention on metabolic and inflammation profile. The GRADE approach was applied to assess the quality of evidence, and the Cochrane risk-of-bias (RoB) 2 tool was used to evaluate study quality. Eight RCTs with 573 participants were included in the meta-analysis. Findings revealed that fasting could significantly decreased fasting blood glucose (FBS) (WMD = -3.34; 95% CI: -6.24, -0.45, P = 0.024), HbA1c (WMD = -0.08; 95% CI: -0.13, -0.02; P = 0.005), and HOMA-IR (WMD= -0.60; 95% CI: -0.91, -0.28; P < 0.001) in adults. Similarly, fasting intervention exerted its favorable effect by reducing low-density lipoprotein cholesterol (LDL-c) (WMD = -6.42; 95% CI: -12.26, -0.58; P = 0.031), and IL-6 (WMD = -0.58; 95% CI: -1.08, -0.08; P = 0.022), significantly. The sensitivity analysis, indicated that excluding any single study has no effect on the overall effect size. No evidence of publication bias was observed using Begg's test (P > 0.05). Overall this systematic review and meta-analysis demonstrated that fasting state contributed to improved glycemic control including FBS, HbA1c, and HOMA-IR levels. In addition, fasting intervention caused to an improvement in lipid metabolism (LDL-c) and inflammatory state indicated by IL-6.",
+      "publication_types": [
+        "Journal Article",
+        "Meta-Analysis",
+        "Systematic Review"
+      ],
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/40826125/",
+      "retrieval_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=32020062%2C33054341%2C35525679%2C40826125%2C42220241%2C42706700&retmode=xml"
+    },
+    "42220241": {
+      "pmid": "42220241",
+      "title": "Role of Physical Activity in Obesity Treatment and Cardiometabolic Health: A Scientific Statement From the American Heart Association.",
+      "abstract": "Weight loss and weight loss maintenance are prominent topics of discussion for clinicians and health professionals involved in treatment to reduce obesity and the risk of cardiovascular disease. Because physical activity is a key component of comprehensive obesity treatment, this scientific statement summarizes the role of physical activity in promoting weight loss, weight loss maintenance, and cardiometabolic health, complementing lifestyle, pharmacological, and surgical-based weight loss intervention strategies. Independently of weight loss, physical activity and exercise programs improve major cardiometabolic risk factors, including hypertension, insulin resistance, and dyslipidemia, which are highly prevalent in patients with overweight or obesity. As a single treatment modality, physical activity and exercise programs are unlikely to result in clinically meaningful weight loss (ie, at least 5% loss of initial body weight) unless aerobic physical activity levels are exceptionally high. When combined with diet-induced negative energy balance, obesity medication, or surgical treatment, increased physical activity can augment total weight loss and improve cardiometabolic outcomes. Because clinicians and health professionals play a pivotal role in fostering and sustaining patients' health goals, this scientific statement also provides an overview of evidence-based strategies for targeted weight loss counseling and for leveraging digital technology, particularly to engage patients and achieve realistic physical activity goals.",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42220241/",
+      "retrieval_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=32020062%2C33054341%2C35525679%2C40826125%2C42220241%2C42706700&retmode=xml"
+    },
+    "42706700": {
+      "pmid": "42706700",
+      "title": "Comparative Discriminatory Ability of Body Mass Index, Percent Body Fat, Waist Circumference, and Waist-to-Height Ratio for Cardiometabolic Risk Among Korean Adults: A Cross-Sectional Study Using the Korea National Health and Nutrition Examination Survey (KNHANES) 2024.",
+      "abstract": "Obesity is a major risk factor for cardiometabolic disease, but which indicator best identifies elevated risk remains uncertain. This cross-sectional study compared the associations and discriminatory ability of body mass index (BMI), percent body fat (PBF), waist circumference (WC), and waist-to-height ratio (WHtR) for cardiometabolic risk among 2412 Korean adults aged 40-64 years, using data from the Korea National Health and Nutrition Examination Survey (KNHANES) 2024. Cardiometabolic risk (CMR) was defined as ≥ 2 of four factors: elevated blood pressure, hyperglycemia, hypertriglyceridemia, and low high-density lipoprotein cholesterol. Survey-weighted logistic regression and receiver operating characteristic analyses were adjusted for age and sex. All adiposity indicators were significantly associated with elevated CMR. Adjusted odds ratios per 1-SD increase were 2.40 (95% CI, 2.12-2.72) for BMI, 2.51 (2.19-2.87) for PBF, 2.84 (2.46-3.28) for WC, and 2.64 (2.32-3.00) for WHtR. WHtR had the highest AUC (0.780), statistically comparable to WC (0.776; Holm-adjusted p = .194) but significantly higher than BMI (0.766; p = .003) and PBF (0.752; p < .001). WC also had a higher AUC than PBF (p = .001), but not BMI (p = .098). Although differences in discriminatory ability were modest, WHtR may provide a practical, low-cost complementary measure for cardiometabolic risk assessment among Korean adults.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42706700/",
+      "retrieval_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=32020062%2C33054341%2C35525679%2C40826125%2C42220241%2C42706700&retmode=xml"
+    }
+  }
+}

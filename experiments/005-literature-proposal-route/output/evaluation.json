@@ -1,0 +1,74 @@
+{
+  "experiment": "005-literature-proposal-route",
+  "case_count": 3,
+  "total_retrieved_records": 24,
+  "total_supporting_records": 18,
+  "total_counterevidence_records": 2,
+  "total_mixed_records": 1,
+  "benchmark_paper_count": 6,
+  "retrieved_benchmark_paper_count": 0,
+  "benchmark_retrieval_recall": 0.0,
+  "cases": [
+    {
+      "subgroup_id": "subgroup:bbc:1",
+      "status": "VALIDATED",
+      "retrieved_record_count": 8,
+      "supporting_record_count": 8,
+      "counterevidence_record_count": 0,
+      "mixed_record_count": 0,
+      "direct_support_count": 5,
+      "indirect_support_count": 0,
+      "contextual_support_count": 3,
+      "preprint_support_count": 1,
+      "model_attempt_count": 1,
+      "required_exact_passage_repair": false,
+      "benchmark_pmids": [
+        "40826125"
+      ],
+      "retrieved_benchmark_pmids": [],
+      "benchmark_retrieval_recall": 0.0
+    },
+    {
+      "subgroup_id": "subgroup:clinical:3",
+      "status": "VALIDATED",
+      "retrieved_record_count": 10,
+      "supporting_record_count": 7,
+      "counterevidence_record_count": 0,
+      "mixed_record_count": 0,
+      "direct_support_count": 7,
+      "indirect_support_count": 0,
+      "contextual_support_count": 0,
+      "preprint_support_count": 1,
+      "model_attempt_count": 2,
+      "required_exact_passage_repair": true,
+      "benchmark_pmids": [
+        "32020062",
+        "35525679",
+        "42706700"
+      ],
+      "retrieved_benchmark_pmids": [],
+      "benchmark_retrieval_recall": 0.0
+    },
+    {
+      "subgroup_id": "subgroup:clinical:12",
+      "status": "VALIDATED",
+      "retrieved_record_count": 6,
+      "supporting_record_count": 3,
+      "counterevidence_record_count": 2,
+      "mixed_record_count": 1,
+      "direct_support_count": 2,
+      "indirect_support_count": 0,
+      "contextual_support_count": 1,
+      "preprint_support_count": 0,
+      "model_attempt_count": 2,
+      "required_exact_passage_repair": true,
+      "benchmark_pmids": [
+        "33054341",
+        "42220241"
+      ],
+      "retrieved_benchmark_pmids": [],
+      "benchmark_retrieval_recall": 0.0
+    }
+  ],
+  "membership_decision_made": false
+}
