@@ -1,0 +1,2 @@
+answer_concept_label,normalized_concept_id,normalized_concept_name,match_type,source_local_concept_id,source_local_concept_name,dataset,subgroup,mapping_relationship,mapping_edge_role,mapping_source_file
+Body mass index,4245997,Body mass index,EXACT_MAPPED_CONCEPT_ID,2000000537,body_measurements2_bmi,Clinical Assessment,Body Physical Examination,Maps To,PRIMARY_MAPPING,Mappings_Clinical.json

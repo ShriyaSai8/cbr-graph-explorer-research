@@ -1,0 +1,16 @@
+[
+  {
+    "source_id": "SRC-WHO-CVD",
+    "authority": "World Health Organization",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds)",
+    "locator": "Risk factors for cardiovascular disease",
+    "passage": "The most important behavioural risk factors of heart disease and stroke are unhealthy diet, physical inactivity, tobacco use and harmful use of alcohol. Air pollution is an environmental risk factor. Effects of behavioural risks may appear as raised blood pressure, raised blood glucose, raised blood lipids, and overweight and obesity. These intermediate risks can be measured in primary care and indicate increased cardiovascular risk."
+  },
+  {
+    "source_id": "SRC-AHA-LE8",
+    "authority": "American Heart Association",
+    "url": "https://www.heart.org/en/healthy-living/healthy-lifestyle/lifes-essential-8",
+    "locator": "Life's Essential 8 overview",
+    "passage": "Life's Essential 8 defines key measures for improving and maintaining cardiovascular health in two areas: health behaviours and health factors. The behaviours cover a healthy eating pattern, physical activity, avoiding tobacco and nicotine exposure, and healthy sleep. The health factors cover weight using body mass index, blood lipids including non-HDL cholesterol, blood glucose including haemoglobin A1c, and blood pressure."
+  }
+]

@@ -1,0 +1,195 @@
+{
+  "format_version": "1.0",
+  "generated_by": "CBR graph explorer research",
+  "target_cytoscapejs_version": "~3.0",
+  "data": {
+    "name": "CBR cardiometabolic provenance path demo",
+    "shared_name": "CBR cardiometabolic provenance path demo"
+  },
+  "elements": {
+    "nodes": [
+      {
+        "data": {
+          "id": "domain",
+          "name": "Cardiometabolic Health",
+          "shared_name": "Cardiometabolic Health",
+          "label": "Cardiometabolic Health",
+          "node_type": "DOMAIN",
+          "source_identifier": "CBR predefined discovery domain"
+        },
+        "position": {
+          "x": 100,
+          "y": 300
+        }
+      },
+      {
+        "data": {
+          "id": "bmi",
+          "name": "BMI (CBR variable)",
+          "shared_name": "BMI (CBR variable)",
+          "label": "BMI (CBR variable)",
+          "node_type": "CBR_LOCAL_CONCEPT",
+          "source_identifier": "CBR:2000000537"
+        },
+        "position": {
+          "x": 350,
+          "y": 100
+        }
+      },
+      {
+        "data": {
+          "id": "overweight",
+          "name": "Overweight",
+          "shared_name": "Overweight",
+          "label": "Overweight",
+          "node_type": "EXTERNAL_KG_CONCEPT",
+          "source_identifier": "HP:0025502"
+        },
+        "position": {
+          "x": 650,
+          "y": 100
+        }
+      },
+      {
+        "data": {
+          "id": "diabetes",
+          "name": "Diabetes mellitus",
+          "shared_name": "Diabetes mellitus",
+          "label": "Diabetes mellitus",
+          "node_type": "EXTERNAL_KG_ROOT",
+          "source_identifier": "MONDO:0005015"
+        },
+        "position": {
+          "x": 900,
+          "y": 300
+        }
+      },
+      {
+        "data": {
+          "id": "increased_whr",
+          "name": "Increased waist-to-hip ratio",
+          "shared_name": "Increased waist-to-hip ratio",
+          "label": "Increased waist-to-hip ratio",
+          "node_type": "EXTERNAL_KG_CONCEPT",
+          "source_identifier": "HP:0031819"
+        },
+        "position": {
+          "x": 650,
+          "y": 500
+        }
+      },
+      {
+        "data": {
+          "id": "whr",
+          "name": "Waist-to-hip ratio (CBR variable)",
+          "shared_name": "Waist-to-hip ratio (CBR variable)",
+          "label": "Waist-to-hip ratio (CBR variable)",
+          "node_type": "CBR_LOCAL_CONCEPT",
+          "source_identifier": "CBR:2000000533"
+        },
+        "position": {
+          "x": 350,
+          "y": 500
+        }
+      }
+    ],
+    "edges": [
+      {
+        "data": {
+          "id": "edge_1",
+          "source": "bmi",
+          "target": "domain",
+          "interaction": "LITERATURE_SUPPORTS_DOMAIN_MEMBERSHIP",
+          "edge_label": "Literature supports domain proposal",
+          "evidence_route": "LITERATURE",
+          "provenance": "Experiment 005 validated literature artifact",
+          "publications": "PMID:22106927 | PMID:24438734 | PMID:35308730 | PMID:36928809 | PMID:40756600 | PMID:42652372 | DOI:10.21203/rs.3.rs-11065997/v1",
+          "status": "Validated artifact; not clinician approved",
+          "interpretation": "Published literature was assessed as supporting a relationship between the CBR BMI variable and the cardiometabolic-health domain.",
+          "name": "Literature supports domain proposal",
+          "shared_name": "Literature supports domain proposal"
+        }
+      },
+      {
+        "data": {
+          "id": "edge_2",
+          "source": "overweight",
+          "target": "bmi",
+          "interaction": "PROPOSED_CBR_MATCH",
+          "edge_label": "Proposed match: body mass index",
+          "evidence_route": "LEXICAL_ALIAS_SCREEN",
+          "provenance": "Experiment 004 candidate-to-CBR screen",
+          "publications": "PMID:19667185 (supports the upstream ROBOKOP result, not semantic equivalence)",
+          "status": "Requires semantic review",
+          "interpretation": "The HPO proposal Overweight was matched to the CBR BMI variable through the reviewed alias 'body mass index'.",
+          "name": "Proposed match: body mass index",
+          "shared_name": "Proposed match: body mass index"
+        }
+      },
+      {
+        "data": {
+          "id": "edge_3",
+          "source": "diabetes",
+          "target": "overweight",
+          "interaction": "ROBOKOP_HAS_PHENOTYPE_PROPOSAL",
+          "edge_label": "ROBOKOP: has phenotype",
+          "evidence_route": "ROBOKOP_SUPPORT_GRAPH",
+          "provenance": "infores:automat-robokop | infores:hpo-annotations | infores:ubergraph",
+          "publications": "PMID:19667185",
+          "status": "External-KG proposal",
+          "interpretation": "ROBOKOP returned Overweight as a phenotype candidate for Diabetes mellitus through an inferred support graph.",
+          "name": "ROBOKOP: has phenotype",
+          "shared_name": "ROBOKOP: has phenotype"
+        }
+      },
+      {
+        "data": {
+          "id": "edge_4",
+          "source": "diabetes",
+          "target": "increased_whr",
+          "interaction": "ROBOKOP_HAS_PHENOTYPE_PROPOSAL",
+          "edge_label": "ROBOKOP: has phenotype",
+          "evidence_route": "ROBOKOP_SUPPORT_GRAPH",
+          "provenance": "infores:automat-robokop | infores:hpo-annotations | infores:ubergraph",
+          "publications": "No publication reference returned in the retrieved support bundle",
+          "status": "External-KG proposal; weaker provenance",
+          "interpretation": "ROBOKOP returned Increased waist-to-hip ratio as a phenotype candidate for Diabetes mellitus, but the retrieved bundle contained no PMID.",
+          "name": "ROBOKOP: has phenotype",
+          "shared_name": "ROBOKOP: has phenotype"
+        }
+      },
+      {
+        "data": {
+          "id": "edge_5",
+          "source": "increased_whr",
+          "target": "whr",
+          "interaction": "PROPOSED_CBR_MATCH",
+          "edge_label": "Proposed lexical match",
+          "evidence_route": "LEXICAL_SCREEN",
+          "provenance": "Experiment 004 candidate-to-CBR screen",
+          "publications": "None; this edge is a terminology match rather than a literature assertion",
+          "status": "Requires semantic review",
+          "interpretation": "The HPO proposal was matched to the CBR waist-to-hip-ratio variable by terminology overlap.",
+          "name": "Proposed lexical match",
+          "shared_name": "Proposed lexical match"
+        }
+      },
+      {
+        "data": {
+          "id": "edge_6",
+          "source": "whr",
+          "target": "domain",
+          "interaction": "LITERATURE_SUPPORTS_DOMAIN_MEMBERSHIP",
+          "edge_label": "Literature supports domain proposal",
+          "evidence_route": "LITERATURE",
+          "provenance": "Experiment 005 validated literature artifact",
+          "publications": "PMID:35308730 | PMID:42652372 | DOI:10.21203/rs.3.rs-11065997/v1",
+          "status": "Validated artifact; not clinician approved",
+          "interpretation": "Published literature was assessed as supporting a relationship between waist-to-hip ratio and the cardiometabolic-health domain.",
+          "name": "Literature supports domain proposal",
+          "shared_name": "Literature supports domain proposal"
+        }
+      }
+    ]
+  }
+}

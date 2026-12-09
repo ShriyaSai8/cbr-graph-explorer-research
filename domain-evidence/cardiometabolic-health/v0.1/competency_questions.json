@@ -1,0 +1,50 @@
+[
+  {
+    "question_id": "CM-STRUCT-01",
+    "facet": "structure",
+    "question": "Which anatomical structures are necessary to describe the scope of cardiometabolic health?",
+    "expected_answer_type": "anatomical_structure",
+    "status": "SOURCE_GAP",
+    "notes": "Requires an anatomy source such as FMA/UBERON plus clinician scope decisions; guidelines alone do not define a complete structure set."
+  },
+  {
+    "question_id": "CM-FUNC-01",
+    "facet": "function",
+    "question": "Which physiological functions and processes characterize cardiometabolic health?",
+    "expected_answer_type": "biological_process_or_physiological_function",
+    "status": "PARTIAL",
+    "notes": "Current sources support glycaemic, blood-pressure and lipid regulation, but a dedicated physiology source is still required."
+  },
+  {
+    "question_id": "CM-MEASURE-01",
+    "facet": "measurement",
+    "question": "Which routinely measurable factors are used to assess cardiometabolic health?",
+    "expected_answer_type": "measurement_or_biomarker",
+    "status": "READY_FOR_PILOT",
+    "notes": "Strong overlap across WHO, AHA, ADA and ICMR."
+  },
+  {
+    "question_id": "CM-BEHAV-01",
+    "facet": "behaviour",
+    "question": "Which behaviours influence cardiometabolic health?",
+    "expected_answer_type": "behaviour_or_exposure",
+    "status": "READY_FOR_PILOT",
+    "notes": "Authoritative framework support available."
+  },
+  {
+    "question_id": "CM-STATE-01",
+    "facet": "clinical_state",
+    "question": "Which clinical states and outcomes indicate impaired cardiometabolic health?",
+    "expected_answer_type": "disease_or_clinical_finding",
+    "status": "PARTIAL",
+    "notes": "ADA supplies major diabetes-related cardiovascular and kidney outcomes; broader consensus is still needed."
+  },
+  {
+    "question_id": "CM-CONTEXT-01",
+    "facet": "contextual_determinant",
+    "question": "Which environmental, social or life-course factors modify cardiometabolic health?",
+    "expected_answer_type": "environmental_or_social_determinant",
+    "status": "PARTIAL",
+    "notes": "WHO supplies initial determinants; life-course-specific sources remain to be added."
+  }
+]

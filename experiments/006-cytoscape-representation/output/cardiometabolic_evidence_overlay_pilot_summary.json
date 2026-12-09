@@ -1,0 +1,11 @@
+{
+  "nodes": 126,
+  "edges": 262,
+  "selected_cbr_local_concepts": 69,
+  "blood_pressure_local_concepts": 24,
+  "literature_proposal_edges": 57,
+  "robokop_path_edges": 5,
+  "robokop_cbr_match_edges": 18,
+  "unresolved_literature_variable_ids": [],
+  "warning": "All non-ontology edges are proposals. None is a clinician-approved truth claim."
+}

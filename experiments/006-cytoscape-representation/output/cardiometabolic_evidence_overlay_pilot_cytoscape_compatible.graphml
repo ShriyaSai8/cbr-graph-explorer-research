@@ -1,0 +1,3901 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+  <key id="n0" for="node" attr.name="label" attr.type="string" />
+  <key id="n1" for="node" attr.name="node_type" attr.type="string" />
+  <key id="n2" for="node" attr.name="source_identifier" attr.type="string" />
+  <key id="n3" for="node" attr.name="concept_id" attr.type="string" />
+  <key id="n4" for="node" attr.name="vocabulary" attr.type="string" />
+  <key id="n5" for="node" attr.name="dataset" attr.type="string" />
+  <key id="n6" for="node" attr.name="subgroup" attr.type="string" />
+  <key id="n7" for="node" attr.name="description" attr.type="string" />
+  <key id="e0" for="edge" attr.name="interaction" attr.type="string" />
+  <key id="e1" for="edge" attr.name="relationship_label" attr.type="string" />
+  <key id="e2" for="edge" attr.name="edge_role" attr.type="string" />
+  <key id="e3" for="edge" attr.name="edge_family" attr.type="string" />
+  <key id="e4" for="edge" attr.name="evidence_route" attr.type="string" />
+  <key id="e5" for="edge" attr.name="proposal_status" attr.type="string" />
+  <key id="e6" for="edge" attr.name="evidence_records" attr.type="string" />
+  <key id="e7" for="edge" attr.name="source_reference" attr.type="string" />
+  <graph id="CBR" edgedefault="directed">
+    <node id="node_0001">
+      <data key="n0">HbA1c- Glycated Haemoglobin</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000315</data>
+      <data key="n3">2000000315</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Blood Biochemistry</data>
+      <data key="n6">Glucose Profile</data>
+      <data key="n7">Laboratory measurement of HbA1c- Glycated Haemoglobin, average blood glucose control over previous 2 to 3 months, measured in %, collected using EDTA whole blood (lavender cap tube).</data>
+    </node>
+    <node id="node_0002">
+      <data key="n0">HbA1c (glycated haemoglobin A1c)/HbA1 (haemoglobin A1) percent in blood</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:37171451</data>
+      <data key="n3">37171451</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0003">
+      <data key="n0">percent</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:4041099</data>
+      <data key="n3">4041099</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0004">
+      <data key="n0">Blood test</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:4246053</data>
+      <data key="n3">4246053</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0005">
+      <data key="n0">Estimated Average Glucose (eAG)</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000316</data>
+      <data key="n3">2000000316</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Blood Biochemistry</data>
+      <data key="n6">Glucose Profile</data>
+      <data key="n7">Laboratory measurement of Estimated Average Glucose (eAG) calculated from HbA1c, measured in mg/dL, collected using EDTA whole blood (lavender cap tube).</data>
+    </node>
+    <node id="node_0006">
+      <data key="n0">Blood glucose concentration</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:4202143</data>
+      <data key="n3">4202143</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0007">
+      <data key="n0">mg/dL</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:4121396</data>
+      <data key="n3">4121396</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0008">
+      <data key="n0">Glucose Fasting</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000317</data>
+      <data key="n3">2000000317</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Blood Biochemistry</data>
+      <data key="n6">Glucose Profile</data>
+      <data key="n7">Laboratory measurement of Glucose Fasting, measured in mg/dL, collected using Fluoride plasma (grey cap tube).</data>
+    </node>
+    <node id="node_0009">
+      <data key="n0">Plasma glucose concentration</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:4203979</data>
+      <data key="n3">4203979</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0010">
+      <data key="n0">Insulin - Fasting</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000318</data>
+      <data key="n3">2000000318</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Blood Biochemistry</data>
+      <data key="n6">Glucose Profile</data>
+      <data key="n7">Laboratory measurement of Insulin - Fasting, basal insulin secretion level, measured in mcu/mL, collected using Serum (golden cap gel tube).</data>
+    </node>
+    <node id="node_0011">
+      <data key="n0">Insulin measurement</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:4060873</data>
+      <data key="n3">4060873</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0012">
+      <data key="n0">Cholesterol Total, Serum</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000356</data>
+      <data key="n3">2000000356</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Blood Biochemistry</data>
+      <data key="n6">Lipid Profile</data>
+      <data key="n7">Laboratory measurement of Cholesterol Total, Serum, measured in mg/dL, collected using Serum (golden cap gel tube).</data>
+    </node>
+    <node id="node_0013">
+      <data key="n0">Serum fasting total cholesterol</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:44791053</data>
+      <data key="n3">44791053</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0014">
+      <data key="n0">HDL Cholesterol Direct</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000357</data>
+      <data key="n3">2000000357</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Blood Biochemistry</data>
+      <data key="n6">Lipid Profile</data>
+      <data key="n7">Laboratory measurement of HDL Cholesterol Direct, measured in mg/dL, collected using Serum (golden cap gel tube).</data>
+    </node>
+    <node id="node_0015">
+      <data key="n0">Serum HDL cholesterol measurement</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:4042059</data>
+      <data key="n3">4042059</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0016">
+      <data key="n0">Non HDL Cholesterol</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000358</data>
+      <data key="n3">2000000358</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Blood Biochemistry</data>
+      <data key="n6">Lipid Profile</data>
+      <data key="n7">Laboratory measurement of Non HDL Cholesterol, measured in mg/dL, collected using Serum (golden cap gel tube).</data>
+    </node>
+    <node id="node_0017">
+      <data key="n0">Non-HDL (high density lipoprotein) cholesterol molar concentration in plasma</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:37160133</data>
+      <data key="n3">37160133</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0018">
+      <data key="n0">LDL Cholesterol_C</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000359</data>
+      <data key="n3">2000000359</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Blood Biochemistry</data>
+      <data key="n6">Lipid Profile</data>
+      <data key="n7">Laboratory measurement of LDL Cholesterol_C, measured in mg/dL, collected using Serum (golden cap gel tube).</data>
+    </node>
+    <node id="node_0019">
+      <data key="n0">Cholesterol/LDL (low density lipoprotein) molar concentration ratio in plasma</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:37171576</data>
+      <data key="n3">37171576</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0020">
+      <data key="n0">VLDL Cholesterol</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000360</data>
+      <data key="n3">2000000360</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Blood Biochemistry</data>
+      <data key="n6">Lipid Profile</data>
+      <data key="n7">Laboratory measurement of VLDL Cholesterol measured in mg/dL collected using Serum (golden cap gel tube).</data>
+    </node>
+    <node id="node_0021">
+      <data key="n0">VLDL (very low density lipoprotein) triglyceride molar concentration in serum</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:37173746</data>
+      <data key="n3">37173746</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0022">
+      <data key="n0">Triglycerides, Serum</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000361</data>
+      <data key="n3">2000000361</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Blood Biochemistry</data>
+      <data key="n6">Lipid Profile</data>
+      <data key="n7">Laboratory measurement of Triglycerides, Serum, measured in mg/dL, collected using Serum (golden cap gel tube).</data>
+    </node>
+    <node id="node_0023">
+      <data key="n0">Triglyceride level</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:44808857</data>
+      <data key="n3">44808857</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0024">
+      <data key="n0">LDL/HDL Ratio</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000362</data>
+      <data key="n3">2000000362</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Blood Biochemistry</data>
+      <data key="n6">Lipid Profile</data>
+      <data key="n7">Laboratory measurement of the LDL/HDL Ratio, a cardiovascular risk indicator from cholesterol balance, collected using Serum (golden cap gel tube).</data>
+    </node>
+    <node id="node_0025">
+      <data key="n0">Cholesterol/HDL (high density lipoprotein) molar concentration ratio in serum</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:1245980</data>
+      <data key="n3">1245980</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0026">
+      <data key="n0">Creatinine, Serum</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000376</data>
+      <data key="n3">2000000376</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Blood Biochemistry</data>
+      <data key="n6">Renal Profile</data>
+      <data key="n7">Laboratory measurement of Creatinine, Serum, kidney function, measured in mg/dL, collected using Serum (golden cap gel tube).</data>
+    </node>
+    <node id="node_0027">
+      <data key="n0">Creatinine substance concentration in serum</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:37208596</data>
+      <data key="n3">37208596</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0028">
+      <data key="n0">Cholestrol / HDL Ratio</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000388</data>
+      <data key="n3">2000000388</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Blood Biochemistry</data>
+      <data key="n6">Lipid Profile</data>
+      <data key="n7">Laboratory measurement of the Cholestrol / HDL Ratio, measured in serum (golden cap gel tube), collected using serum (golden cap gel tube).</data>
+    </node>
+    <node id="node_0029">
+      <data key="n0">LDL (low density lipoprotein)/HDL (high density lipoprotein) molar concentration ratio in serum</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:37155517</data>
+      <data key="n3">37155517</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0030">
+      <data key="n0">pulse_bp_bp_time</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000487</data>
+      <data key="n3">2000000487</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">Blood Pressure Measurement</data>
+      <data key="n7">Time at which the blood pressure measurement session was recorded, assessed during the Blood Pressure Measurement examination</data>
+    </node>
+    <node id="node_0031">
+      <data key="n0">Test time</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:4090056</data>
+      <data key="n3">4090056</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0032">
+      <data key="n0">pulse_bp_room_temperature</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000488</data>
+      <data key="n3">2000000488</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">Blood Pressure Measurement</data>
+      <data key="n7">Room temperature at the time of blood pressure measurement, assessed during the Blood Pressure Measurement examination</data>
+    </node>
+    <node id="node_0033">
+      <data key="n0">Room temperature medium</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:4080405</data>
+      <data key="n3">4080405</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0034">
+      <data key="n0">pulse_bp_lying_systolic_right_arm</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000489</data>
+      <data key="n3">2000000489</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">Blood Pressure Measurement</data>
+      <data key="n7">Clinician-measured systolic blood pressure in the right arm in the lying position, assessed during the Blood Pressure Measurement examination</data>
+    </node>
+    <node id="node_0035">
+      <data key="n0">Systolic blood pressure</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:4152194</data>
+      <data key="n3">4152194</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0036">
+      <data key="n0">Right upper arm structure</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:4274743</data>
+      <data key="n3">4274743</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0037">
+      <data key="n0">Supine decubitus</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:4128771</data>
+      <data key="n3">4128771</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0038">
+      <data key="n0">pulse_bp_lying_diastolic_right_arm</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000490</data>
+      <data key="n3">2000000490</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">Blood Pressure Measurement</data>
+      <data key="n7">Clinician-measured diastolic blood pressure in the right arm in the lying position, assessed during the Blood Pressure Measurement examination</data>
+    </node>
+    <node id="node_0039">
+      <data key="n0">Diastolic blood pressure</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:4154790</data>
+      <data key="n3">4154790</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0040">
+      <data key="n0">pulse_bp_lying_systolic_left_arm</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000491</data>
+      <data key="n3">2000000491</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">Blood Pressure Measurement</data>
+      <data key="n7">Clinician-measured systolic blood pressure in the left arm in the lying position, assessed during the Blood Pressure Measurement examination</data>
+    </node>
+    <node id="node_0041">
+      <data key="n0">Left upper arm structure</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:4283159</data>
+      <data key="n3">4283159</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0042">
+      <data key="n0">pulse_bp_lying_diastolic_left_arm</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000492</data>
+      <data key="n3">2000000492</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">Blood Pressure Measurement</data>
+      <data key="n7">Clinician-measured diastolic blood pressure in the left arm in the lying position, assessed during the Blood Pressure Measurement examination</data>
+    </node>
+    <node id="node_0043">
+      <data key="n0">pulse_bp_lying_systolic_right_leg</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000493</data>
+      <data key="n3">2000000493</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">Blood Pressure Measurement</data>
+      <data key="n7">Clinician-measured systolic blood pressure in the right leg in the lying position, assessed during the Blood Pressure Measurement examination</data>
+    </node>
+    <node id="node_0044">
+      <data key="n0">Entire right lower leg</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:4309471</data>
+      <data key="n3">4309471</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0045">
+      <data key="n0">pulse_bp_lying_diastolic_right_leg</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000494</data>
+      <data key="n3">2000000494</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">Blood Pressure Measurement</data>
+      <data key="n7">Clinician-measured diastolic blood pressure in the right leg in the lying position, assessed during the Blood Pressure Measurement examination</data>
+    </node>
+    <node id="node_0046">
+      <data key="n0">pulse_bp_lying_systolic_left_leg</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000495</data>
+      <data key="n3">2000000495</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">Blood Pressure Measurement</data>
+      <data key="n7">Clinician-measured systolic blood pressure in the left leg in the lying position, assessed during the Blood Pressure Measurement examination</data>
+    </node>
+    <node id="node_0047">
+      <data key="n0">Entire left lower leg</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:4309933</data>
+      <data key="n3">4309933</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0048">
+      <data key="n0">pulse_bp_lying_diastolic_left_leg</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000496</data>
+      <data key="n3">2000000496</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">Blood Pressure Measurement</data>
+      <data key="n7">Clinician-measured diastolic blood pressure in the left leg in the lying position, assessed during the Blood Pressure Measurement examination</data>
+    </node>
+    <node id="node_0049">
+      <data key="n0">pulse_bp_lying_pulse</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000497</data>
+      <data key="n3">2000000497</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">Blood Pressure Measurement</data>
+      <data key="n7">Clinician-measured pulse rate at the right wrist in the lying position, calculated by counting for 30 seconds and multiplying by two, assessed during the Blood Pressure Measurement examination</data>
+    </node>
+    <node id="node_0050">
+      <data key="n0">Pulse rate</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:4301868</data>
+      <data key="n3">4301868</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0051">
+      <data key="n0">Right</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:4080761</data>
+      <data key="n3">4080761</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0052">
+      <data key="n0">pulse_bp_standing_systolic_right_arm</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000498</data>
+      <data key="n3">2000000498</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">Blood Pressure Measurement</data>
+      <data key="n7">Clinician-measured systolic blood pressure in the right arm in the standing position, assessed during the Blood Pressure Measurement examination</data>
+    </node>
+    <node id="node_0053">
+      <data key="n0">Standing unsupported</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:37312116</data>
+      <data key="n3">37312116</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0054">
+      <data key="n0">pulse_bp_standing_diastolic_right_arm</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000499</data>
+      <data key="n3">2000000499</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">Blood Pressure Measurement</data>
+      <data key="n7">Clinician-measured diastolic blood pressure in the right arm in the standing position, assessed during the Blood Pressure Measurement examination</data>
+    </node>
+    <node id="node_0055">
+      <data key="n0">pulse_bp_standing_systolic_left_arm</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000500</data>
+      <data key="n3">2000000500</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">Blood Pressure Measurement</data>
+      <data key="n7">Clinician-measured systolic blood pressure in the left arm in the standing position, assessed during the Blood Pressure Measurement examination</data>
+    </node>
+    <node id="node_0056">
+      <data key="n0">pulse_bp_standing_diastolic_left_arm</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000501</data>
+      <data key="n3">2000000501</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">Blood Pressure Measurement</data>
+      <data key="n7">Clinician-measured diastolic blood pressure in the left arm in the standing position, assessed during the Blood Pressure Measurement examination</data>
+    </node>
+    <node id="node_0057">
+      <data key="n0">pulse_bp_standing_systolic_right_leg</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000502</data>
+      <data key="n3">2000000502</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">Blood Pressure Measurement</data>
+      <data key="n7">Clinician-measured systolic blood pressure in the right leg in the standing position, assessed during the Blood Pressure Measurement examination</data>
+    </node>
+    <node id="node_0058">
+      <data key="n0">pulse_bp_standing_diastolic_right_leg</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000503</data>
+      <data key="n3">2000000503</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">Blood Pressure Measurement</data>
+      <data key="n7">Clinician-measured diastolic blood pressure in the right leg in the standing position, assessed during the Blood Pressure Measurement examination</data>
+    </node>
+    <node id="node_0059">
+      <data key="n0">pulse_bp_standing_systolic_left_leg</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000504</data>
+      <data key="n3">2000000504</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">Blood Pressure Measurement</data>
+      <data key="n7">Clinician-measured systolic blood pressure in the left leg in the standing position, assessed during the Blood Pressure Measurement examination</data>
+    </node>
+    <node id="node_0060">
+      <data key="n0">pulse_bp_standing_diastolic_left_leg</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000505</data>
+      <data key="n3">2000000505</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">Blood Pressure Measurement</data>
+      <data key="n7">Clinician-measured diastolic blood pressure in the left leg in the standing position, assessed during the Blood Pressure Measurement examination</data>
+    </node>
+    <node id="node_0061">
+      <data key="n0">pulse_bp_standing_pulse</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000506</data>
+      <data key="n3">2000000506</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">Blood Pressure Measurement</data>
+      <data key="n7">Clinician-measured pulse rate at the right wrist in the standing position, calculated by counting for 30 seconds and multiplying by two, assessed during the Blood Pressure Measurement examination</data>
+    </node>
+    <node id="node_0062">
+      <data key="n0">abi_abi_right_side</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000507</data>
+      <data key="n3">2000000507</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">Blood Pressure Measurement</data>
+      <data key="n7">Clinician-measured ankle brachial pressure index on the right side, reflecting the ratio of ankle to brachial systolic blood pressure, assessed during the Blood Pressure Measurement examination</data>
+    </node>
+    <node id="node_0063">
+      <data key="n0">Ankle brachial pressure index</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:40489833</data>
+      <data key="n3">40489833</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0064">
+      <data key="n0">abi_abi_left_side</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000508</data>
+      <data key="n3">2000000508</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">Blood Pressure Measurement</data>
+      <data key="n7">Clinician-measured ankle brachial pressure index on the left side, reflecting the ratio of ankle to brachial systolic blood pressure, assessed during the Blood Pressure Measurement examination</data>
+    </node>
+    <node id="node_0065">
+      <data key="n0">Left</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:4300877</data>
+      <data key="n3">4300877</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0066">
+      <data key="n0">phy_neu_exam_1_waistcirc_1</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000511</data>
+      <data key="n3">2000000511</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">Body Physical Examination</data>
+      <data key="n7">Clinician-measured waist circumference of the individual, assessed during the Body Physical Examination</data>
+    </node>
+    <node id="node_0067">
+      <data key="n0">Waist circumference</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:4172830</data>
+      <data key="n3">4172830</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0068">
+      <data key="n0">body_measurements1_weight</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000529</data>
+      <data key="n3">2000000529</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">Body Physical Examination</data>
+      <data key="n7">Clinician-measured body weight of the individual, assessed during the Body Physical Examination</data>
+    </node>
+    <node id="node_0069">
+      <data key="n0">Body weight</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:4099154</data>
+      <data key="n3">4099154</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0070">
+      <data key="n0">body_measurements1_body_fat</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000530</data>
+      <data key="n3">2000000530</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">Body Physical Examination</data>
+      <data key="n7">Clinician-measured body fat percentage of the individual, assessed during the Body Physical Examination</data>
+    </node>
+    <node id="node_0071">
+      <data key="n0">Total body fat</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:4087498</data>
+      <data key="n3">4087498</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0072">
+      <data key="n0">body_measurements1_visceral_fat_level</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000531</data>
+      <data key="n3">2000000531</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">Body Physical Examination</data>
+      <data key="n7">Clinician-measured visceral fat level of the individual, assessed during the Body Physical Examination</data>
+    </node>
+    <node id="node_0073">
+      <data key="n0">Visceral fat percentage of total body composition</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:44808190</data>
+      <data key="n3">44808190</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0074">
+      <data key="n0">body_measurements2_waist_height_ratio</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000534</data>
+      <data key="n3">2000000534</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">Body Physical Examination</data>
+      <data key="n7">Clinician-calculated waist to height ratio of the individual, assessed during the Body Physical Examination</data>
+    </node>
+    <node id="node_0075">
+      <data key="n0">Waist to height ratio</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:44809433</data>
+      <data key="n3">44809433</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0076">
+      <data key="n0">body_measurements2_muscle_mass</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000535</data>
+      <data key="n3">2000000535</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">Body Physical Examination</data>
+      <data key="n7">Clinician-measured muscle mass of the individual, assessed during the Body Physical Examination</data>
+    </node>
+    <node id="node_0077">
+      <data key="n0">Lean body mass</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:4093982</data>
+      <data key="n3">4093982</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0078">
+      <data key="n0">body_measurements2_bmi</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000537</data>
+      <data key="n3">2000000537</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">Body Physical Examination</data>
+      <data key="n7">Clinician-calculated body mass index of the individual, assessed during the Body Physical Examination</data>
+    </node>
+    <node id="node_0079">
+      <data key="n0">Body mass index</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:4245997</data>
+      <data key="n3">4245997</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0080">
+      <data key="n0">pulse_bp_sitting_systolic_right_arm</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000620</data>
+      <data key="n3">2000000620</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">Blood Pressure Measurement</data>
+      <data key="n7">no description available</data>
+    </node>
+    <node id="node_0081">
+      <data key="n0">Sitting position</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:4142787</data>
+      <data key="n3">4142787</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0082">
+      <data key="n0">pulse_bp_sitting_diastolic_right_arm</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000621</data>
+      <data key="n3">2000000621</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">Blood Pressure Measurement</data>
+      <data key="n7">no description available</data>
+    </node>
+    <node id="node_0083">
+      <data key="n0">gpaq0_early_life_1</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000622</data>
+      <data key="n3">2000000622</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">GPAQ</data>
+      <data key="n7">self-reported engagement in vigorous physical activity at work during early life, assessed using the Global Physical Activity Questionnaire</data>
+    </node>
+    <node id="node_0084">
+      <data key="n0">Physical activity</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:4195380</data>
+      <data key="n3">4195380</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0085">
+      <data key="n0">Occupational</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:4338393</data>
+      <data key="n3">4338393</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0086">
+      <data key="n0">Vigorously</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:4171868</data>
+      <data key="n3">4171868</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0087">
+      <data key="n0">Young adult</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:44804392</data>
+      <data key="n3">44804392</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0088">
+      <data key="n0">gpaq0_mid_life_1</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000623</data>
+      <data key="n3">2000000623</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">GPAQ</data>
+      <data key="n7">self-reported engagement in vigorous physical activity at work during mid life, assessed using the Global Physical Activity Questionnaire</data>
+    </node>
+    <node id="node_0089">
+      <data key="n0">Middle age</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:35622707</data>
+      <data key="n3">35622707</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0090">
+      <data key="n0">gpaq0_late_life_1</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000624</data>
+      <data key="n3">2000000624</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">GPAQ</data>
+      <data key="n7">self-reported engagement in vigorous physical activity at work during later life, assessed using the Global Physical Activity Questionnaire</data>
+    </node>
+    <node id="node_0091">
+      <data key="n0">Old age</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:4152355</data>
+      <data key="n3">4152355</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0092">
+      <data key="n0">gpaq0_early_life_2</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000631</data>
+      <data key="n3">2000000631</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">GPAQ</data>
+      <data key="n7">self-reported engagement in moderate physical activity at work during early life, assessed using the Global Physical Activity Questionnaire</data>
+    </node>
+    <node id="node_0093">
+      <data key="n0">Moderate</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:37165778</data>
+      <data key="n3">37165778</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0094">
+      <data key="n0">gpaq0_mid_life_2</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000632</data>
+      <data key="n3">2000000632</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">GPAQ</data>
+      <data key="n7">self-reported engagement in moderate physical activity at work during mid life, assessed using the Global Physical Activity Questionnaire</data>
+    </node>
+    <node id="node_0095">
+      <data key="n0">gpaq0_late_life_2</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000633</data>
+      <data key="n3">2000000633</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">GPAQ</data>
+      <data key="n7">self-reported engagement in moderate physical activity at work during later life, assessed using the Global Physical Activity Questionnaire</data>
+    </node>
+    <node id="node_0096">
+      <data key="n0">gpaq1_early_life_3</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000640</data>
+      <data key="n3">2000000640</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">GPAQ</data>
+      <data key="n7">self-reported engagement in physical activity for transport during early life, assessed using the Global Physical Activity Questionnaire</data>
+    </node>
+    <node id="node_0097">
+      <data key="n0">Transportation</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:44804081</data>
+      <data key="n3">44804081</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0098">
+      <data key="n0">gpaq1_mid_life_3</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000641</data>
+      <data key="n3">2000000641</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">GPAQ</data>
+      <data key="n7">self-reported engagement in physical activity for transport during mid life, assessed using the Global Physical Activity Questionnaire</data>
+    </node>
+    <node id="node_0099">
+      <data key="n0">gpaq1_late_life_3</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000642</data>
+      <data key="n3">2000000642</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">GPAQ</data>
+      <data key="n7">self-reported engagement in physical activity for transport during later life, assessed using the Global Physical Activity Questionnaire</data>
+    </node>
+    <node id="node_0100">
+      <data key="n0">gpaq2_early_life_4</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000649</data>
+      <data key="n3">2000000649</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">GPAQ</data>
+      <data key="n7">self-reported engagement in vigorous recreational physical activity during early life, assessed using the Global Physical Activity Questionnaire</data>
+    </node>
+    <node id="node_0101">
+      <data key="n0">Leisure activity</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:44804228</data>
+      <data key="n3">44804228</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0102">
+      <data key="n0">gpaq2_mid_life_4</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000650</data>
+      <data key="n3">2000000650</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">GPAQ</data>
+      <data key="n7">self-reported engagement in vigorous recreational physical activity during mid life, assessed using the Global Physical Activity Questionnaire</data>
+    </node>
+    <node id="node_0103">
+      <data key="n0">gpaq2_late_life_4</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000651</data>
+      <data key="n3">2000000651</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">GPAQ</data>
+      <data key="n7">self-reported engagement in vigorous recreational physical activity during later life, assessed using the Global Physical Activity Questionnaire</data>
+    </node>
+    <node id="node_0104">
+      <data key="n0">gpaq2_early_life_5</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000658</data>
+      <data key="n3">2000000658</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">GPAQ</data>
+      <data key="n7">self-reported engagement in moderate recreational physical activity during early life, assessed using the Global Physical Activity Questionnaire</data>
+    </node>
+    <node id="node_0105">
+      <data key="n0">gpaq2_mid_life_5</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000659</data>
+      <data key="n3">2000000659</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">GPAQ</data>
+      <data key="n7">self-reported engagement in moderate recreational physical activity during mid life, assessed using the Global Physical Activity Questionnaire</data>
+    </node>
+    <node id="node_0106">
+      <data key="n0">gpaq2_late_life_5</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000660</data>
+      <data key="n3">2000000660</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">GPAQ</data>
+      <data key="n7">self-reported engagement in moderate recreational physical activity during later life, assessed using the Global Physical Activity Questionnaire</data>
+    </node>
+    <node id="node_0107">
+      <data key="n0">gpaq3_time_early_life_5</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000667</data>
+      <data key="n3">2000000667</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">GPAQ</data>
+      <data key="n7">self-reported sedentary time in hours per day during early life, assessed using the Global Physical Activity Questionnaire</data>
+    </node>
+    <node id="node_0108">
+      <data key="n0">Inactive</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:9173</data>
+      <data key="n3">9173</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0109">
+      <data key="n0">hours/day</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:4041838</data>
+      <data key="n3">4041838</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0110">
+      <data key="n0">gpaq3_time_mid_life_5</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000668</data>
+      <data key="n3">2000000668</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">GPAQ</data>
+      <data key="n7">self-reported sedentary time in hours per day during mid life, assessed using the Global Physical Activity Questionnaire</data>
+    </node>
+    <node id="node_0111">
+      <data key="n0">gpaq3_time_late_life_5</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000669</data>
+      <data key="n3">2000000669</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">GPAQ</data>
+      <data key="n7">self-reported sedentary time in hours per day during later life, assessed using the Global Physical Activity Questionnaire</data>
+    </node>
+    <node id="node_0112">
+      <data key="n0">health_questionnaire_3_had_cholesterol</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000996</data>
+      <data key="n3">2000000996</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">HEALTH QUESTIONS</data>
+      <data key="n7">whether the individual has had a blood test for high cholesterol, as assessed using HEALTH QUESTIONS</data>
+    </node>
+    <node id="node_0113">
+      <data key="n0">Hypercholesterolemia</data>
+      <data key="n1">MAPPED_CONCEPT</data>
+      <data key="n2">OMOP:4029305</data>
+      <data key="n3">4029305</data>
+      <data key="n4">SNOMED</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7" />
+    </node>
+    <node id="node_0114">
+      <data key="n0">health_questionnaire_3_age_diagnosis_cholesterol</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000997</data>
+      <data key="n3">2000000997</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">HEALTH QUESTIONS</data>
+      <data key="n7">self-reported age in years at which high cholesterol was first diagnosed, assessed using HEALTH QUESTIONS</data>
+    </node>
+    <node id="node_0115">
+      <data key="n0">health_questionnaire_3_duration_cholestrol</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000998</data>
+      <data key="n3">2000000998</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">HEALTH QUESTIONS</data>
+      <data key="n7">self-reported number of years since high cholesterol was diagnosed, assessed using HEALTH QUESTIONS</data>
+    </node>
+    <node id="node_0116">
+      <data key="n0">health_questionnaire_3_medicine_cholesterol</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000999</data>
+      <data key="n3">2000000999</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">HEALTH QUESTIONS</data>
+      <data key="n7">whether the individual is regularly taking medications to help lower their cholesterol, as assessed using HEALTH QUESTIONS</data>
+    </node>
+    <node id="node_0117">
+      <data key="n0">gpaq4_work_vigorous_intensity</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000001408</data>
+      <data key="n3">2000001408</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6">GPAQ</data>
+      <data key="n7">Self-reported engagement in vigorous-intensity work activity (e.g. heavy lifting, digging, construction) for at least 10 continuous minutes, assessed using the Global Physical Activity Questionnaire (GPAQ)</data>
+    </node>
+    <node id="node_0118">
+      <data key="n0">Waist to hip ratio</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000000533</data>
+      <data key="n3">2000000533</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6" />
+      <data key="n7">Clinician-calculated waist to hip ratio of the individual, assessed during the Body Physical Examination</data>
+    </node>
+    <node id="node_0119">
+      <data key="n0">Health questionnaire: high cholesterol</data>
+      <data key="n1">CBR_LOCAL_CONCEPT</data>
+      <data key="n2">CBR:2000005137</data>
+      <data key="n3">2000005137</data>
+      <data key="n4">CBR</data>
+      <data key="n5">Clinical Assessment</data>
+      <data key="n6" />
+      <data key="n7">High cholesterol (Health Questionnaire; form field health_questionnaire_3:high_cholesterol).</data>
+    </node>
+    <node id="node_0120">
+      <data key="n0">Cardiometabolic Health</data>
+      <data key="n1">DOMAIN</data>
+      <data key="n2">DOMAIN:cardiometabolic_health</data>
+      <data key="n3" />
+      <data key="n4">CBR_DOMAIN_PROPOSAL</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7">Predefined CBR discovery domain</data>
+    </node>
+    <node id="node_0121">
+      <data key="n0">Diabetes mellitus</data>
+      <data key="n1">EXTERNAL_KG_ROOT</data>
+      <data key="n2">MONDO:0005015</data>
+      <data key="n3">MONDO:0005015</data>
+      <data key="n4">MONDO</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7">ROBOKOP query root used in Experiment 004</data>
+    </node>
+    <node id="node_0122">
+      <data key="n0">Overweight</data>
+      <data key="n1">EXTERNAL_KG_CONCEPT</data>
+      <data key="n2">HP:0025502</data>
+      <data key="n3">HP:0025502</data>
+      <data key="n4">HPO</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7">ROBOKOP phenotype proposal retained for the visualization pilot</data>
+    </node>
+    <node id="node_0123">
+      <data key="n0">Elevated hemoglobin A1c</data>
+      <data key="n1">EXTERNAL_KG_CONCEPT</data>
+      <data key="n2">HP:0040217</data>
+      <data key="n3">HP:0040217</data>
+      <data key="n4">HPO</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7">ROBOKOP phenotype proposal retained for the visualization pilot</data>
+    </node>
+    <node id="node_0124">
+      <data key="n0">Increased waist to hip ratio</data>
+      <data key="n1">EXTERNAL_KG_CONCEPT</data>
+      <data key="n2">HP:0031819</data>
+      <data key="n3">HP:0031819</data>
+      <data key="n4">HPO</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7">ROBOKOP phenotype proposal retained for the visualization pilot</data>
+    </node>
+    <node id="node_0125">
+      <data key="n0">Abnormal circulating lipid concentration</data>
+      <data key="n1">EXTERNAL_KG_CONCEPT</data>
+      <data key="n2">HP:0003119</data>
+      <data key="n3">HP:0003119</data>
+      <data key="n4">HPO</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7">ROBOKOP phenotype proposal retained for the visualization pilot</data>
+    </node>
+    <node id="node_0126">
+      <data key="n0">Elevated circulating creatinine concentration</data>
+      <data key="n1">EXTERNAL_KG_CONCEPT</data>
+      <data key="n2">HP:0003259</data>
+      <data key="n3">HP:0003259</data>
+      <data key="n4">HPO</data>
+      <data key="n5" />
+      <data key="n6" />
+      <data key="n7">ROBOKOP phenotype proposal retained for the visualization pilot</data>
+    </node>
+    <edge id="edge_0001" source="node_0001" target="node_0002">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0002" source="node_0001" target="node_0003">
+      <data key="e0">HAS_MEASUREMENT_METHOD_SNOMED</data>
+      <data key="e1">Has measurement method (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0003" source="node_0001" target="node_0004">
+      <data key="e0">HAS_PROCEDURE_CONTEXT_SNOMED</data>
+      <data key="e1">Has procedure context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0004" source="node_0005" target="node_0006">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0005" source="node_0005" target="node_0007">
+      <data key="e0">HAS_MEASUREMENT_METHOD_SNOMED</data>
+      <data key="e1">Has measurement method (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0006" source="node_0005" target="node_0004">
+      <data key="e0">HAS_PROCEDURE_CONTEXT_SNOMED</data>
+      <data key="e1">Has procedure context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0007" source="node_0008" target="node_0009">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0008" source="node_0008" target="node_0007">
+      <data key="e0">HAS_MEASUREMENT_METHOD_SNOMED</data>
+      <data key="e1">Has measurement method (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0009" source="node_0008" target="node_0004">
+      <data key="e0">HAS_PROCEDURE_CONTEXT_SNOMED</data>
+      <data key="e1">Has procedure context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0010" source="node_0010" target="node_0011">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0011" source="node_0010" target="node_0004">
+      <data key="e0">HAS_PROCEDURE_CONTEXT_SNOMED</data>
+      <data key="e1">Has procedure context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0012" source="node_0012" target="node_0013">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0013" source="node_0012" target="node_0007">
+      <data key="e0">HAS_MEASUREMENT_METHOD_SNOMED</data>
+      <data key="e1">Has measurement method (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0014" source="node_0012" target="node_0004">
+      <data key="e0">HAS_PROCEDURE_CONTEXT_SNOMED</data>
+      <data key="e1">Has procedure context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0015" source="node_0014" target="node_0015">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0016" source="node_0014" target="node_0007">
+      <data key="e0">HAS_MEASUREMENT_METHOD_SNOMED</data>
+      <data key="e1">Has measurement method (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0017" source="node_0014" target="node_0004">
+      <data key="e0">HAS_PROCEDURE_CONTEXT_SNOMED</data>
+      <data key="e1">Has procedure context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0018" source="node_0016" target="node_0017">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0019" source="node_0016" target="node_0007">
+      <data key="e0">HAS_MEASUREMENT_METHOD_SNOMED</data>
+      <data key="e1">Has measurement method (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0020" source="node_0016" target="node_0004">
+      <data key="e0">HAS_PROCEDURE_CONTEXT_SNOMED</data>
+      <data key="e1">Has procedure context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0021" source="node_0018" target="node_0019">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0022" source="node_0018" target="node_0007">
+      <data key="e0">HAS_MEASUREMENT_METHOD_SNOMED</data>
+      <data key="e1">Has measurement method (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0023" source="node_0018" target="node_0004">
+      <data key="e0">HAS_PROCEDURE_CONTEXT_SNOMED</data>
+      <data key="e1">Has procedure context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0024" source="node_0020" target="node_0021">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0025" source="node_0020" target="node_0007">
+      <data key="e0">HAS_MEASUREMENT_METHOD_SNOMED</data>
+      <data key="e1">Has measurement method (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0026" source="node_0020" target="node_0004">
+      <data key="e0">HAS_PROCEDURE_CONTEXT_SNOMED</data>
+      <data key="e1">Has procedure context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0027" source="node_0022" target="node_0023">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0028" source="node_0022" target="node_0007">
+      <data key="e0">HAS_MEASUREMENT_METHOD_SNOMED</data>
+      <data key="e1">Has measurement method (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0029" source="node_0022" target="node_0004">
+      <data key="e0">HAS_PROCEDURE_CONTEXT_SNOMED</data>
+      <data key="e1">Has procedure context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0030" source="node_0024" target="node_0025">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0031" source="node_0024" target="node_0004">
+      <data key="e0">HAS_PROCEDURE_CONTEXT_SNOMED</data>
+      <data key="e1">Has procedure context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0032" source="node_0026" target="node_0027">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0033" source="node_0026" target="node_0007">
+      <data key="e0">HAS_MEASUREMENT_METHOD_SNOMED</data>
+      <data key="e1">Has measurement method (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0034" source="node_0026" target="node_0004">
+      <data key="e0">HAS_PROCEDURE_CONTEXT_SNOMED</data>
+      <data key="e1">Has procedure context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0035" source="node_0028" target="node_0029">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0036" source="node_0028" target="node_0004">
+      <data key="e0">HAS_PROCEDURE_CONTEXT_SNOMED</data>
+      <data key="e1">Has procedure context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_BBC.json</data>
+    </edge>
+    <edge id="edge_0037" source="node_0030" target="node_0031">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0038" source="node_0032" target="node_0033">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0039" source="node_0034" target="node_0035">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0040" source="node_0034" target="node_0036">
+      <data key="e0">HAS_FINDING_SITE_SNOMED</data>
+      <data key="e1">Has finding site (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0041" source="node_0034" target="node_0037">
+      <data key="e0">HAS_MEASUREMENT_METHOD_SNOMED</data>
+      <data key="e1">Has measurement method (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0042" source="node_0038" target="node_0039">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0043" source="node_0038" target="node_0036">
+      <data key="e0">HAS_FINDING_SITE_SNOMED</data>
+      <data key="e1">Has finding site (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0044" source="node_0038" target="node_0037">
+      <data key="e0">HAS_MEASUREMENT_METHOD_SNOMED</data>
+      <data key="e1">Has measurement method (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0045" source="node_0040" target="node_0035">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0046" source="node_0040" target="node_0041">
+      <data key="e0">HAS_FINDING_SITE_SNOMED</data>
+      <data key="e1">Has finding site (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0047" source="node_0040" target="node_0037">
+      <data key="e0">HAS_MEASUREMENT_METHOD_SNOMED</data>
+      <data key="e1">Has measurement method (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0048" source="node_0042" target="node_0039">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0049" source="node_0042" target="node_0041">
+      <data key="e0">HAS_FINDING_SITE_SNOMED</data>
+      <data key="e1">Has finding site (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0050" source="node_0042" target="node_0037">
+      <data key="e0">HAS_MEASUREMENT_METHOD_SNOMED</data>
+      <data key="e1">Has measurement method (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0051" source="node_0043" target="node_0035">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0052" source="node_0043" target="node_0044">
+      <data key="e0">HAS_FINDING_SITE_SNOMED</data>
+      <data key="e1">Has finding site (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0053" source="node_0043" target="node_0037">
+      <data key="e0">HAS_MEASUREMENT_METHOD_SNOMED</data>
+      <data key="e1">Has measurement method (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0054" source="node_0045" target="node_0039">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0055" source="node_0045" target="node_0044">
+      <data key="e0">HAS_FINDING_SITE_SNOMED</data>
+      <data key="e1">Has finding site (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0056" source="node_0045" target="node_0037">
+      <data key="e0">HAS_MEASUREMENT_METHOD_SNOMED</data>
+      <data key="e1">Has measurement method (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0057" source="node_0046" target="node_0035">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0058" source="node_0046" target="node_0047">
+      <data key="e0">HAS_FINDING_SITE_SNOMED</data>
+      <data key="e1">Has finding site (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0059" source="node_0046" target="node_0037">
+      <data key="e0">HAS_MEASUREMENT_METHOD_SNOMED</data>
+      <data key="e1">Has measurement method (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0060" source="node_0048" target="node_0039">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0061" source="node_0048" target="node_0047">
+      <data key="e0">HAS_FINDING_SITE_SNOMED</data>
+      <data key="e1">Has finding site (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0062" source="node_0048" target="node_0037">
+      <data key="e0">HAS_MEASUREMENT_METHOD_SNOMED</data>
+      <data key="e1">Has measurement method (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0063" source="node_0049" target="node_0050">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0064" source="node_0049" target="node_0051">
+      <data key="e0">HAS_LATERALITY_SNOMED</data>
+      <data key="e1">Has laterality (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0065" source="node_0049" target="node_0037">
+      <data key="e0">HAS_MEASUREMENT_METHOD_SNOMED</data>
+      <data key="e1">Has measurement method (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0066" source="node_0052" target="node_0035">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0067" source="node_0052" target="node_0036">
+      <data key="e0">HAS_FINDING_SITE_SNOMED</data>
+      <data key="e1">Has finding site (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0068" source="node_0052" target="node_0053">
+      <data key="e0">HAS_MEASUREMENT_METHOD_SNOMED</data>
+      <data key="e1">Has measurement method (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0069" source="node_0054" target="node_0039">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0070" source="node_0054" target="node_0036">
+      <data key="e0">HAS_FINDING_SITE_SNOMED</data>
+      <data key="e1">Has finding site (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0071" source="node_0054" target="node_0053">
+      <data key="e0">HAS_MEASUREMENT_METHOD_SNOMED</data>
+      <data key="e1">Has measurement method (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0072" source="node_0055" target="node_0035">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0073" source="node_0055" target="node_0041">
+      <data key="e0">HAS_FINDING_SITE_SNOMED</data>
+      <data key="e1">Has finding site (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0074" source="node_0055" target="node_0053">
+      <data key="e0">HAS_MEASUREMENT_METHOD_SNOMED</data>
+      <data key="e1">Has measurement method (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0075" source="node_0056" target="node_0039">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0076" source="node_0056" target="node_0041">
+      <data key="e0">HAS_FINDING_SITE_SNOMED</data>
+      <data key="e1">Has finding site (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0077" source="node_0056" target="node_0053">
+      <data key="e0">HAS_MEASUREMENT_METHOD_SNOMED</data>
+      <data key="e1">Has measurement method (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0078" source="node_0057" target="node_0035">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0079" source="node_0057" target="node_0044">
+      <data key="e0">HAS_FINDING_SITE_SNOMED</data>
+      <data key="e1">Has finding site (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0080" source="node_0057" target="node_0053">
+      <data key="e0">HAS_MEASUREMENT_METHOD_SNOMED</data>
+      <data key="e1">Has measurement method (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0081" source="node_0058" target="node_0039">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0082" source="node_0058" target="node_0044">
+      <data key="e0">HAS_FINDING_SITE_SNOMED</data>
+      <data key="e1">Has finding site (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0083" source="node_0058" target="node_0053">
+      <data key="e0">HAS_MEASUREMENT_METHOD_SNOMED</data>
+      <data key="e1">Has measurement method (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0084" source="node_0059" target="node_0035">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0085" source="node_0059" target="node_0047">
+      <data key="e0">HAS_FINDING_SITE_SNOMED</data>
+      <data key="e1">Has finding site (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0086" source="node_0059" target="node_0053">
+      <data key="e0">HAS_MEASUREMENT_METHOD_SNOMED</data>
+      <data key="e1">Has measurement method (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0087" source="node_0060" target="node_0039">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0088" source="node_0060" target="node_0047">
+      <data key="e0">HAS_FINDING_SITE_SNOMED</data>
+      <data key="e1">Has finding site (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0089" source="node_0060" target="node_0053">
+      <data key="e0">HAS_MEASUREMENT_METHOD_SNOMED</data>
+      <data key="e1">Has measurement method (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0090" source="node_0061" target="node_0050">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0091" source="node_0061" target="node_0051">
+      <data key="e0">HAS_LATERALITY_SNOMED</data>
+      <data key="e1">Has laterality (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0092" source="node_0061" target="node_0053">
+      <data key="e0">HAS_MEASUREMENT_METHOD_SNOMED</data>
+      <data key="e1">Has measurement method (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0093" source="node_0062" target="node_0063">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0094" source="node_0062" target="node_0051">
+      <data key="e0">HAS_LATERALITY_SNOMED</data>
+      <data key="e1">Has laterality (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0095" source="node_0064" target="node_0063">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0096" source="node_0064" target="node_0065">
+      <data key="e0">HAS_LATERALITY_SNOMED</data>
+      <data key="e1">Has laterality (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0097" source="node_0066" target="node_0067">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0098" source="node_0068" target="node_0069">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0099" source="node_0070" target="node_0071">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0100" source="node_0072" target="node_0073">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0101" source="node_0074" target="node_0075">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0102" source="node_0076" target="node_0077">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0103" source="node_0078" target="node_0079">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0104" source="node_0080" target="node_0035">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0105" source="node_0080" target="node_0036">
+      <data key="e0">HAS_FINDING_SITE_SNOMED</data>
+      <data key="e1">Has finding site (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0106" source="node_0080" target="node_0081">
+      <data key="e0">HAS_MEASUREMENT_METHOD_SNOMED</data>
+      <data key="e1">Has measurement method (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0107" source="node_0082" target="node_0039">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0108" source="node_0082" target="node_0036">
+      <data key="e0">HAS_FINDING_SITE_SNOMED</data>
+      <data key="e1">Has finding site (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0109" source="node_0082" target="node_0081">
+      <data key="e0">HAS_MEASUREMENT_METHOD_SNOMED</data>
+      <data key="e1">Has measurement method (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0110" source="node_0083" target="node_0084">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0111" source="node_0083" target="node_0085">
+      <data key="e0">HAS_PROCEDURE_CONTEXT_SNOMED</data>
+      <data key="e1">Has procedure context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0112" source="node_0083" target="node_0086">
+      <data key="e0">HAS_SEVERITY_SNOMED</data>
+      <data key="e1">Has severity (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0113" source="node_0083" target="node_0087">
+      <data key="e0">HAS_TEMPORAL_CONTEXT_SNOMED</data>
+      <data key="e1">Has temporal context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0114" source="node_0088" target="node_0084">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0115" source="node_0088" target="node_0085">
+      <data key="e0">HAS_PROCEDURE_CONTEXT_SNOMED</data>
+      <data key="e1">Has procedure context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0116" source="node_0088" target="node_0086">
+      <data key="e0">HAS_SEVERITY_SNOMED</data>
+      <data key="e1">Has severity (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0117" source="node_0088" target="node_0089">
+      <data key="e0">HAS_TEMPORAL_CONTEXT_SNOMED</data>
+      <data key="e1">Has temporal context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0118" source="node_0090" target="node_0084">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0119" source="node_0090" target="node_0085">
+      <data key="e0">HAS_PROCEDURE_CONTEXT_SNOMED</data>
+      <data key="e1">Has procedure context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0120" source="node_0090" target="node_0086">
+      <data key="e0">HAS_SEVERITY_SNOMED</data>
+      <data key="e1">Has severity (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0121" source="node_0090" target="node_0091">
+      <data key="e0">HAS_TEMPORAL_CONTEXT_SNOMED</data>
+      <data key="e1">Has temporal context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0122" source="node_0092" target="node_0084">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0123" source="node_0092" target="node_0085">
+      <data key="e0">HAS_PROCEDURE_CONTEXT_SNOMED</data>
+      <data key="e1">Has procedure context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0124" source="node_0092" target="node_0093">
+      <data key="e0">HAS_SEVERITY_SNOMED</data>
+      <data key="e1">Has severity (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0125" source="node_0092" target="node_0087">
+      <data key="e0">HAS_TEMPORAL_CONTEXT_SNOMED</data>
+      <data key="e1">Has temporal context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0126" source="node_0094" target="node_0084">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0127" source="node_0094" target="node_0085">
+      <data key="e0">HAS_PROCEDURE_CONTEXT_SNOMED</data>
+      <data key="e1">Has procedure context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0128" source="node_0094" target="node_0093">
+      <data key="e0">HAS_SEVERITY_SNOMED</data>
+      <data key="e1">Has severity (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0129" source="node_0094" target="node_0089">
+      <data key="e0">HAS_TEMPORAL_CONTEXT_SNOMED</data>
+      <data key="e1">Has temporal context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0130" source="node_0095" target="node_0084">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0131" source="node_0095" target="node_0085">
+      <data key="e0">HAS_PROCEDURE_CONTEXT_SNOMED</data>
+      <data key="e1">Has procedure context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0132" source="node_0095" target="node_0093">
+      <data key="e0">HAS_SEVERITY_SNOMED</data>
+      <data key="e1">Has severity (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0133" source="node_0095" target="node_0091">
+      <data key="e0">HAS_TEMPORAL_CONTEXT_SNOMED</data>
+      <data key="e1">Has temporal context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0134" source="node_0096" target="node_0084">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0135" source="node_0096" target="node_0097">
+      <data key="e0">HAS_PROCEDURE_CONTEXT_SNOMED</data>
+      <data key="e1">Has procedure context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0136" source="node_0096" target="node_0087">
+      <data key="e0">HAS_TEMPORAL_CONTEXT_SNOMED</data>
+      <data key="e1">Has temporal context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0137" source="node_0098" target="node_0084">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0138" source="node_0098" target="node_0097">
+      <data key="e0">HAS_PROCEDURE_CONTEXT_SNOMED</data>
+      <data key="e1">Has procedure context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0139" source="node_0098" target="node_0089">
+      <data key="e0">HAS_TEMPORAL_CONTEXT_SNOMED</data>
+      <data key="e1">Has temporal context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0140" source="node_0099" target="node_0084">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0141" source="node_0099" target="node_0097">
+      <data key="e0">HAS_PROCEDURE_CONTEXT_SNOMED</data>
+      <data key="e1">Has procedure context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0142" source="node_0099" target="node_0091">
+      <data key="e0">HAS_TEMPORAL_CONTEXT_SNOMED</data>
+      <data key="e1">Has temporal context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0143" source="node_0100" target="node_0084">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0144" source="node_0100" target="node_0101">
+      <data key="e0">HAS_PROCEDURE_CONTEXT_SNOMED</data>
+      <data key="e1">Has procedure context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0145" source="node_0100" target="node_0086">
+      <data key="e0">HAS_SEVERITY_SNOMED</data>
+      <data key="e1">Has severity (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0146" source="node_0100" target="node_0087">
+      <data key="e0">HAS_TEMPORAL_CONTEXT_SNOMED</data>
+      <data key="e1">Has temporal context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0147" source="node_0102" target="node_0084">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0148" source="node_0102" target="node_0101">
+      <data key="e0">HAS_PROCEDURE_CONTEXT_SNOMED</data>
+      <data key="e1">Has procedure context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0149" source="node_0102" target="node_0086">
+      <data key="e0">HAS_SEVERITY_SNOMED</data>
+      <data key="e1">Has severity (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0150" source="node_0102" target="node_0089">
+      <data key="e0">HAS_TEMPORAL_CONTEXT_SNOMED</data>
+      <data key="e1">Has temporal context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0151" source="node_0103" target="node_0084">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0152" source="node_0103" target="node_0101">
+      <data key="e0">HAS_PROCEDURE_CONTEXT_SNOMED</data>
+      <data key="e1">Has procedure context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0153" source="node_0103" target="node_0086">
+      <data key="e0">HAS_SEVERITY_SNOMED</data>
+      <data key="e1">Has severity (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0154" source="node_0103" target="node_0091">
+      <data key="e0">HAS_TEMPORAL_CONTEXT_SNOMED</data>
+      <data key="e1">Has temporal context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0155" source="node_0104" target="node_0084">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0156" source="node_0104" target="node_0101">
+      <data key="e0">HAS_PROCEDURE_CONTEXT_SNOMED</data>
+      <data key="e1">Has procedure context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0157" source="node_0104" target="node_0093">
+      <data key="e0">HAS_SEVERITY_SNOMED</data>
+      <data key="e1">Has severity (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0158" source="node_0104" target="node_0087">
+      <data key="e0">HAS_TEMPORAL_CONTEXT_SNOMED</data>
+      <data key="e1">Has temporal context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0159" source="node_0105" target="node_0084">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0160" source="node_0105" target="node_0101">
+      <data key="e0">HAS_PROCEDURE_CONTEXT_SNOMED</data>
+      <data key="e1">Has procedure context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0161" source="node_0105" target="node_0093">
+      <data key="e0">HAS_SEVERITY_SNOMED</data>
+      <data key="e1">Has severity (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0162" source="node_0105" target="node_0089">
+      <data key="e0">HAS_TEMPORAL_CONTEXT_SNOMED</data>
+      <data key="e1">Has temporal context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0163" source="node_0106" target="node_0084">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0164" source="node_0106" target="node_0101">
+      <data key="e0">HAS_PROCEDURE_CONTEXT_SNOMED</data>
+      <data key="e1">Has procedure context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0165" source="node_0106" target="node_0093">
+      <data key="e0">HAS_SEVERITY_SNOMED</data>
+      <data key="e1">Has severity (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0166" source="node_0106" target="node_0091">
+      <data key="e0">HAS_TEMPORAL_CONTEXT_SNOMED</data>
+      <data key="e1">Has temporal context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0167" source="node_0107" target="node_0108">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0168" source="node_0107" target="node_0109">
+      <data key="e0">HAS_MEASUREMENT_METHOD_SNOMED</data>
+      <data key="e1">Has measurement method (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0169" source="node_0107" target="node_0087">
+      <data key="e0">HAS_TEMPORAL_CONTEXT_SNOMED</data>
+      <data key="e1">Has temporal context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0170" source="node_0110" target="node_0108">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0171" source="node_0110" target="node_0109">
+      <data key="e0">HAS_MEASUREMENT_METHOD_SNOMED</data>
+      <data key="e1">Has measurement method (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0172" source="node_0110" target="node_0089">
+      <data key="e0">HAS_TEMPORAL_CONTEXT_SNOMED</data>
+      <data key="e1">Has temporal context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0173" source="node_0111" target="node_0108">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0174" source="node_0111" target="node_0109">
+      <data key="e0">HAS_MEASUREMENT_METHOD_SNOMED</data>
+      <data key="e1">Has measurement method (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0175" source="node_0111" target="node_0091">
+      <data key="e0">HAS_TEMPORAL_CONTEXT_SNOMED</data>
+      <data key="e1">Has temporal context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0176" source="node_0112" target="node_0113">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0177" source="node_0114" target="node_0113">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0178" source="node_0115" target="node_0113">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0179" source="node_0116" target="node_0113">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0180" source="node_0117" target="node_0084">
+      <data key="e0">MAPS_TO</data>
+      <data key="e1">Maps To</data>
+      <data key="e2">PRIMARY_MAPPING</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0181" source="node_0117" target="node_0085">
+      <data key="e0">HAS_PROCEDURE_CONTEXT_SNOMED</data>
+      <data key="e1">Has procedure context (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0182" source="node_0117" target="node_0086">
+      <data key="e0">HAS_SEVERITY_SNOMED</data>
+      <data key="e1">Has severity (SNOMED)</data>
+      <data key="e2">QUALIFIER</data>
+      <data key="e3">SEMANTIC_MAPPING</data>
+      <data key="e4" />
+      <data key="e5" />
+      <data key="e6" />
+      <data key="e7">Mappings_Clinical.json</data>
+    </edge>
+    <edge id="edge_0183" source="node_0001" target="node_0120">
+      <data key="e0">LITERATURE_SUPPORTS</data>
+      <data key="e1">Literature Supports</data>
+      <data key="e2">LITERATURE_SUPPORTS</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">PMID:33496979 | PMID:42774048</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0184" source="node_0008" target="node_0120">
+      <data key="e0">LITERATURE_SUPPORTS</data>
+      <data key="e1">Literature Supports</data>
+      <data key="e2">LITERATURE_SUPPORTS</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">DOI:10.64898/2026.10.27.26366633 | PMID:33496979 | PMID:35960941 | PMID:36237192 | PMID:38811015 | PMID:42258635 | PMID:42394455 | PMID:42774048</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0185" source="node_0010" target="node_0120">
+      <data key="e0">LITERATURE_SUPPORTS</data>
+      <data key="e1">Literature Supports</data>
+      <data key="e2">LITERATURE_SUPPORTS</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">DOI:10.64898/2026.10.27.26366633 | PMID:36237192</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0186" source="node_0066" target="node_0120">
+      <data key="e0">LITERATURE_SUPPORTS</data>
+      <data key="e1">Literature Supports</data>
+      <data key="e2">LITERATURE_SUPPORTS</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">PMID:22106927 | PMID:35308730</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0187" source="node_0068" target="node_0120">
+      <data key="e0">LITERATURE_SUPPORTS</data>
+      <data key="e1">Literature Supports</data>
+      <data key="e2">LITERATURE_SUPPORTS</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">PMID:42652372</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0188" source="node_0070" target="node_0120">
+      <data key="e0">LITERATURE_SUPPORTS</data>
+      <data key="e1">Literature Supports</data>
+      <data key="e2">LITERATURE_SUPPORTS</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">PMID:24438734 | PMID:36928809 | PMID:42652372</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0189" source="node_0072" target="node_0120">
+      <data key="e0">LITERATURE_SUPPORTS</data>
+      <data key="e1">Literature Supports</data>
+      <data key="e2">LITERATURE_SUPPORTS</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">PMID:42652372</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0190" source="node_0118" target="node_0120">
+      <data key="e0">LITERATURE_SUPPORTS</data>
+      <data key="e1">Literature Supports</data>
+      <data key="e2">LITERATURE_SUPPORTS</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">DOI:10.21203/rs.3.rs-11065997/v1 | PMID:35308730 | PMID:42652372</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0191" source="node_0074" target="node_0120">
+      <data key="e0">LITERATURE_SUPPORTS</data>
+      <data key="e1">Literature Supports</data>
+      <data key="e2">LITERATURE_SUPPORTS</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">DOI:10.21203/rs.3.rs-11065997/v1 | PMID:22106927</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0192" source="node_0076" target="node_0120">
+      <data key="e0">LITERATURE_SUPPORTS</data>
+      <data key="e1">Literature Supports</data>
+      <data key="e2">LITERATURE_SUPPORTS</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">PMID:42652372</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0193" source="node_0078" target="node_0120">
+      <data key="e0">LITERATURE_SUPPORTS</data>
+      <data key="e1">Literature Supports</data>
+      <data key="e2">LITERATURE_SUPPORTS</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">DOI:10.21203/rs.3.rs-11065997/v1 | PMID:22106927 | PMID:24438734 | PMID:35308730 | PMID:36928809 | PMID:40756600 | PMID:42652372</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0194" source="node_0083" target="node_0120">
+      <data key="e0">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e1">Literature Does Not Support</data>
+      <data key="e2">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">DOI:10.12688/f1000research.169441.2 | PMID:42738996</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0195" source="node_0083" target="node_0120">
+      <data key="e0">LITERATURE_MIXED</data>
+      <data key="e1">Literature Mixed</data>
+      <data key="e2">LITERATURE_MIXED</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">DOI:10.21203/rs.3.rs-10225695/v1</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0196" source="node_0083" target="node_0120">
+      <data key="e0">LITERATURE_SUPPORTS</data>
+      <data key="e1">Literature Supports</data>
+      <data key="e2">LITERATURE_SUPPORTS</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">PMID:33484984 | PMID:36014830 | PMID:36834222</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0197" source="node_0088" target="node_0120">
+      <data key="e0">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e1">Literature Does Not Support</data>
+      <data key="e2">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">DOI:10.12688/f1000research.169441.2 | PMID:42738996</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0198" source="node_0088" target="node_0120">
+      <data key="e0">LITERATURE_MIXED</data>
+      <data key="e1">Literature Mixed</data>
+      <data key="e2">LITERATURE_MIXED</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">DOI:10.21203/rs.3.rs-10225695/v1</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0199" source="node_0088" target="node_0120">
+      <data key="e0">LITERATURE_SUPPORTS</data>
+      <data key="e1">Literature Supports</data>
+      <data key="e2">LITERATURE_SUPPORTS</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">PMID:33484984 | PMID:36014830 | PMID:36834222</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0200" source="node_0090" target="node_0120">
+      <data key="e0">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e1">Literature Does Not Support</data>
+      <data key="e2">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">DOI:10.12688/f1000research.169441.2 | PMID:42738996</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0201" source="node_0090" target="node_0120">
+      <data key="e0">LITERATURE_MIXED</data>
+      <data key="e1">Literature Mixed</data>
+      <data key="e2">LITERATURE_MIXED</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">DOI:10.21203/rs.3.rs-10225695/v1</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0202" source="node_0090" target="node_0120">
+      <data key="e0">LITERATURE_SUPPORTS</data>
+      <data key="e1">Literature Supports</data>
+      <data key="e2">LITERATURE_SUPPORTS</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">PMID:33484984 | PMID:36014830 | PMID:36834222</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0203" source="node_0092" target="node_0120">
+      <data key="e0">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e1">Literature Does Not Support</data>
+      <data key="e2">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">DOI:10.12688/f1000research.169441.2 | PMID:42738996</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0204" source="node_0092" target="node_0120">
+      <data key="e0">LITERATURE_MIXED</data>
+      <data key="e1">Literature Mixed</data>
+      <data key="e2">LITERATURE_MIXED</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">DOI:10.21203/rs.3.rs-10225695/v1</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0205" source="node_0092" target="node_0120">
+      <data key="e0">LITERATURE_SUPPORTS</data>
+      <data key="e1">Literature Supports</data>
+      <data key="e2">LITERATURE_SUPPORTS</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">PMID:33484984 | PMID:36014830 | PMID:36834222</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0206" source="node_0094" target="node_0120">
+      <data key="e0">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e1">Literature Does Not Support</data>
+      <data key="e2">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">DOI:10.12688/f1000research.169441.2 | PMID:42738996</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0207" source="node_0094" target="node_0120">
+      <data key="e0">LITERATURE_MIXED</data>
+      <data key="e1">Literature Mixed</data>
+      <data key="e2">LITERATURE_MIXED</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">DOI:10.21203/rs.3.rs-10225695/v1</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0208" source="node_0094" target="node_0120">
+      <data key="e0">LITERATURE_SUPPORTS</data>
+      <data key="e1">Literature Supports</data>
+      <data key="e2">LITERATURE_SUPPORTS</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">PMID:33484984 | PMID:36014830 | PMID:36834222</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0209" source="node_0095" target="node_0120">
+      <data key="e0">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e1">Literature Does Not Support</data>
+      <data key="e2">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">DOI:10.12688/f1000research.169441.2 | PMID:42738996</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0210" source="node_0095" target="node_0120">
+      <data key="e0">LITERATURE_MIXED</data>
+      <data key="e1">Literature Mixed</data>
+      <data key="e2">LITERATURE_MIXED</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">DOI:10.21203/rs.3.rs-10225695/v1</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0211" source="node_0095" target="node_0120">
+      <data key="e0">LITERATURE_SUPPORTS</data>
+      <data key="e1">Literature Supports</data>
+      <data key="e2">LITERATURE_SUPPORTS</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">PMID:33484984 | PMID:36014830 | PMID:36834222</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0212" source="node_0096" target="node_0120">
+      <data key="e0">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e1">Literature Does Not Support</data>
+      <data key="e2">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">PMID:42738996</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0213" source="node_0096" target="node_0120">
+      <data key="e0">LITERATURE_SUPPORTS</data>
+      <data key="e1">Literature Supports</data>
+      <data key="e2">LITERATURE_SUPPORTS</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">PMID:36014830</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0214" source="node_0098" target="node_0120">
+      <data key="e0">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e1">Literature Does Not Support</data>
+      <data key="e2">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">PMID:42738996</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0215" source="node_0098" target="node_0120">
+      <data key="e0">LITERATURE_SUPPORTS</data>
+      <data key="e1">Literature Supports</data>
+      <data key="e2">LITERATURE_SUPPORTS</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">PMID:36014830</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0216" source="node_0099" target="node_0120">
+      <data key="e0">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e1">Literature Does Not Support</data>
+      <data key="e2">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">PMID:42738996</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0217" source="node_0099" target="node_0120">
+      <data key="e0">LITERATURE_SUPPORTS</data>
+      <data key="e1">Literature Supports</data>
+      <data key="e2">LITERATURE_SUPPORTS</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">PMID:36014830</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0218" source="node_0100" target="node_0120">
+      <data key="e0">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e1">Literature Does Not Support</data>
+      <data key="e2">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">DOI:10.12688/f1000research.169441.2 | PMID:42738996</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0219" source="node_0100" target="node_0120">
+      <data key="e0">LITERATURE_SUPPORTS</data>
+      <data key="e1">Literature Supports</data>
+      <data key="e2">LITERATURE_SUPPORTS</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">PMID:33484984 | PMID:36014830</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0220" source="node_0102" target="node_0120">
+      <data key="e0">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e1">Literature Does Not Support</data>
+      <data key="e2">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">DOI:10.12688/f1000research.169441.2 | PMID:42738996</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0221" source="node_0102" target="node_0120">
+      <data key="e0">LITERATURE_SUPPORTS</data>
+      <data key="e1">Literature Supports</data>
+      <data key="e2">LITERATURE_SUPPORTS</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">PMID:33484984 | PMID:36014830</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0222" source="node_0103" target="node_0120">
+      <data key="e0">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e1">Literature Does Not Support</data>
+      <data key="e2">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">DOI:10.12688/f1000research.169441.2 | PMID:42738996</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0223" source="node_0103" target="node_0120">
+      <data key="e0">LITERATURE_SUPPORTS</data>
+      <data key="e1">Literature Supports</data>
+      <data key="e2">LITERATURE_SUPPORTS</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">PMID:33484984 | PMID:36014830</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0224" source="node_0104" target="node_0120">
+      <data key="e0">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e1">Literature Does Not Support</data>
+      <data key="e2">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">DOI:10.12688/f1000research.169441.2 | PMID:42738996</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0225" source="node_0104" target="node_0120">
+      <data key="e0">LITERATURE_SUPPORTS</data>
+      <data key="e1">Literature Supports</data>
+      <data key="e2">LITERATURE_SUPPORTS</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">PMID:33484984 | PMID:36014830</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0226" source="node_0105" target="node_0120">
+      <data key="e0">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e1">Literature Does Not Support</data>
+      <data key="e2">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">DOI:10.12688/f1000research.169441.2 | PMID:42738996</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0227" source="node_0105" target="node_0120">
+      <data key="e0">LITERATURE_SUPPORTS</data>
+      <data key="e1">Literature Supports</data>
+      <data key="e2">LITERATURE_SUPPORTS</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">PMID:33484984 | PMID:36014830</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0228" source="node_0106" target="node_0120">
+      <data key="e0">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e1">Literature Does Not Support</data>
+      <data key="e2">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">DOI:10.12688/f1000research.169441.2 | PMID:42738996</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0229" source="node_0106" target="node_0120">
+      <data key="e0">LITERATURE_SUPPORTS</data>
+      <data key="e1">Literature Supports</data>
+      <data key="e2">LITERATURE_SUPPORTS</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">PMID:33484984 | PMID:36014830</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0230" source="node_0107" target="node_0120">
+      <data key="e0">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e1">Literature Does Not Support</data>
+      <data key="e2">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">PMID:42738996</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0231" source="node_0107" target="node_0120">
+      <data key="e0">LITERATURE_MIXED</data>
+      <data key="e1">Literature Mixed</data>
+      <data key="e2">LITERATURE_MIXED</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">DOI:10.21203/rs.3.rs-10225695/v1</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0232" source="node_0107" target="node_0120">
+      <data key="e0">LITERATURE_SUPPORTS</data>
+      <data key="e1">Literature Supports</data>
+      <data key="e2">LITERATURE_SUPPORTS</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">PMID:36014830</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0233" source="node_0110" target="node_0120">
+      <data key="e0">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e1">Literature Does Not Support</data>
+      <data key="e2">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">PMID:42738996</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0234" source="node_0110" target="node_0120">
+      <data key="e0">LITERATURE_MIXED</data>
+      <data key="e1">Literature Mixed</data>
+      <data key="e2">LITERATURE_MIXED</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">DOI:10.21203/rs.3.rs-10225695/v1</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0235" source="node_0110" target="node_0120">
+      <data key="e0">LITERATURE_SUPPORTS</data>
+      <data key="e1">Literature Supports</data>
+      <data key="e2">LITERATURE_SUPPORTS</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">PMID:36014830</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0236" source="node_0111" target="node_0120">
+      <data key="e0">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e1">Literature Does Not Support</data>
+      <data key="e2">LITERATURE_DOES_NOT_SUPPORT</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">PMID:42738996</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0237" source="node_0111" target="node_0120">
+      <data key="e0">LITERATURE_MIXED</data>
+      <data key="e1">Literature Mixed</data>
+      <data key="e2">LITERATURE_MIXED</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">DOI:10.21203/rs.3.rs-10225695/v1</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0238" source="node_0111" target="node_0120">
+      <data key="e0">LITERATURE_SUPPORTS</data>
+      <data key="e1">Literature Supports</data>
+      <data key="e2">LITERATURE_SUPPORTS</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">PMID:36014830</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0239" source="node_0117" target="node_0120">
+      <data key="e0">LITERATURE_SUPPORTS</data>
+      <data key="e1">Literature Supports</data>
+      <data key="e2">LITERATURE_SUPPORTS</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">LITERATURE</data>
+      <data key="e5">VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED</data>
+      <data key="e6">PMID:36834222</data>
+      <data key="e7">Experiment 005 literature proposal route</data>
+    </edge>
+    <edge id="edge_0240" source="node_0121" target="node_0122">
+      <data key="e0">ROBOKOP_HAS_PHENOTYPE</data>
+      <data key="e1">ROBOKOP has phenotype proposal</data>
+      <data key="e2">EXTERNAL_KG_PROPOSAL</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">ROBOKOP</data>
+      <data key="e5">EXTERNAL_KG_PROPOSAL</data>
+      <data key="e6">PMID:19667185</data>
+      <data key="e7">Experiment 004 ROBOKOP discovery utility</data>
+    </edge>
+    <edge id="edge_0241" source="node_0122" target="node_0078">
+      <data key="e0">PROPOSED_CBR_MATCH</data>
+      <data key="e1">Proposed CBR match</data>
+      <data key="e2">CBR_MATCH_PROPOSAL</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">ROBOKOP_TO_CBR_LEXICAL_SCREEN</data>
+      <data key="e5">REQUIRES_REVIEW</data>
+      <data key="e6">PMID:19667185</data>
+      <data key="e7">Experiment 004 lexical and alias screen</data>
+    </edge>
+    <edge id="edge_0242" source="node_0121" target="node_0123">
+      <data key="e0">ROBOKOP_HAS_PHENOTYPE</data>
+      <data key="e1">ROBOKOP has phenotype proposal</data>
+      <data key="e2">EXTERNAL_KG_PROPOSAL</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">ROBOKOP</data>
+      <data key="e5">EXTERNAL_KG_PROPOSAL</data>
+      <data key="e6">PMID:14578306|PMID:15784703|PMID:16369531|PMID:17855560|PMID:21989597|PMID:26073777|PMID:34014594|PMID:36595822</data>
+      <data key="e7">Experiment 004 ROBOKOP discovery utility</data>
+    </edge>
+    <edge id="edge_0243" source="node_0123" target="node_0001">
+      <data key="e0">PROPOSED_CBR_MATCH</data>
+      <data key="e1">Proposed CBR match</data>
+      <data key="e2">CBR_MATCH_PROPOSAL</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">ROBOKOP_TO_CBR_LEXICAL_SCREEN</data>
+      <data key="e5">REQUIRES_REVIEW</data>
+      <data key="e6">PMID:14578306|PMID:15784703|PMID:16369531|PMID:17855560|PMID:21989597|PMID:26073777|PMID:34014594|PMID:36595822</data>
+      <data key="e7">Experiment 004 lexical and alias screen</data>
+    </edge>
+    <edge id="edge_0244" source="node_0123" target="node_0005">
+      <data key="e0">PROPOSED_CBR_MATCH</data>
+      <data key="e1">Proposed CBR match</data>
+      <data key="e2">CBR_MATCH_PROPOSAL</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">ROBOKOP_TO_CBR_LEXICAL_SCREEN</data>
+      <data key="e5">REQUIRES_REVIEW</data>
+      <data key="e6">PMID:14578306|PMID:15784703|PMID:16369531|PMID:17855560|PMID:21989597|PMID:26073777|PMID:34014594|PMID:36595822</data>
+      <data key="e7">Experiment 004 lexical and alias screen</data>
+    </edge>
+    <edge id="edge_0245" source="node_0121" target="node_0124">
+      <data key="e0">ROBOKOP_HAS_PHENOTYPE</data>
+      <data key="e1">ROBOKOP has phenotype proposal</data>
+      <data key="e2">EXTERNAL_KG_PROPOSAL</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">ROBOKOP</data>
+      <data key="e5">EXTERNAL_KG_PROPOSAL</data>
+      <data key="e6" />
+      <data key="e7">Experiment 004 ROBOKOP discovery utility</data>
+    </edge>
+    <edge id="edge_0246" source="node_0124" target="node_0118">
+      <data key="e0">PROPOSED_CBR_MATCH</data>
+      <data key="e1">Proposed CBR match</data>
+      <data key="e2">CBR_MATCH_PROPOSAL</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">ROBOKOP_TO_CBR_LEXICAL_SCREEN</data>
+      <data key="e5">REQUIRES_REVIEW</data>
+      <data key="e6" />
+      <data key="e7">Experiment 004 lexical and alias screen</data>
+    </edge>
+    <edge id="edge_0247" source="node_0121" target="node_0125">
+      <data key="e0">ROBOKOP_HAS_PHENOTYPE</data>
+      <data key="e1">ROBOKOP has phenotype proposal</data>
+      <data key="e2">EXTERNAL_KG_PROPOSAL</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">ROBOKOP</data>
+      <data key="e5">EXTERNAL_KG_PROPOSAL</data>
+      <data key="e6">PMID:34014594</data>
+      <data key="e7">Experiment 004 ROBOKOP discovery utility</data>
+    </edge>
+    <edge id="edge_0248" source="node_0125" target="node_0012">
+      <data key="e0">PROPOSED_CBR_MATCH</data>
+      <data key="e1">Proposed CBR match</data>
+      <data key="e2">CBR_MATCH_PROPOSAL</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">ROBOKOP_TO_CBR_LEXICAL_SCREEN</data>
+      <data key="e5">REQUIRES_REVIEW</data>
+      <data key="e6">PMID:34014594</data>
+      <data key="e7">Experiment 004 lexical and alias screen</data>
+    </edge>
+    <edge id="edge_0249" source="node_0125" target="node_0014">
+      <data key="e0">PROPOSED_CBR_MATCH</data>
+      <data key="e1">Proposed CBR match</data>
+      <data key="e2">CBR_MATCH_PROPOSAL</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">ROBOKOP_TO_CBR_LEXICAL_SCREEN</data>
+      <data key="e5">REQUIRES_REVIEW</data>
+      <data key="e6">PMID:34014594</data>
+      <data key="e7">Experiment 004 lexical and alias screen</data>
+    </edge>
+    <edge id="edge_0250" source="node_0125" target="node_0016">
+      <data key="e0">PROPOSED_CBR_MATCH</data>
+      <data key="e1">Proposed CBR match</data>
+      <data key="e2">CBR_MATCH_PROPOSAL</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">ROBOKOP_TO_CBR_LEXICAL_SCREEN</data>
+      <data key="e5">REQUIRES_REVIEW</data>
+      <data key="e6">PMID:34014594</data>
+      <data key="e7">Experiment 004 lexical and alias screen</data>
+    </edge>
+    <edge id="edge_0251" source="node_0125" target="node_0018">
+      <data key="e0">PROPOSED_CBR_MATCH</data>
+      <data key="e1">Proposed CBR match</data>
+      <data key="e2">CBR_MATCH_PROPOSAL</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">ROBOKOP_TO_CBR_LEXICAL_SCREEN</data>
+      <data key="e5">REQUIRES_REVIEW</data>
+      <data key="e6">PMID:34014594</data>
+      <data key="e7">Experiment 004 lexical and alias screen</data>
+    </edge>
+    <edge id="edge_0252" source="node_0125" target="node_0020">
+      <data key="e0">PROPOSED_CBR_MATCH</data>
+      <data key="e1">Proposed CBR match</data>
+      <data key="e2">CBR_MATCH_PROPOSAL</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">ROBOKOP_TO_CBR_LEXICAL_SCREEN</data>
+      <data key="e5">REQUIRES_REVIEW</data>
+      <data key="e6">PMID:34014594</data>
+      <data key="e7">Experiment 004 lexical and alias screen</data>
+    </edge>
+    <edge id="edge_0253" source="node_0125" target="node_0022">
+      <data key="e0">PROPOSED_CBR_MATCH</data>
+      <data key="e1">Proposed CBR match</data>
+      <data key="e2">CBR_MATCH_PROPOSAL</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">ROBOKOP_TO_CBR_LEXICAL_SCREEN</data>
+      <data key="e5">REQUIRES_REVIEW</data>
+      <data key="e6">PMID:34014594</data>
+      <data key="e7">Experiment 004 lexical and alias screen</data>
+    </edge>
+    <edge id="edge_0254" source="node_0125" target="node_0024">
+      <data key="e0">PROPOSED_CBR_MATCH</data>
+      <data key="e1">Proposed CBR match</data>
+      <data key="e2">CBR_MATCH_PROPOSAL</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">ROBOKOP_TO_CBR_LEXICAL_SCREEN</data>
+      <data key="e5">REQUIRES_REVIEW</data>
+      <data key="e6">PMID:34014594</data>
+      <data key="e7">Experiment 004 lexical and alias screen</data>
+    </edge>
+    <edge id="edge_0255" source="node_0125" target="node_0028">
+      <data key="e0">PROPOSED_CBR_MATCH</data>
+      <data key="e1">Proposed CBR match</data>
+      <data key="e2">CBR_MATCH_PROPOSAL</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">ROBOKOP_TO_CBR_LEXICAL_SCREEN</data>
+      <data key="e5">REQUIRES_REVIEW</data>
+      <data key="e6">PMID:34014594</data>
+      <data key="e7">Experiment 004 lexical and alias screen</data>
+    </edge>
+    <edge id="edge_0256" source="node_0125" target="node_0112">
+      <data key="e0">PROPOSED_CBR_MATCH</data>
+      <data key="e1">Proposed CBR match</data>
+      <data key="e2">CBR_MATCH_PROPOSAL</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">ROBOKOP_TO_CBR_LEXICAL_SCREEN</data>
+      <data key="e5">REQUIRES_REVIEW</data>
+      <data key="e6">PMID:34014594</data>
+      <data key="e7">Experiment 004 lexical and alias screen</data>
+    </edge>
+    <edge id="edge_0257" source="node_0125" target="node_0114">
+      <data key="e0">PROPOSED_CBR_MATCH</data>
+      <data key="e1">Proposed CBR match</data>
+      <data key="e2">CBR_MATCH_PROPOSAL</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">ROBOKOP_TO_CBR_LEXICAL_SCREEN</data>
+      <data key="e5">REQUIRES_REVIEW</data>
+      <data key="e6">PMID:34014594</data>
+      <data key="e7">Experiment 004 lexical and alias screen</data>
+    </edge>
+    <edge id="edge_0258" source="node_0125" target="node_0115">
+      <data key="e0">PROPOSED_CBR_MATCH</data>
+      <data key="e1">Proposed CBR match</data>
+      <data key="e2">CBR_MATCH_PROPOSAL</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">ROBOKOP_TO_CBR_LEXICAL_SCREEN</data>
+      <data key="e5">REQUIRES_REVIEW</data>
+      <data key="e6">PMID:34014594</data>
+      <data key="e7">Experiment 004 lexical and alias screen</data>
+    </edge>
+    <edge id="edge_0259" source="node_0125" target="node_0116">
+      <data key="e0">PROPOSED_CBR_MATCH</data>
+      <data key="e1">Proposed CBR match</data>
+      <data key="e2">CBR_MATCH_PROPOSAL</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">ROBOKOP_TO_CBR_LEXICAL_SCREEN</data>
+      <data key="e5">REQUIRES_REVIEW</data>
+      <data key="e6">PMID:34014594</data>
+      <data key="e7">Experiment 004 lexical and alias screen</data>
+    </edge>
+    <edge id="edge_0260" source="node_0125" target="node_0119">
+      <data key="e0">PROPOSED_CBR_MATCH</data>
+      <data key="e1">Proposed CBR match</data>
+      <data key="e2">CBR_MATCH_PROPOSAL</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">ROBOKOP_TO_CBR_LEXICAL_SCREEN</data>
+      <data key="e5">REQUIRES_REVIEW</data>
+      <data key="e6">PMID:34014594</data>
+      <data key="e7">Experiment 004 lexical and alias screen</data>
+    </edge>
+    <edge id="edge_0261" source="node_0121" target="node_0126">
+      <data key="e0">ROBOKOP_HAS_PHENOTYPE</data>
+      <data key="e1">ROBOKOP has phenotype proposal</data>
+      <data key="e2">EXTERNAL_KG_PROPOSAL</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">ROBOKOP</data>
+      <data key="e5">EXTERNAL_KG_PROPOSAL</data>
+      <data key="e6">PMID:15068978</data>
+      <data key="e7">Experiment 004 ROBOKOP discovery utility</data>
+    </edge>
+    <edge id="edge_0262" source="node_0126" target="node_0026">
+      <data key="e0">PROPOSED_CBR_MATCH</data>
+      <data key="e1">Proposed CBR match</data>
+      <data key="e2">CBR_MATCH_PROPOSAL</data>
+      <data key="e3">NON_ONTOLOGY_PROPOSAL</data>
+      <data key="e4">ROBOKOP_TO_CBR_LEXICAL_SCREEN</data>
+      <data key="e5">REQUIRES_REVIEW</data>
+      <data key="e6">PMID:15068978</data>
+      <data key="e7">Experiment 004 lexical and alias screen</data>
+    </edge>
+  </graph>
+</graphml>

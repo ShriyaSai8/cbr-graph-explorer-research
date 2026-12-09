@@ -1,0 +1,7 @@
+seed_concept_id,mapped_concept_id,intermediate_concept_id,seed_concept_name,seed_concept_code,intermediate_concept_name,intermediate_concept_code,mapped_concept_name,mapped_concept_code
+4326744,4194465,36716964,Blood pressure,75367002,Minimum blood pressure,723236006,Minimum systolic blood pressure,314438006
+4326744,4292062,4152194,Blood pressure,75367002,Systolic blood pressure,271649006,Standing systolic blood pressure,400974009
+4326744,4292062,4060833,Blood pressure,75367002,Standing blood pressure,163034007,Standing systolic blood pressure,400974009
+4326744,4268883,4154790,Blood pressure,75367002,Diastolic blood pressure,271650006,Standing diastolic blood pressure,400975005
+4326744,4268883,4060833,Blood pressure,75367002,Standing blood pressure,163034007,Standing diastolic blood pressure,400975005
+4326744,4194466,36716963,Blood pressure,75367002,Maximum blood pressure,723235005,Maximum systolic blood pressure,314439003

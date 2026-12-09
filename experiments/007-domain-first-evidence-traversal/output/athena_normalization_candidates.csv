@@ -1,0 +1,62 @@
+answer_concept_label,concept_id,concept_name,domain_id,vocabulary_id,concept_class_id,standard_concept,concept_code,invalid_reason,match_method,matched_text
+Blood glucose,37399654,Blood glucose level,Measurement,SNOMED,Observable Entity,,997671000000106,,EXACT_CONCEPT_NAME,Blood glucose level
+Blood glucose,40307822,Blood glucose level,Procedure,SNOMED,Procedure,,144184004,D,EXACT_CONCEPT_NAME,Blood glucose level
+Blood glucose,40329577,Blood glucose level,Procedure,SNOMED,Procedure,,166910005,D,EXACT_CONCEPT_NAME,Blood glucose level
+Blood glucose,4275337,Blood glucose level - finding,Measurement,SNOMED,Clinical Finding,S,365812005,,EXACT_SYNONYM,Blood glucose level
+Blood glucose,4144235,"Glucose measurement, blood",Measurement,SNOMED,Procedure,S,33747003,,EXACT_SYNONYM,Blood glucose level
+Blood pressure,1003132,Blood pressure,Measurement,LOINC,LOINC Hierarchy,C,LP29704-1,,EXACT_CONCEPT_NAME,Blood pressure
+Blood pressure,1027805,Blood pressure,Observation,LOINC,LOINC Component,,LP40259-1,,EXACT_CONCEPT_NAME,Blood pressure
+Blood pressure,45876174,Blood pressure,Measurement,LOINC,LOINC Class,C,BP,,EXACT_CONCEPT_NAME,Blood pressure
+Blood pressure,40462159,Blood pressure,Measurement,SNOMED,Observable Entity,,250765005,D,EXACT_CONCEPT_NAME,Blood pressure
+Blood pressure,4326744,Blood pressure,Measurement,SNOMED,Observable Entity,S,75367002,,EXACT_CONCEPT_NAME,Blood pressure
+Body mass index,1027485,Body mass index (BMI),Observation,LOINC,LOINC Component,,LP35925-4,,EXACT_SYNONYM,Body mass index
+Body mass index,40329230,Body mass index,Measurement,SNOMED,Observable Entity,,162859006,U,EXACT_CONCEPT_NAME,Body mass index
+Body mass index,4245997,Body mass index,Measurement,SNOMED,Observable Entity,S,60621009,,EXACT_CONCEPT_NAME,Body mass index
+Body mass index,40540383,Body mass index,Measurement,SNOMED,Observable Entity,,363807006,U,EXACT_CONCEPT_NAME,Body mass index
+Body mass index,40298249,Body mass index,Measurement,SNOMED,Observable Entity,,140075008,U,EXACT_CONCEPT_NAME,Body mass index
+Harmful alcohol use,1012336,Alcohol use,Observation,LOINC,LOINC Component,,LP173580-4,,EXACT_CONCEPT_NAME,Alcohol use
+Harmful alcohol use,44788726,Harmful alcohol use,Observation,SNOMED,Clinical Finding,S,198431000000105,,EXACT_CONCEPT_NAME,Harmful alcohol use
+Harmful alcohol use,3553878,Harmful alcohol use,Observation,SNOMED,Undefined,,213461000000105,U,EXACT_CONCEPT_NAME,Harmful alcohol use
+Harmful alcohol use,3553879,Harmful alcohol use,Observation,SNOMED,Undefined,,213471000000103,U,EXACT_CONCEPT_NAME,Harmful alcohol use
+Healthy dietary pattern,4022846,Healthy diet,Observation,SNOMED,Clinical Finding,S,226234005,,EXACT_CONCEPT_NAME,Healthy diet
+Healthy dietary pattern,3558769,Healthy diet,Observation,SNOMED,Undefined,,778661000000104,U,EXACT_CONCEPT_NAME,Healthy diet
+Hyperlipidaemia,1017670,Hyperlipidemia,Observation,LOINC,LOINC Component,,LP266259-3,,EXACT_CONCEPT_NAME,Hyperlipidemia
+Hyperlipidaemia,40351278,Disorders of lipid metabolism (& [Fredrickson types] or [hyperlipidemia]),Condition,SNOMED,Disorder,,267499005,D,EXACT_SYNONYM,Hyperlipidaemia
+Hyperlipidaemia,40321208,Disorders of lipid metabolism (& [Fredrickson types] or [hyperlipidemia]),Condition,SNOMED,Disorder,,154739000,D,EXACT_SYNONYM,Hyperlipidaemia
+Hyperlipidaemia,432867,Hyperlipidemia,Condition,SNOMED,Disorder,S,55822004,,EXACT_CONCEPT_NAME,Hyperlipidemia
+Hypertension,1032443,Hypertension,Observation,LOINC,LOINC Component,,LP74941-3,,EXACT_CONCEPT_NAME,Hypertension
+Hypertension,45876622,Hypertension,Meas Value,LOINC,Answer,S,LA7444-8,,EXACT_CONCEPT_NAME,Hypertension
+Hypertension,40345175,(Hypertensive disease) or (hypertension),Condition,SNOMED,Disorder,,266287006,D,EXACT_SYNONYM,Hypertension
+Hypertension,40323436,(Hypertensive disease) or (hypertension),Condition,SNOMED,Disorder,,155295004,D,EXACT_SYNONYM,Hypertension
+Hypertension,316866,Hypertensive disorder,Condition,SNOMED,Disorder,S,38341003,,EXACT_SYNONYM,Hypertension
+Obesity,45877450,Obesity,Meas Value,LOINC,Answer,S,LA6301-1,,EXACT_CONCEPT_NAME,Obesity
+Obesity,40321249,Obesity,Condition,SNOMED,Disorder,,154776002,D,EXACT_CONCEPT_NAME,Obesity
+Obesity,40389148,Obesity,Condition,SNOMED,Disorder,,190963004,D,EXACT_CONCEPT_NAME,Obesity
+Obesity,433736,Obesity,Condition,SNOMED,Disorder,S,414916001,,EXACT_CONCEPT_NAME,Obesity
+Overweight and obesity,45877450,Obesity,Meas Value,LOINC,Answer,S,LA6301-1,,EXACT_CONCEPT_NAME,Obesity
+Overweight and obesity,1990036,Overweight,Meas Value,LOINC,Answer,S,LA32905-4,,EXACT_CONCEPT_NAME,Overweight
+Overweight and obesity,1018607,Overweight,Observation,LOINC,LOINC Component,,LP269280-6,,EXACT_CONCEPT_NAME,Overweight
+Overweight and obesity,40321249,Obesity,Condition,SNOMED,Disorder,,154776002,D,EXACT_CONCEPT_NAME,Obesity
+Overweight and obesity,40389148,Obesity,Condition,SNOMED,Disorder,,190963004,D,EXACT_CONCEPT_NAME,Obesity
+Overweight and obesity,433736,Obesity,Condition,SNOMED,Disorder,S,414916001,,EXACT_CONCEPT_NAME,Obesity
+Overweight and obesity,437525,Overweight,Observation,SNOMED,Clinical Finding,S,238131007,,EXACT_CONCEPT_NAME,Overweight
+Overweight and obesity,3559041,Overweight,Observation,SNOMED,Undefined,,808051000000101,U,EXACT_CONCEPT_NAME,Overweight
+Physical activity,1027059,Physical activity,Observation,LOINC,LOINC Component,,LP34367-0,,EXACT_CONCEPT_NAME,Physical activity
+Physical activity,40560668,Physical activity,Observation,SNOMED,Qualifier Value,S,390736008,,EXACT_CONCEPT_NAME,Physical activity
+Physical activity,4195380,Physical activity,Observation,SNOMED,Observable Entity,S,68130003,,EXACT_CONCEPT_NAME,Physical activity
+Physical activity,40562289,Physical activity,Observation,SNOMED,Observable Entity,,389292000,U,EXACT_CONCEPT_NAME,Physical activity
+Physical activity,40565535,Physical activity,Observation,SNOMED,Observable Entity,,390028005,U,EXACT_CONCEPT_NAME,Physical activity
+Physical inactivity,45884887,Inactive,Meas Value,LOINC,Answer,S,LA18632-2,,EXACT_CONCEPT_NAME,Inactive
+Physical inactivity,9173,Inactive,Meas Value,SNOMED,Qualifier Value,S,73425007,,EXACT_CONCEPT_NAME,Inactive
+Raised blood pressure,4086587,Increased blood pressure,Condition,SNOMED,Clinical Finding,S,24184005,,EXACT_SYNONYM,Elevated blood pressure
+Raised blood pressure,40350984,Raised blood pressure,Condition,SNOMED,Clinical Finding,,271647008,U,EXACT_CONCEPT_NAME,Raised blood pressure
+Sleep health,45882724,Sleep,Meas Value,LOINC,Answer,S,LA18125-7,,EXACT_CONCEPT_NAME,Sleep
+Sleep health,4123007,Sleep,Observation,SNOMED,Observable Entity,S,258158006,,EXACT_CONCEPT_NAME,Sleep
+Sleep health,40636788,Sleep,Observation,SNOMED,Observable Entity,,86636006,D,EXACT_CONCEPT_NAME,Sleep
+Tobacco use,1031835,Tobacco use,Observation,LOINC,LOINC Component,,LP74361-4,,EXACT_CONCEPT_NAME,Tobacco use
+Tobacco use,36303803,Tobacco use duration,Observation,LOINC,Clinical Observation,S,88029-4,,EXACT_SYNONYM,Tobacco use
+Tobacco use,4005823,Tobacco user,Observation,SNOMED,Clinical Finding,,110483000,,EXACT_SYNONYM,Tobacco use
+Weight reduction,1031443,Weight loss,Observation,LOINC,LOINC Component,,LP75884-4,,EXACT_CONCEPT_NAME,Weight loss
+Weight reduction,4134010,Weight decreased,Observation,SNOMED,Clinical Finding,S,262285001,,EXACT_SYNONYM,Weight loss
+Weight reduction,37311267,Weight loss,Measurement,SNOMED,Observable Entity,S,816160009,,EXACT_CONCEPT_NAME,Weight loss
+Weight reduction,4229881,Weight loss,Observation,SNOMED,Clinical Finding,,89362005,U,EXACT_CONCEPT_NAME,Weight loss

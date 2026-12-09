@@ -1,0 +1,1740 @@
+{
+  "format_version": "1.0",
+  "generated_by": "CBR graph explorer research",
+  "target_cytoscapejs_version": "~3.0",
+  "data": {
+    "name": "CBR reviewable cardiometabolic neighbourhood",
+    "shared_name": "CBR reviewable cardiometabolic neighbourhood"
+  },
+  "elements": {
+    "nodes": [
+      {
+        "data": {
+          "id": "node_001",
+          "name": "HbA1c- Glycated Haemoglobin",
+          "shared_name": "HbA1c- Glycated Haemoglobin",
+          "label": "HbA1c- Glycated Haemoglobin",
+          "node_type": "CBR_LOCAL_CONCEPT",
+          "source_identifier": "CBR:2000000315",
+          "vocabulary": "CBR",
+          "dataset": "Blood Biochemistry",
+          "subgroup": "Glucose Profile",
+          "description": "Laboratory measurement of HbA1c- Glycated Haemoglobin, average blood glucose control over previous 2 to 3 months, measured in %, collected using EDTA whole blood (lavender cap tube)."
+        },
+        "position": {
+          "x": 200,
+          "y": 165
+        }
+      },
+      {
+        "data": {
+          "id": "node_002",
+          "name": "Estimated Average Glucose (eAG)",
+          "shared_name": "Estimated Average Glucose (eAG)",
+          "label": "Estimated Average Glucose (eAG)",
+          "node_type": "CBR_LOCAL_CONCEPT",
+          "source_identifier": "CBR:2000000316",
+          "vocabulary": "CBR",
+          "dataset": "Blood Biochemistry",
+          "subgroup": "Glucose Profile",
+          "description": "Laboratory measurement of Estimated Average Glucose (eAG) calculated from HbA1c, measured in mg/dL, collected using EDTA whole blood (lavender cap tube)."
+        },
+        "position": {
+          "x": 200,
+          "y": 260
+        }
+      },
+      {
+        "data": {
+          "id": "node_003",
+          "name": "Glucose Fasting",
+          "shared_name": "Glucose Fasting",
+          "label": "Glucose Fasting",
+          "node_type": "CBR_LOCAL_CONCEPT",
+          "source_identifier": "CBR:2000000317",
+          "vocabulary": "CBR",
+          "dataset": "Blood Biochemistry",
+          "subgroup": "Glucose Profile",
+          "description": "Laboratory measurement of Glucose Fasting, measured in mg/dL, collected using Fluoride plasma (grey cap tube)."
+        },
+        "position": {
+          "x": 200,
+          "y": 355
+        }
+      },
+      {
+        "data": {
+          "id": "node_004",
+          "name": "Cholesterol Total, Serum",
+          "shared_name": "Cholesterol Total, Serum",
+          "label": "Cholesterol Total, Serum",
+          "node_type": "CBR_LOCAL_CONCEPT",
+          "source_identifier": "CBR:2000000356",
+          "vocabulary": "CBR",
+          "dataset": "Blood Biochemistry",
+          "subgroup": "Lipid Profile",
+          "description": "Laboratory measurement of Cholesterol Total, Serum, measured in mg/dL, collected using Serum (golden cap gel tube)."
+        },
+        "position": {
+          "x": 200,
+          "y": 450
+        }
+      },
+      {
+        "data": {
+          "id": "node_005",
+          "name": "HDL Cholesterol Direct",
+          "shared_name": "HDL Cholesterol Direct",
+          "label": "HDL Cholesterol Direct",
+          "node_type": "CBR_LOCAL_CONCEPT",
+          "source_identifier": "CBR:2000000357",
+          "vocabulary": "CBR",
+          "dataset": "Blood Biochemistry",
+          "subgroup": "Lipid Profile",
+          "description": "Laboratory measurement of HDL Cholesterol Direct, measured in mg/dL, collected using Serum (golden cap gel tube)."
+        },
+        "position": {
+          "x": 200,
+          "y": 545
+        }
+      },
+      {
+        "data": {
+          "id": "node_006",
+          "name": "LDL Cholesterol_C",
+          "shared_name": "LDL Cholesterol_C",
+          "label": "LDL Cholesterol_C",
+          "node_type": "CBR_LOCAL_CONCEPT",
+          "source_identifier": "CBR:2000000359",
+          "vocabulary": "CBR",
+          "dataset": "Blood Biochemistry",
+          "subgroup": "Lipid Profile",
+          "description": "Laboratory measurement of LDL Cholesterol_C, measured in mg/dL, collected using Serum (golden cap gel tube)."
+        },
+        "position": {
+          "x": 200,
+          "y": 640
+        }
+      },
+      {
+        "data": {
+          "id": "node_007",
+          "name": "Triglycerides, Serum",
+          "shared_name": "Triglycerides, Serum",
+          "label": "Triglycerides, Serum",
+          "node_type": "CBR_LOCAL_CONCEPT",
+          "source_identifier": "CBR:2000000361",
+          "vocabulary": "CBR",
+          "dataset": "Blood Biochemistry",
+          "subgroup": "Lipid Profile",
+          "description": "Laboratory measurement of Triglycerides, Serum, measured in mg/dL, collected using Serum (golden cap gel tube)."
+        },
+        "position": {
+          "x": 200,
+          "y": 735
+        }
+      },
+      {
+        "data": {
+          "id": "node_008",
+          "name": "Creatinine, Serum",
+          "shared_name": "Creatinine, Serum",
+          "label": "Creatinine, Serum",
+          "node_type": "CBR_LOCAL_CONCEPT",
+          "source_identifier": "CBR:2000000376",
+          "vocabulary": "CBR",
+          "dataset": "Blood Biochemistry",
+          "subgroup": "Renal Profile",
+          "description": "Laboratory measurement of Creatinine, Serum, kidney function, measured in mg/dL, collected using Serum (golden cap gel tube)."
+        },
+        "position": {
+          "x": 200,
+          "y": 830
+        }
+      },
+      {
+        "data": {
+          "id": "node_009",
+          "name": "pulse_bp_lying_systolic_right_arm",
+          "shared_name": "pulse_bp_lying_systolic_right_arm",
+          "label": "pulse_bp_lying_systolic_right_arm",
+          "node_type": "CBR_LOCAL_CONCEPT",
+          "source_identifier": "CBR:2000000489",
+          "vocabulary": "CBR",
+          "dataset": "Clinical Assessment",
+          "subgroup": "Blood Pressure Measurement",
+          "description": "Clinician-measured systolic blood pressure in the right arm in the lying position, assessed during the Blood Pressure Measurement examination"
+        },
+        "position": {
+          "x": 200,
+          "y": 925
+        }
+      },
+      {
+        "data": {
+          "id": "node_010",
+          "name": "pulse_bp_lying_diastolic_right_arm",
+          "shared_name": "pulse_bp_lying_diastolic_right_arm",
+          "label": "pulse_bp_lying_diastolic_right_arm",
+          "node_type": "CBR_LOCAL_CONCEPT",
+          "source_identifier": "CBR:2000000490",
+          "vocabulary": "CBR",
+          "dataset": "Clinical Assessment",
+          "subgroup": "Blood Pressure Measurement",
+          "description": "Clinician-measured diastolic blood pressure in the right arm in the lying position, assessed during the Blood Pressure Measurement examination"
+        },
+        "position": {
+          "x": 200,
+          "y": 1020
+        }
+      },
+      {
+        "data": {
+          "id": "node_011",
+          "name": "pulse_bp_standing_systolic_right_arm",
+          "shared_name": "pulse_bp_standing_systolic_right_arm",
+          "label": "pulse_bp_standing_systolic_right_arm",
+          "node_type": "CBR_LOCAL_CONCEPT",
+          "source_identifier": "CBR:2000000498",
+          "vocabulary": "CBR",
+          "dataset": "Clinical Assessment",
+          "subgroup": "Blood Pressure Measurement",
+          "description": "Clinician-measured systolic blood pressure in the right arm in the standing position, assessed during the Blood Pressure Measurement examination"
+        },
+        "position": {
+          "x": 200,
+          "y": 1115
+        }
+      },
+      {
+        "data": {
+          "id": "node_012",
+          "name": "pulse_bp_standing_diastolic_right_arm",
+          "shared_name": "pulse_bp_standing_diastolic_right_arm",
+          "label": "pulse_bp_standing_diastolic_right_arm",
+          "node_type": "CBR_LOCAL_CONCEPT",
+          "source_identifier": "CBR:2000000499",
+          "vocabulary": "CBR",
+          "dataset": "Clinical Assessment",
+          "subgroup": "Blood Pressure Measurement",
+          "description": "Clinician-measured diastolic blood pressure in the right arm in the standing position, assessed during the Blood Pressure Measurement examination"
+        },
+        "position": {
+          "x": 200,
+          "y": 1210
+        }
+      },
+      {
+        "data": {
+          "id": "node_013",
+          "name": "Waist to hip ratio",
+          "shared_name": "Waist to hip ratio",
+          "label": "Waist to hip ratio",
+          "node_type": "CBR_LOCAL_CONCEPT",
+          "source_identifier": "CBR:2000000533",
+          "vocabulary": "CBR",
+          "dataset": "Clinical Assessment",
+          "subgroup": "",
+          "description": "Clinician-calculated waist to hip ratio of the individual, assessed during the Body Physical Examination"
+        },
+        "position": {
+          "x": 200,
+          "y": 1305
+        }
+      },
+      {
+        "data": {
+          "id": "node_014",
+          "name": "body_measurements2_bmi",
+          "shared_name": "body_measurements2_bmi",
+          "label": "body_measurements2_bmi",
+          "node_type": "CBR_LOCAL_CONCEPT",
+          "source_identifier": "CBR:2000000537",
+          "vocabulary": "CBR",
+          "dataset": "Clinical Assessment",
+          "subgroup": "Body Physical Examination",
+          "description": "Clinician-calculated body mass index of the individual, assessed during the Body Physical Examination"
+        },
+        "position": {
+          "x": 200,
+          "y": 1400
+        }
+      },
+      {
+        "data": {
+          "id": "node_015",
+          "name": "pulse_bp_sitting_systolic_right_arm",
+          "shared_name": "pulse_bp_sitting_systolic_right_arm",
+          "label": "pulse_bp_sitting_systolic_right_arm",
+          "node_type": "CBR_LOCAL_CONCEPT",
+          "source_identifier": "CBR:2000000620",
+          "vocabulary": "CBR",
+          "dataset": "Clinical Assessment",
+          "subgroup": "Blood Pressure Measurement",
+          "description": "no description available"
+        },
+        "position": {
+          "x": 200,
+          "y": 1495
+        }
+      },
+      {
+        "data": {
+          "id": "node_016",
+          "name": "pulse_bp_sitting_diastolic_right_arm",
+          "shared_name": "pulse_bp_sitting_diastolic_right_arm",
+          "label": "pulse_bp_sitting_diastolic_right_arm",
+          "node_type": "CBR_LOCAL_CONCEPT",
+          "source_identifier": "CBR:2000000621",
+          "vocabulary": "CBR",
+          "dataset": "Clinical Assessment",
+          "subgroup": "Blood Pressure Measurement",
+          "description": "no description available"
+        },
+        "position": {
+          "x": 200,
+          "y": 1590
+        }
+      },
+      {
+        "data": {
+          "id": "node_017",
+          "name": "gpaq0_early_life_1",
+          "shared_name": "gpaq0_early_life_1",
+          "label": "gpaq0_early_life_1",
+          "node_type": "CBR_LOCAL_CONCEPT",
+          "source_identifier": "CBR:2000000622",
+          "vocabulary": "CBR",
+          "dataset": "Clinical Assessment",
+          "subgroup": "GPAQ",
+          "description": "self-reported engagement in vigorous physical activity at work during early life, assessed using the Global Physical Activity Questionnaire"
+        },
+        "position": {
+          "x": 200,
+          "y": 1685
+        }
+      },
+      {
+        "data": {
+          "id": "node_018",
+          "name": "gpaq0_mid_life_1",
+          "shared_name": "gpaq0_mid_life_1",
+          "label": "gpaq0_mid_life_1",
+          "node_type": "CBR_LOCAL_CONCEPT",
+          "source_identifier": "CBR:2000000623",
+          "vocabulary": "CBR",
+          "dataset": "Clinical Assessment",
+          "subgroup": "GPAQ",
+          "description": "self-reported engagement in vigorous physical activity at work during mid life, assessed using the Global Physical Activity Questionnaire"
+        },
+        "position": {
+          "x": 200,
+          "y": 1780
+        }
+      },
+      {
+        "data": {
+          "id": "node_019",
+          "name": "gpaq0_late_life_1",
+          "shared_name": "gpaq0_late_life_1",
+          "label": "gpaq0_late_life_1",
+          "node_type": "CBR_LOCAL_CONCEPT",
+          "source_identifier": "CBR:2000000624",
+          "vocabulary": "CBR",
+          "dataset": "Clinical Assessment",
+          "subgroup": "GPAQ",
+          "description": "self-reported engagement in vigorous physical activity at work during later life, assessed using the Global Physical Activity Questionnaire"
+        },
+        "position": {
+          "x": 200,
+          "y": 1875
+        }
+      },
+      {
+        "data": {
+          "id": "node_020",
+          "name": "Cardiometabolic Health",
+          "shared_name": "Cardiometabolic Health",
+          "label": "Cardiometabolic Health",
+          "node_type": "DOMAIN",
+          "source_identifier": "DOMAIN:cardiometabolic_health",
+          "vocabulary": "CBR_DOMAIN_PROPOSAL",
+          "dataset": "",
+          "subgroup": "",
+          "description": "Predefined CBR discovery domain"
+        },
+        "position": {
+          "x": 1050,
+          "y": 165
+        }
+      },
+      {
+        "data": {
+          "id": "node_021",
+          "name": "Abnormal circulating lipid concentration",
+          "shared_name": "Abnormal circulating lipid concentration",
+          "label": "Abnormal circulating lipid concentration",
+          "node_type": "EXTERNAL_KG_CONCEPT",
+          "source_identifier": "HP:0003119",
+          "vocabulary": "HPO",
+          "dataset": "",
+          "subgroup": "",
+          "description": "ROBOKOP phenotype proposal retained for the visualization pilot"
+        },
+        "position": {
+          "x": 800,
+          "y": 165
+        }
+      },
+      {
+        "data": {
+          "id": "node_022",
+          "name": "Elevated circulating creatinine concentration",
+          "shared_name": "Elevated circulating creatinine concentration",
+          "label": "Elevated circulating creatinine concentration",
+          "node_type": "EXTERNAL_KG_CONCEPT",
+          "source_identifier": "HP:0003259",
+          "vocabulary": "HPO",
+          "dataset": "",
+          "subgroup": "",
+          "description": "ROBOKOP phenotype proposal retained for the visualization pilot"
+        },
+        "position": {
+          "x": 800,
+          "y": 260
+        }
+      },
+      {
+        "data": {
+          "id": "node_023",
+          "name": "Overweight",
+          "shared_name": "Overweight",
+          "label": "Overweight",
+          "node_type": "EXTERNAL_KG_CONCEPT",
+          "source_identifier": "HP:0025502",
+          "vocabulary": "HPO",
+          "dataset": "",
+          "subgroup": "",
+          "description": "ROBOKOP phenotype proposal retained for the visualization pilot"
+        },
+        "position": {
+          "x": 800,
+          "y": 355
+        }
+      },
+      {
+        "data": {
+          "id": "node_024",
+          "name": "Increased waist to hip ratio",
+          "shared_name": "Increased waist to hip ratio",
+          "label": "Increased waist to hip ratio",
+          "node_type": "EXTERNAL_KG_CONCEPT",
+          "source_identifier": "HP:0031819",
+          "vocabulary": "HPO",
+          "dataset": "",
+          "subgroup": "",
+          "description": "ROBOKOP phenotype proposal retained for the visualization pilot"
+        },
+        "position": {
+          "x": 800,
+          "y": 450
+        }
+      },
+      {
+        "data": {
+          "id": "node_025",
+          "name": "Elevated hemoglobin A1c",
+          "shared_name": "Elevated hemoglobin A1c",
+          "label": "Elevated hemoglobin A1c",
+          "node_type": "EXTERNAL_KG_CONCEPT",
+          "source_identifier": "HP:0040217",
+          "vocabulary": "HPO",
+          "dataset": "",
+          "subgroup": "",
+          "description": "ROBOKOP phenotype proposal retained for the visualization pilot"
+        },
+        "position": {
+          "x": 800,
+          "y": 545
+        }
+      },
+      {
+        "data": {
+          "id": "node_026",
+          "name": "Diabetes mellitus",
+          "shared_name": "Diabetes mellitus",
+          "label": "Diabetes mellitus",
+          "node_type": "EXTERNAL_KG_ROOT",
+          "source_identifier": "MONDO:0005015",
+          "vocabulary": "MONDO",
+          "dataset": "",
+          "subgroup": "",
+          "description": "ROBOKOP query root used in Experiment 004"
+        },
+        "position": {
+          "x": 1100,
+          "y": 165
+        }
+      },
+      {
+        "data": {
+          "id": "node_027",
+          "name": "HbA1c (glycated haemoglobin A1c)/HbA1 (haemoglobin A1) percent in blood",
+          "shared_name": "HbA1c (glycated haemoglobin A1c)/HbA1 (haemoglobin A1) percent in blood",
+          "label": "HbA1c (glycated haemoglobin A1c)/HbA1 (haemoglobin A1) percent in blood",
+          "node_type": "MAPPED_CONCEPT",
+          "source_identifier": "OMOP:37171451",
+          "vocabulary": "SNOMED",
+          "dataset": "",
+          "subgroup": "",
+          "description": ""
+        },
+        "position": {
+          "x": 500,
+          "y": 165
+        }
+      },
+      {
+        "data": {
+          "id": "node_028",
+          "name": "Cholesterol/LDL (low density lipoprotein) molar concentration ratio in plasma",
+          "shared_name": "Cholesterol/LDL (low density lipoprotein) molar concentration ratio in plasma",
+          "label": "Cholesterol/LDL (low density lipoprotein) molar concentration ratio in plasma",
+          "node_type": "MAPPED_CONCEPT",
+          "source_identifier": "OMOP:37171576",
+          "vocabulary": "SNOMED",
+          "dataset": "",
+          "subgroup": "",
+          "description": ""
+        },
+        "position": {
+          "x": 500,
+          "y": 260
+        }
+      },
+      {
+        "data": {
+          "id": "node_029",
+          "name": "Creatinine substance concentration in serum",
+          "shared_name": "Creatinine substance concentration in serum",
+          "label": "Creatinine substance concentration in serum",
+          "node_type": "MAPPED_CONCEPT",
+          "source_identifier": "OMOP:37208596",
+          "vocabulary": "SNOMED",
+          "dataset": "",
+          "subgroup": "",
+          "description": ""
+        },
+        "position": {
+          "x": 500,
+          "y": 355
+        }
+      },
+      {
+        "data": {
+          "id": "node_030",
+          "name": "Standing unsupported",
+          "shared_name": "Standing unsupported",
+          "label": "Standing unsupported",
+          "node_type": "MAPPED_CONCEPT",
+          "source_identifier": "OMOP:37312116",
+          "vocabulary": "SNOMED",
+          "dataset": "",
+          "subgroup": "",
+          "description": ""
+        },
+        "position": {
+          "x": 500,
+          "y": 450
+        }
+      },
+      {
+        "data": {
+          "id": "node_031",
+          "name": "Serum HDL cholesterol measurement",
+          "shared_name": "Serum HDL cholesterol measurement",
+          "label": "Serum HDL cholesterol measurement",
+          "node_type": "MAPPED_CONCEPT",
+          "source_identifier": "OMOP:4042059",
+          "vocabulary": "SNOMED",
+          "dataset": "",
+          "subgroup": "",
+          "description": ""
+        },
+        "position": {
+          "x": 500,
+          "y": 545
+        }
+      },
+      {
+        "data": {
+          "id": "node_032",
+          "name": "Supine decubitus",
+          "shared_name": "Supine decubitus",
+          "label": "Supine decubitus",
+          "node_type": "MAPPED_CONCEPT",
+          "source_identifier": "OMOP:4128771",
+          "vocabulary": "SNOMED",
+          "dataset": "",
+          "subgroup": "",
+          "description": ""
+        },
+        "position": {
+          "x": 500,
+          "y": 640
+        }
+      },
+      {
+        "data": {
+          "id": "node_033",
+          "name": "Sitting position",
+          "shared_name": "Sitting position",
+          "label": "Sitting position",
+          "node_type": "MAPPED_CONCEPT",
+          "source_identifier": "OMOP:4142787",
+          "vocabulary": "SNOMED",
+          "dataset": "",
+          "subgroup": "",
+          "description": ""
+        },
+        "position": {
+          "x": 500,
+          "y": 735
+        }
+      },
+      {
+        "data": {
+          "id": "node_034",
+          "name": "Systolic blood pressure",
+          "shared_name": "Systolic blood pressure",
+          "label": "Systolic blood pressure",
+          "node_type": "MAPPED_CONCEPT",
+          "source_identifier": "OMOP:4152194",
+          "vocabulary": "SNOMED",
+          "dataset": "",
+          "subgroup": "",
+          "description": ""
+        },
+        "position": {
+          "x": 500,
+          "y": 830
+        }
+      },
+      {
+        "data": {
+          "id": "node_035",
+          "name": "Diastolic blood pressure",
+          "shared_name": "Diastolic blood pressure",
+          "label": "Diastolic blood pressure",
+          "node_type": "MAPPED_CONCEPT",
+          "source_identifier": "OMOP:4154790",
+          "vocabulary": "SNOMED",
+          "dataset": "",
+          "subgroup": "",
+          "description": ""
+        },
+        "position": {
+          "x": 500,
+          "y": 925
+        }
+      },
+      {
+        "data": {
+          "id": "node_036",
+          "name": "Physical activity",
+          "shared_name": "Physical activity",
+          "label": "Physical activity",
+          "node_type": "MAPPED_CONCEPT",
+          "source_identifier": "OMOP:4195380",
+          "vocabulary": "SNOMED",
+          "dataset": "",
+          "subgroup": "",
+          "description": ""
+        },
+        "position": {
+          "x": 500,
+          "y": 1020
+        }
+      },
+      {
+        "data": {
+          "id": "node_037",
+          "name": "Blood glucose concentration",
+          "shared_name": "Blood glucose concentration",
+          "label": "Blood glucose concentration",
+          "node_type": "MAPPED_CONCEPT",
+          "source_identifier": "OMOP:4202143",
+          "vocabulary": "SNOMED",
+          "dataset": "",
+          "subgroup": "",
+          "description": ""
+        },
+        "position": {
+          "x": 500,
+          "y": 1115
+        }
+      },
+      {
+        "data": {
+          "id": "node_038",
+          "name": "Plasma glucose concentration",
+          "shared_name": "Plasma glucose concentration",
+          "label": "Plasma glucose concentration",
+          "node_type": "MAPPED_CONCEPT",
+          "source_identifier": "OMOP:4203979",
+          "vocabulary": "SNOMED",
+          "dataset": "",
+          "subgroup": "",
+          "description": ""
+        },
+        "position": {
+          "x": 500,
+          "y": 1210
+        }
+      },
+      {
+        "data": {
+          "id": "node_039",
+          "name": "Body mass index",
+          "shared_name": "Body mass index",
+          "label": "Body mass index",
+          "node_type": "MAPPED_CONCEPT",
+          "source_identifier": "OMOP:4245997",
+          "vocabulary": "SNOMED",
+          "dataset": "",
+          "subgroup": "",
+          "description": ""
+        },
+        "position": {
+          "x": 500,
+          "y": 1305
+        }
+      },
+      {
+        "data": {
+          "id": "node_040",
+          "name": "Right upper arm structure",
+          "shared_name": "Right upper arm structure",
+          "label": "Right upper arm structure",
+          "node_type": "MAPPED_CONCEPT",
+          "source_identifier": "OMOP:4274743",
+          "vocabulary": "SNOMED",
+          "dataset": "",
+          "subgroup": "",
+          "description": ""
+        },
+        "position": {
+          "x": 500,
+          "y": 1400
+        }
+      },
+      {
+        "data": {
+          "id": "node_041",
+          "name": "Serum fasting total cholesterol",
+          "shared_name": "Serum fasting total cholesterol",
+          "label": "Serum fasting total cholesterol",
+          "node_type": "MAPPED_CONCEPT",
+          "source_identifier": "OMOP:44791053",
+          "vocabulary": "SNOMED",
+          "dataset": "",
+          "subgroup": "",
+          "description": ""
+        },
+        "position": {
+          "x": 500,
+          "y": 1495
+        }
+      },
+      {
+        "data": {
+          "id": "node_042",
+          "name": "Triglyceride level",
+          "shared_name": "Triglyceride level",
+          "label": "Triglyceride level",
+          "node_type": "MAPPED_CONCEPT",
+          "source_identifier": "OMOP:44808857",
+          "vocabulary": "SNOMED",
+          "dataset": "",
+          "subgroup": "",
+          "description": ""
+        },
+        "position": {
+          "x": 500,
+          "y": 1590
+        }
+      }
+    ],
+    "edges": [
+      {
+        "data": {
+          "id": "edge_001",
+          "source": "node_001",
+          "target": "node_027",
+          "name": "Maps To",
+          "shared_name": "Maps To",
+          "edge_label": "Maps To",
+          "edge_role": "PRIMARY_MAPPING",
+          "edge_family": "SEMANTIC_MAPPING",
+          "evidence_route": "CBR_MAPPING",
+          "provenance": "Mappings_BBC.json; relationship concept 44818977",
+          "publications": "",
+          "status": "Asserted CBR semantic mapping",
+          "evidence_summary": ""
+        }
+      },
+      {
+        "data": {
+          "id": "edge_002",
+          "source": "node_002",
+          "target": "node_037",
+          "name": "Maps To",
+          "shared_name": "Maps To",
+          "edge_label": "Maps To",
+          "edge_role": "PRIMARY_MAPPING",
+          "edge_family": "SEMANTIC_MAPPING",
+          "evidence_route": "CBR_MAPPING",
+          "provenance": "Mappings_BBC.json; relationship concept 44818977",
+          "publications": "",
+          "status": "Asserted CBR semantic mapping",
+          "evidence_summary": ""
+        }
+      },
+      {
+        "data": {
+          "id": "edge_003",
+          "source": "node_003",
+          "target": "node_038",
+          "name": "Maps To",
+          "shared_name": "Maps To",
+          "edge_label": "Maps To",
+          "edge_role": "PRIMARY_MAPPING",
+          "edge_family": "SEMANTIC_MAPPING",
+          "evidence_route": "CBR_MAPPING",
+          "provenance": "Mappings_BBC.json; relationship concept 44818977",
+          "publications": "",
+          "status": "Asserted CBR semantic mapping",
+          "evidence_summary": ""
+        }
+      },
+      {
+        "data": {
+          "id": "edge_004",
+          "source": "node_004",
+          "target": "node_041",
+          "name": "Maps To",
+          "shared_name": "Maps To",
+          "edge_label": "Maps To",
+          "edge_role": "PRIMARY_MAPPING",
+          "edge_family": "SEMANTIC_MAPPING",
+          "evidence_route": "CBR_MAPPING",
+          "provenance": "Mappings_BBC.json; relationship concept 44818977",
+          "publications": "",
+          "status": "Asserted CBR semantic mapping",
+          "evidence_summary": ""
+        }
+      },
+      {
+        "data": {
+          "id": "edge_005",
+          "source": "node_005",
+          "target": "node_031",
+          "name": "Maps To",
+          "shared_name": "Maps To",
+          "edge_label": "Maps To",
+          "edge_role": "PRIMARY_MAPPING",
+          "edge_family": "SEMANTIC_MAPPING",
+          "evidence_route": "CBR_MAPPING",
+          "provenance": "Mappings_BBC.json; relationship concept 44818977",
+          "publications": "",
+          "status": "Asserted CBR semantic mapping",
+          "evidence_summary": ""
+        }
+      },
+      {
+        "data": {
+          "id": "edge_006",
+          "source": "node_006",
+          "target": "node_028",
+          "name": "Maps To",
+          "shared_name": "Maps To",
+          "edge_label": "Maps To",
+          "edge_role": "PRIMARY_MAPPING",
+          "edge_family": "SEMANTIC_MAPPING",
+          "evidence_route": "CBR_MAPPING",
+          "provenance": "Mappings_BBC.json; relationship concept 44818977",
+          "publications": "",
+          "status": "Asserted CBR semantic mapping",
+          "evidence_summary": ""
+        }
+      },
+      {
+        "data": {
+          "id": "edge_007",
+          "source": "node_007",
+          "target": "node_042",
+          "name": "Maps To",
+          "shared_name": "Maps To",
+          "edge_label": "Maps To",
+          "edge_role": "PRIMARY_MAPPING",
+          "edge_family": "SEMANTIC_MAPPING",
+          "evidence_route": "CBR_MAPPING",
+          "provenance": "Mappings_BBC.json; relationship concept 44818977",
+          "publications": "",
+          "status": "Asserted CBR semantic mapping",
+          "evidence_summary": ""
+        }
+      },
+      {
+        "data": {
+          "id": "edge_008",
+          "source": "node_008",
+          "target": "node_029",
+          "name": "Maps To",
+          "shared_name": "Maps To",
+          "edge_label": "Maps To",
+          "edge_role": "PRIMARY_MAPPING",
+          "edge_family": "SEMANTIC_MAPPING",
+          "evidence_route": "CBR_MAPPING",
+          "provenance": "Mappings_BBC.json; relationship concept 44818977",
+          "publications": "",
+          "status": "Asserted CBR semantic mapping",
+          "evidence_summary": ""
+        }
+      },
+      {
+        "data": {
+          "id": "edge_009",
+          "source": "node_009",
+          "target": "node_034",
+          "name": "Maps To",
+          "shared_name": "Maps To",
+          "edge_label": "Maps To",
+          "edge_role": "PRIMARY_MAPPING",
+          "edge_family": "SEMANTIC_MAPPING",
+          "evidence_route": "CBR_MAPPING",
+          "provenance": "Mappings_Clinical.json; relationship concept 44818977",
+          "publications": "",
+          "status": "Asserted CBR semantic mapping",
+          "evidence_summary": ""
+        }
+      },
+      {
+        "data": {
+          "id": "edge_010",
+          "source": "node_009",
+          "target": "node_040",
+          "name": "Has finding site (SNOMED)",
+          "shared_name": "Has finding site (SNOMED)",
+          "edge_label": "Has finding site (SNOMED)",
+          "edge_role": "QUALIFIER",
+          "edge_family": "SEMANTIC_MAPPING",
+          "evidence_route": "CBR_MAPPING",
+          "provenance": "Mappings_Clinical.json; relationship concept 44818762",
+          "publications": "",
+          "status": "Asserted CBR semantic mapping",
+          "evidence_summary": ""
+        }
+      },
+      {
+        "data": {
+          "id": "edge_011",
+          "source": "node_009",
+          "target": "node_032",
+          "name": "Has measurement method (SNOMED)",
+          "shared_name": "Has measurement method (SNOMED)",
+          "edge_label": "Has measurement method (SNOMED)",
+          "edge_role": "QUALIFIER",
+          "edge_family": "SEMANTIC_MAPPING",
+          "evidence_route": "CBR_MAPPING",
+          "provenance": "Mappings_Clinical.json; relationship concept 44818771",
+          "publications": "",
+          "status": "Asserted CBR semantic mapping",
+          "evidence_summary": ""
+        }
+      },
+      {
+        "data": {
+          "id": "edge_012",
+          "source": "node_010",
+          "target": "node_035",
+          "name": "Maps To",
+          "shared_name": "Maps To",
+          "edge_label": "Maps To",
+          "edge_role": "PRIMARY_MAPPING",
+          "edge_family": "SEMANTIC_MAPPING",
+          "evidence_route": "CBR_MAPPING",
+          "provenance": "Mappings_Clinical.json; relationship concept 44818977",
+          "publications": "",
+          "status": "Asserted CBR semantic mapping",
+          "evidence_summary": ""
+        }
+      },
+      {
+        "data": {
+          "id": "edge_013",
+          "source": "node_010",
+          "target": "node_040",
+          "name": "Has finding site (SNOMED)",
+          "shared_name": "Has finding site (SNOMED)",
+          "edge_label": "Has finding site (SNOMED)",
+          "edge_role": "QUALIFIER",
+          "edge_family": "SEMANTIC_MAPPING",
+          "evidence_route": "CBR_MAPPING",
+          "provenance": "Mappings_Clinical.json; relationship concept 44818762",
+          "publications": "",
+          "status": "Asserted CBR semantic mapping",
+          "evidence_summary": ""
+        }
+      },
+      {
+        "data": {
+          "id": "edge_014",
+          "source": "node_010",
+          "target": "node_032",
+          "name": "Has measurement method (SNOMED)",
+          "shared_name": "Has measurement method (SNOMED)",
+          "edge_label": "Has measurement method (SNOMED)",
+          "edge_role": "QUALIFIER",
+          "edge_family": "SEMANTIC_MAPPING",
+          "evidence_route": "CBR_MAPPING",
+          "provenance": "Mappings_Clinical.json; relationship concept 44818771",
+          "publications": "",
+          "status": "Asserted CBR semantic mapping",
+          "evidence_summary": ""
+        }
+      },
+      {
+        "data": {
+          "id": "edge_015",
+          "source": "node_011",
+          "target": "node_034",
+          "name": "Maps To",
+          "shared_name": "Maps To",
+          "edge_label": "Maps To",
+          "edge_role": "PRIMARY_MAPPING",
+          "edge_family": "SEMANTIC_MAPPING",
+          "evidence_route": "CBR_MAPPING",
+          "provenance": "Mappings_Clinical.json; relationship concept 44818977",
+          "publications": "",
+          "status": "Asserted CBR semantic mapping",
+          "evidence_summary": ""
+        }
+      },
+      {
+        "data": {
+          "id": "edge_016",
+          "source": "node_011",
+          "target": "node_040",
+          "name": "Has finding site (SNOMED)",
+          "shared_name": "Has finding site (SNOMED)",
+          "edge_label": "Has finding site (SNOMED)",
+          "edge_role": "QUALIFIER",
+          "edge_family": "SEMANTIC_MAPPING",
+          "evidence_route": "CBR_MAPPING",
+          "provenance": "Mappings_Clinical.json; relationship concept 44818762",
+          "publications": "",
+          "status": "Asserted CBR semantic mapping",
+          "evidence_summary": ""
+        }
+      },
+      {
+        "data": {
+          "id": "edge_017",
+          "source": "node_011",
+          "target": "node_030",
+          "name": "Has measurement method (SNOMED)",
+          "shared_name": "Has measurement method (SNOMED)",
+          "edge_label": "Has measurement method (SNOMED)",
+          "edge_role": "QUALIFIER",
+          "edge_family": "SEMANTIC_MAPPING",
+          "evidence_route": "CBR_MAPPING",
+          "provenance": "Mappings_Clinical.json; relationship concept 44818771",
+          "publications": "",
+          "status": "Asserted CBR semantic mapping",
+          "evidence_summary": ""
+        }
+      },
+      {
+        "data": {
+          "id": "edge_018",
+          "source": "node_012",
+          "target": "node_035",
+          "name": "Maps To",
+          "shared_name": "Maps To",
+          "edge_label": "Maps To",
+          "edge_role": "PRIMARY_MAPPING",
+          "edge_family": "SEMANTIC_MAPPING",
+          "evidence_route": "CBR_MAPPING",
+          "provenance": "Mappings_Clinical.json; relationship concept 44818977",
+          "publications": "",
+          "status": "Asserted CBR semantic mapping",
+          "evidence_summary": ""
+        }
+      },
+      {
+        "data": {
+          "id": "edge_019",
+          "source": "node_012",
+          "target": "node_040",
+          "name": "Has finding site (SNOMED)",
+          "shared_name": "Has finding site (SNOMED)",
+          "edge_label": "Has finding site (SNOMED)",
+          "edge_role": "QUALIFIER",
+          "edge_family": "SEMANTIC_MAPPING",
+          "evidence_route": "CBR_MAPPING",
+          "provenance": "Mappings_Clinical.json; relationship concept 44818762",
+          "publications": "",
+          "status": "Asserted CBR semantic mapping",
+          "evidence_summary": ""
+        }
+      },
+      {
+        "data": {
+          "id": "edge_020",
+          "source": "node_012",
+          "target": "node_030",
+          "name": "Has measurement method (SNOMED)",
+          "shared_name": "Has measurement method (SNOMED)",
+          "edge_label": "Has measurement method (SNOMED)",
+          "edge_role": "QUALIFIER",
+          "edge_family": "SEMANTIC_MAPPING",
+          "evidence_route": "CBR_MAPPING",
+          "provenance": "Mappings_Clinical.json; relationship concept 44818771",
+          "publications": "",
+          "status": "Asserted CBR semantic mapping",
+          "evidence_summary": ""
+        }
+      },
+      {
+        "data": {
+          "id": "edge_021",
+          "source": "node_014",
+          "target": "node_039",
+          "name": "Maps To",
+          "shared_name": "Maps To",
+          "edge_label": "Maps To",
+          "edge_role": "PRIMARY_MAPPING",
+          "edge_family": "SEMANTIC_MAPPING",
+          "evidence_route": "CBR_MAPPING",
+          "provenance": "Mappings_Clinical.json; relationship concept 44818977",
+          "publications": "",
+          "status": "Asserted CBR semantic mapping",
+          "evidence_summary": ""
+        }
+      },
+      {
+        "data": {
+          "id": "edge_022",
+          "source": "node_015",
+          "target": "node_034",
+          "name": "Maps To",
+          "shared_name": "Maps To",
+          "edge_label": "Maps To",
+          "edge_role": "PRIMARY_MAPPING",
+          "edge_family": "SEMANTIC_MAPPING",
+          "evidence_route": "CBR_MAPPING",
+          "provenance": "Mappings_Clinical.json; relationship concept 44818977",
+          "publications": "",
+          "status": "Asserted CBR semantic mapping",
+          "evidence_summary": ""
+        }
+      },
+      {
+        "data": {
+          "id": "edge_023",
+          "source": "node_015",
+          "target": "node_040",
+          "name": "Has finding site (SNOMED)",
+          "shared_name": "Has finding site (SNOMED)",
+          "edge_label": "Has finding site (SNOMED)",
+          "edge_role": "QUALIFIER",
+          "edge_family": "SEMANTIC_MAPPING",
+          "evidence_route": "CBR_MAPPING",
+          "provenance": "Mappings_Clinical.json; relationship concept 44818762",
+          "publications": "",
+          "status": "Asserted CBR semantic mapping",
+          "evidence_summary": ""
+        }
+      },
+      {
+        "data": {
+          "id": "edge_024",
+          "source": "node_015",
+          "target": "node_033",
+          "name": "Has measurement method (SNOMED)",
+          "shared_name": "Has measurement method (SNOMED)",
+          "edge_label": "Has measurement method (SNOMED)",
+          "edge_role": "QUALIFIER",
+          "edge_family": "SEMANTIC_MAPPING",
+          "evidence_route": "CBR_MAPPING",
+          "provenance": "Mappings_Clinical.json; relationship concept 44818771",
+          "publications": "",
+          "status": "Asserted CBR semantic mapping",
+          "evidence_summary": ""
+        }
+      },
+      {
+        "data": {
+          "id": "edge_025",
+          "source": "node_016",
+          "target": "node_035",
+          "name": "Maps To",
+          "shared_name": "Maps To",
+          "edge_label": "Maps To",
+          "edge_role": "PRIMARY_MAPPING",
+          "edge_family": "SEMANTIC_MAPPING",
+          "evidence_route": "CBR_MAPPING",
+          "provenance": "Mappings_Clinical.json; relationship concept 44818977",
+          "publications": "",
+          "status": "Asserted CBR semantic mapping",
+          "evidence_summary": ""
+        }
+      },
+      {
+        "data": {
+          "id": "edge_026",
+          "source": "node_016",
+          "target": "node_040",
+          "name": "Has finding site (SNOMED)",
+          "shared_name": "Has finding site (SNOMED)",
+          "edge_label": "Has finding site (SNOMED)",
+          "edge_role": "QUALIFIER",
+          "edge_family": "SEMANTIC_MAPPING",
+          "evidence_route": "CBR_MAPPING",
+          "provenance": "Mappings_Clinical.json; relationship concept 44818762",
+          "publications": "",
+          "status": "Asserted CBR semantic mapping",
+          "evidence_summary": ""
+        }
+      },
+      {
+        "data": {
+          "id": "edge_027",
+          "source": "node_016",
+          "target": "node_033",
+          "name": "Has measurement method (SNOMED)",
+          "shared_name": "Has measurement method (SNOMED)",
+          "edge_label": "Has measurement method (SNOMED)",
+          "edge_role": "QUALIFIER",
+          "edge_family": "SEMANTIC_MAPPING",
+          "evidence_route": "CBR_MAPPING",
+          "provenance": "Mappings_Clinical.json; relationship concept 44818771",
+          "publications": "",
+          "status": "Asserted CBR semantic mapping",
+          "evidence_summary": ""
+        }
+      },
+      {
+        "data": {
+          "id": "edge_028",
+          "source": "node_017",
+          "target": "node_036",
+          "name": "Maps To",
+          "shared_name": "Maps To",
+          "edge_label": "Maps To",
+          "edge_role": "PRIMARY_MAPPING",
+          "edge_family": "SEMANTIC_MAPPING",
+          "evidence_route": "CBR_MAPPING",
+          "provenance": "Mappings_Clinical.json; relationship concept 44818977",
+          "publications": "",
+          "status": "Asserted CBR semantic mapping",
+          "evidence_summary": ""
+        }
+      },
+      {
+        "data": {
+          "id": "edge_029",
+          "source": "node_018",
+          "target": "node_036",
+          "name": "Maps To",
+          "shared_name": "Maps To",
+          "edge_label": "Maps To",
+          "edge_role": "PRIMARY_MAPPING",
+          "edge_family": "SEMANTIC_MAPPING",
+          "evidence_route": "CBR_MAPPING",
+          "provenance": "Mappings_Clinical.json; relationship concept 44818977",
+          "publications": "",
+          "status": "Asserted CBR semantic mapping",
+          "evidence_summary": ""
+        }
+      },
+      {
+        "data": {
+          "id": "edge_030",
+          "source": "node_019",
+          "target": "node_036",
+          "name": "Maps To",
+          "shared_name": "Maps To",
+          "edge_label": "Maps To",
+          "edge_role": "PRIMARY_MAPPING",
+          "edge_family": "SEMANTIC_MAPPING",
+          "evidence_route": "CBR_MAPPING",
+          "provenance": "Mappings_Clinical.json; relationship concept 44818977",
+          "publications": "",
+          "status": "Asserted CBR semantic mapping",
+          "evidence_summary": ""
+        }
+      },
+      {
+        "data": {
+          "id": "edge_031",
+          "source": "node_001",
+          "target": "node_020",
+          "name": "Literature Supports",
+          "shared_name": "Literature Supports",
+          "edge_label": "Literature Supports",
+          "edge_role": "LITERATURE_SUPPORTS",
+          "edge_family": "NON_ONTOLOGY_PROPOSAL",
+          "evidence_route": "LITERATURE",
+          "provenance": "Experiment 005 literature proposal route | RESEARCH_RECORD:PMID:33496979 | RESEARCH_RECORD:PMID:42774048",
+          "publications": "PMID:33496979 | PMID:42774048",
+          "status": "VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED",
+          "evidence_summary": "This review explicitly studies glucose profile measures (glycated haemoglobin, glucose monitoring) in relation to cardiometabolic outcomes (diabetes-related complications, hospitalisation). It directly links HbA1c and glucose regulation to cardiovascular and metabolic risk, supporting a direct relationship between the Glucose Profile subgroup and Cardiometabolic Health. | This review provides a clinical context for interpreting glucose profile data (including HbA1c and continuous glucose metrics) in diabetes management within community pharmacy. It supports the clinical relevance of glucose profile measurement in cardiometabolic health but does not directly study the causal relationship between specific glucose variables and cardiometabolic outcomes."
+        }
+      },
+      {
+        "data": {
+          "id": "edge_032",
+          "source": "node_003",
+          "target": "node_020",
+          "name": "Literature Supports",
+          "shared_name": "Literature Supports",
+          "edge_label": "Literature Supports",
+          "edge_role": "LITERATURE_SUPPORTS",
+          "edge_family": "NON_ONTOLOGY_PROPOSAL",
+          "evidence_route": "LITERATURE",
+          "provenance": "Experiment 005 literature proposal route | RESEARCH_RECORD:DOI:10.64898/2026.10.27.26366633 | RESEARCH_RECORD:PMID:33496979 | RESEARCH_RECORD:PMID:35960941 | RESEARCH_RECORD:PMID:36237192 | RESEARCH_RECORD:PMID:38811015 | RESEARCH_RECORD:PMID:42258635 | RESEARCH_RECORD:PMID:42394455 | RESEARCH_RECORD:PMID:42774048",
+          "publications": "DOI:10.64898/2026.10.27.26366633 | PMID:33496979 | PMID:35960941 | PMID:36237192 | PMID:38811015 | PMID:42258635 | PMID:42394455 | PMID:42774048",
+          "status": "VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED",
+          "evidence_summary": "This animal study demonstrates that fasting glucose and cholesterol levels are modifiable metabolic parameters relevant to cardiometabolic health. It provides a population/animal context for the relationship between glucose and lipid profiles but does not directly study the CBR Glucose Profile variables in relation to human cardiometabolic outcomes. | This article provides a practical clinical context for glucose profile measurement (ambulatory glucose profile) in primary care diabetes management. It supports the clinical relevance of glucose monitoring within cardiometabolic health but does not directly study the relationship between specific glucose profile variables and cardiometabolic outcomes. | This review explicitly characterises the glucose profile (fasting blood sugar, postprandial hyperglycemia) in glucocorticoid-induced diabetes and directly links it to cardiovascular events and mortality. It demonstrates a direct relationship between glucose profile measures and cardiometab"
+        }
+      },
+      {
+        "data": {
+          "id": "edge_033",
+          "source": "node_013",
+          "target": "node_020",
+          "name": "Literature Supports",
+          "shared_name": "Literature Supports",
+          "edge_label": "Literature Supports",
+          "edge_role": "LITERATURE_SUPPORTS",
+          "edge_family": "NON_ONTOLOGY_PROPOSAL",
+          "evidence_route": "LITERATURE",
+          "provenance": "Experiment 005 literature proposal route | RESEARCH_RECORD:DOI:10.21203/rs.3.rs-11065997/v1 | RESEARCH_RECORD:PMID:35308730 | RESEARCH_RECORD:PMID:42652372",
+          "publications": "DOI:10.21203/rs.3.rs-11065997/v1 | PMID:35308730 | PMID:42652372",
+          "status": "VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED",
+          "evidence_summary": "This case-control study directly examines multiple Body Physical Examination variables (visceral fat level, body fat percentage, BMI, waist-to-hip ratio, body weight, skeletal muscle mass) in relation to hypertension (a core Cardiometabolic Health outcome). It provides quantitative evidence that visceral fat level is independently associated with hypertension, supporting the clinical meaningfulness of body composition measurements for cardiometabolic risk assessment. | This cross-sectional study directly compares waist-to-height ratio, BMI, and waist-to-hip ratio (all Body Physical Examination variables) in relation to cardiometabolic outcomes (hypertension, dyslipidemia). It demonstrates that WHtR identifies a higher proportion of participants with increased cardiometabolic risk than BMI alone, supporting the clinical utility of these anthropometric measures for cardiometabolic screening. | This review directly examines BMI, waist circumference, and waist-hip ratio (all Body Physical "
+        }
+      },
+      {
+        "data": {
+          "id": "edge_034",
+          "source": "node_014",
+          "target": "node_020",
+          "name": "Literature Supports",
+          "shared_name": "Literature Supports",
+          "edge_label": "Literature Supports",
+          "edge_role": "LITERATURE_SUPPORTS",
+          "edge_family": "NON_ONTOLOGY_PROPOSAL",
+          "evidence_route": "LITERATURE",
+          "provenance": "Experiment 005 literature proposal route | RESEARCH_RECORD:DOI:10.21203/rs.3.rs-11065997/v1 | RESEARCH_RECORD:PMID:22106927 | RESEARCH_RECORD:PMID:24438734 | RESEARCH_RECORD:PMID:35308730 | RESEARCH_RECORD:PMID:36928809 | RESEARCH_RECORD:PMID:40756600 | RESEARCH_RECORD:PMID:42652372",
+          "publications": "DOI:10.21203/rs.3.rs-11065997/v1 | PMID:22106927 | PMID:24438734 | PMID:35308730 | PMID:36928809 | PMID:40756600 | PMID:42652372",
+          "status": "VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED",
+          "evidence_summary": "This case-control study directly examines multiple Body Physical Examination variables (visceral fat level, body fat percentage, BMI, waist-to-hip ratio, body weight, skeletal muscle mass) in relation to hypertension (a core Cardiometabolic Health outcome). It provides quantitative evidence that visceral fat level is independently associated with hypertension, supporting the clinical meaningfulness of body composition measurements for cardiometabolic risk assessment. | This cross-sectional study directly compares waist-to-height ratio, BMI, and waist-to-hip ratio (all Body Physical Examination variables) in relation to cardiometabolic outcomes (hypertension, dyslipidemia). It demonstrates that WHtR identifies a higher proportion of participants with increased cardiometabolic risk than BMI alone, supporting the clinical utility of these anthropometric measures for cardiometabolic screening. | This meta-analysis directly evaluates waist-to-height ratio, waist circumference, and BMI (all "
+        }
+      },
+      {
+        "data": {
+          "id": "edge_035",
+          "source": "node_017",
+          "target": "node_020",
+          "name": "Literature Does Not Support",
+          "shared_name": "Literature Does Not Support",
+          "edge_label": "Literature Does Not Support",
+          "edge_role": "LITERATURE_DOES_NOT_SUPPORT",
+          "edge_family": "NON_ONTOLOGY_PROPOSAL",
+          "evidence_route": "LITERATURE",
+          "provenance": "Experiment 005 literature proposal route | RESEARCH_RECORD:DOI:10.12688/f1000research.169441.2 | RESEARCH_RECORD:PMID:42738996",
+          "publications": "DOI:10.12688/f1000research.169441.2 | PMID:42738996",
+          "status": "VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED",
+          "evidence_summary": "This study directly uses the GPAQ to measure physical activity and examines its association with hypertension (a cardiometabolic outcome). The finding explicitly states that the PA-hypertension association became non-significant after adjusting for dietary patterns, and the conclusion notes 'physical activity showed no independent correlation with hypertension after accounting for habitual diet.' This does not support an independent GPAQ-to-hypertension relationship in this population. | This study directly uses the GPAQ to measure physical activity in hypertensive patients and examines determinants of blood pressure control (a cardiometabolic outcome). However, physical activity did not emerge as a significant factor in the multivariable analysis; the significant predictors were rural environment, age, income, diet, and medication compliance. This does not support a direct GPAQ-to-blood-pressure-control relationship in this population."
+        }
+      },
+      {
+        "data": {
+          "id": "edge_036",
+          "source": "node_017",
+          "target": "node_020",
+          "name": "Literature Mixed",
+          "shared_name": "Literature Mixed",
+          "edge_label": "Literature Mixed",
+          "edge_role": "LITERATURE_MIXED",
+          "edge_family": "NON_ONTOLOGY_PROPOSAL",
+          "evidence_route": "LITERATURE",
+          "provenance": "Experiment 005 literature proposal route | RESEARCH_RECORD:DOI:10.21203/rs.3.rs-10225695/v1",
+          "publications": "DOI:10.21203/rs.3.rs-10225695/v1",
+          "status": "VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED",
+          "evidence_summary": "This study directly uses the GPAQ to assess physical activity in relation to hypertension (a cardiometabolic outcome). However, the significant associations were with age and obesity rather than physical activity per se, and the sedentary behavior finding (gazetted vs non-gazetted officers) did not show a significant hypertension difference. The relationship is mixed: PA is measured and relevant contextually, but it is not the primary significant predictor."
+        }
+      },
+      {
+        "data": {
+          "id": "edge_037",
+          "source": "node_017",
+          "target": "node_020",
+          "name": "Literature Supports",
+          "shared_name": "Literature Supports",
+          "edge_label": "Literature Supports",
+          "edge_role": "LITERATURE_SUPPORTS",
+          "edge_family": "NON_ONTOLOGY_PROPOSAL",
+          "evidence_route": "LITERATURE",
+          "provenance": "Experiment 005 literature proposal route | RESEARCH_RECORD:PMID:33484984 | RESEARCH_RECORD:PMID:36014830 | RESEARCH_RECORD:PMID:36834222",
+          "publications": "PMID:33484984 | PMID:36014830 | PMID:36834222",
+          "status": "VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED",
+          "evidence_summary": "This study directly uses the Global Physical Activity Questionnaire to measure physical activity and examines its relationship with diabetes prevalence (glycaemic regulation, a core cardiometabolic health outcome). The finding that not meeting PA recommendations is associated with higher diabetes odds supports a clinically meaningful GPAQ-to-cardiometabolic relationship. | This study explicitly uses the Global Physical Activity Questionnaire as part of assessing cardiopulmonary fitness and cardiovascular risk (blood pressure, 10-year CV risk), which are core cardiometabolic health outcomes. The finding that the unfit group carries higher CV risk supports the relevance of GPAQ-measured activity to cardiometabolic health, though the GPAQ is one of several assessment tools. | This systematic review examines the use of GPAQ in diabetes research in Ethiopia. It does not directly measure the GPAQ-cardiometabolic relationship but provides contextual evidence that GPAQ is the recommended instr"
+        }
+      },
+      {
+        "data": {
+          "id": "edge_038",
+          "source": "node_018",
+          "target": "node_020",
+          "name": "Literature Does Not Support",
+          "shared_name": "Literature Does Not Support",
+          "edge_label": "Literature Does Not Support",
+          "edge_role": "LITERATURE_DOES_NOT_SUPPORT",
+          "edge_family": "NON_ONTOLOGY_PROPOSAL",
+          "evidence_route": "LITERATURE",
+          "provenance": "Experiment 005 literature proposal route | RESEARCH_RECORD:DOI:10.12688/f1000research.169441.2 | RESEARCH_RECORD:PMID:42738996",
+          "publications": "DOI:10.12688/f1000research.169441.2 | PMID:42738996",
+          "status": "VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED",
+          "evidence_summary": "This study directly uses the GPAQ to measure physical activity and examines its association with hypertension (a cardiometabolic outcome). The finding explicitly states that the PA-hypertension association became non-significant after adjusting for dietary patterns, and the conclusion notes 'physical activity showed no independent correlation with hypertension after accounting for habitual diet.' This does not support an independent GPAQ-to-hypertension relationship in this population. | This study directly uses the GPAQ to measure physical activity in hypertensive patients and examines determinants of blood pressure control (a cardiometabolic outcome). However, physical activity did not emerge as a significant factor in the multivariable analysis; the significant predictors were rural environment, age, income, diet, and medication compliance. This does not support a direct GPAQ-to-blood-pressure-control relationship in this population."
+        }
+      },
+      {
+        "data": {
+          "id": "edge_039",
+          "source": "node_018",
+          "target": "node_020",
+          "name": "Literature Mixed",
+          "shared_name": "Literature Mixed",
+          "edge_label": "Literature Mixed",
+          "edge_role": "LITERATURE_MIXED",
+          "edge_family": "NON_ONTOLOGY_PROPOSAL",
+          "evidence_route": "LITERATURE",
+          "provenance": "Experiment 005 literature proposal route | RESEARCH_RECORD:DOI:10.21203/rs.3.rs-10225695/v1",
+          "publications": "DOI:10.21203/rs.3.rs-10225695/v1",
+          "status": "VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED",
+          "evidence_summary": "This study directly uses the GPAQ to assess physical activity in relation to hypertension (a cardiometabolic outcome). However, the significant associations were with age and obesity rather than physical activity per se, and the sedentary behavior finding (gazetted vs non-gazetted officers) did not show a significant hypertension difference. The relationship is mixed: PA is measured and relevant contextually, but it is not the primary significant predictor."
+        }
+      },
+      {
+        "data": {
+          "id": "edge_040",
+          "source": "node_018",
+          "target": "node_020",
+          "name": "Literature Supports",
+          "shared_name": "Literature Supports",
+          "edge_label": "Literature Supports",
+          "edge_role": "LITERATURE_SUPPORTS",
+          "edge_family": "NON_ONTOLOGY_PROPOSAL",
+          "evidence_route": "LITERATURE",
+          "provenance": "Experiment 005 literature proposal route | RESEARCH_RECORD:PMID:33484984 | RESEARCH_RECORD:PMID:36014830 | RESEARCH_RECORD:PMID:36834222",
+          "publications": "PMID:33484984 | PMID:36014830 | PMID:36834222",
+          "status": "VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED",
+          "evidence_summary": "This study directly uses the Global Physical Activity Questionnaire to measure physical activity and examines its relationship with diabetes prevalence (glycaemic regulation, a core cardiometabolic health outcome). The finding that not meeting PA recommendations is associated with higher diabetes odds supports a clinically meaningful GPAQ-to-cardiometabolic relationship. | This study explicitly uses the Global Physical Activity Questionnaire as part of assessing cardiopulmonary fitness and cardiovascular risk (blood pressure, 10-year CV risk), which are core cardiometabolic health outcomes. The finding that the unfit group carries higher CV risk supports the relevance of GPAQ-measured activity to cardiometabolic health, though the GPAQ is one of several assessment tools. | This systematic review examines the use of GPAQ in diabetes research in Ethiopia. It does not directly measure the GPAQ-cardiometabolic relationship but provides contextual evidence that GPAQ is the recommended instr"
+        }
+      },
+      {
+        "data": {
+          "id": "edge_041",
+          "source": "node_019",
+          "target": "node_020",
+          "name": "Literature Does Not Support",
+          "shared_name": "Literature Does Not Support",
+          "edge_label": "Literature Does Not Support",
+          "edge_role": "LITERATURE_DOES_NOT_SUPPORT",
+          "edge_family": "NON_ONTOLOGY_PROPOSAL",
+          "evidence_route": "LITERATURE",
+          "provenance": "Experiment 005 literature proposal route | RESEARCH_RECORD:DOI:10.12688/f1000research.169441.2 | RESEARCH_RECORD:PMID:42738996",
+          "publications": "DOI:10.12688/f1000research.169441.2 | PMID:42738996",
+          "status": "VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED",
+          "evidence_summary": "This study directly uses the GPAQ to measure physical activity and examines its association with hypertension (a cardiometabolic outcome). The finding explicitly states that the PA-hypertension association became non-significant after adjusting for dietary patterns, and the conclusion notes 'physical activity showed no independent correlation with hypertension after accounting for habitual diet.' This does not support an independent GPAQ-to-hypertension relationship in this population. | This study directly uses the GPAQ to measure physical activity in hypertensive patients and examines determinants of blood pressure control (a cardiometabolic outcome). However, physical activity did not emerge as a significant factor in the multivariable analysis; the significant predictors were rural environment, age, income, diet, and medication compliance. This does not support a direct GPAQ-to-blood-pressure-control relationship in this population."
+        }
+      },
+      {
+        "data": {
+          "id": "edge_042",
+          "source": "node_019",
+          "target": "node_020",
+          "name": "Literature Mixed",
+          "shared_name": "Literature Mixed",
+          "edge_label": "Literature Mixed",
+          "edge_role": "LITERATURE_MIXED",
+          "edge_family": "NON_ONTOLOGY_PROPOSAL",
+          "evidence_route": "LITERATURE",
+          "provenance": "Experiment 005 literature proposal route | RESEARCH_RECORD:DOI:10.21203/rs.3.rs-10225695/v1",
+          "publications": "DOI:10.21203/rs.3.rs-10225695/v1",
+          "status": "VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED",
+          "evidence_summary": "This study directly uses the GPAQ to assess physical activity in relation to hypertension (a cardiometabolic outcome). However, the significant associations were with age and obesity rather than physical activity per se, and the sedentary behavior finding (gazetted vs non-gazetted officers) did not show a significant hypertension difference. The relationship is mixed: PA is measured and relevant contextually, but it is not the primary significant predictor."
+        }
+      },
+      {
+        "data": {
+          "id": "edge_043",
+          "source": "node_019",
+          "target": "node_020",
+          "name": "Literature Supports",
+          "shared_name": "Literature Supports",
+          "edge_label": "Literature Supports",
+          "edge_role": "LITERATURE_SUPPORTS",
+          "edge_family": "NON_ONTOLOGY_PROPOSAL",
+          "evidence_route": "LITERATURE",
+          "provenance": "Experiment 005 literature proposal route | RESEARCH_RECORD:PMID:33484984 | RESEARCH_RECORD:PMID:36014830 | RESEARCH_RECORD:PMID:36834222",
+          "publications": "PMID:33484984 | PMID:36014830 | PMID:36834222",
+          "status": "VALIDATED_ARTIFACT_NOT_CLINICIAN_APPROVED",
+          "evidence_summary": "This study directly uses the Global Physical Activity Questionnaire to measure physical activity and examines its relationship with diabetes prevalence (glycaemic regulation, a core cardiometabolic health outcome). The finding that not meeting PA recommendations is associated with higher diabetes odds supports a clinically meaningful GPAQ-to-cardiometabolic relationship. | This study explicitly uses the Global Physical Activity Questionnaire as part of assessing cardiopulmonary fitness and cardiovascular risk (blood pressure, 10-year CV risk), which are core cardiometabolic health outcomes. The finding that the unfit group carries higher CV risk supports the relevance of GPAQ-measured activity to cardiometabolic health, though the GPAQ is one of several assessment tools. | This systematic review examines the use of GPAQ in diabetes research in Ethiopia. It does not directly measure the GPAQ-cardiometabolic relationship but provides contextual evidence that GPAQ is the recommended instr"
+        }
+      },
+      {
+        "data": {
+          "id": "edge_044",
+          "source": "node_023",
+          "target": "node_014",
+          "name": "Proposed CBR match",
+          "shared_name": "Proposed CBR match",
+          "edge_label": "Proposed CBR match",
+          "edge_role": "CBR_MATCH_PROPOSAL",
+          "edge_family": "NON_ONTOLOGY_PROPOSAL",
+          "evidence_route": "ROBOKOP_TO_CBR_LEXICAL_SCREEN",
+          "provenance": "Experiment 004 lexical and alias screen | infores:automat-robokop|infores:hpo-annotations|infores:ubergraph",
+          "publications": "PMID:19667185",
+          "status": "REQUIRES_REVIEW",
+          "evidence_summary": "Matched on reviewed term: body mass index"
+        }
+      },
+      {
+        "data": {
+          "id": "edge_045",
+          "source": "node_025",
+          "target": "node_001",
+          "name": "Proposed CBR match",
+          "shared_name": "Proposed CBR match",
+          "edge_label": "Proposed CBR match",
+          "edge_role": "CBR_MATCH_PROPOSAL",
+          "edge_family": "NON_ONTOLOGY_PROPOSAL",
+          "evidence_route": "ROBOKOP_TO_CBR_LEXICAL_SCREEN",
+          "provenance": "Experiment 004 lexical and alias screen | infores:automat-robokop|infores:hpo-annotations|infores:ubergraph",
+          "publications": "PMID:14578306|PMID:15784703|PMID:16369531|PMID:17855560|PMID:21989597|PMID:26073777|PMID:34014594|PMID:36595822",
+          "status": "REQUIRES_REVIEW",
+          "evidence_summary": "Matched on reviewed term: hba1c|glycated haemoglobin"
+        }
+      },
+      {
+        "data": {
+          "id": "edge_046",
+          "source": "node_025",
+          "target": "node_002",
+          "name": "Proposed CBR match",
+          "shared_name": "Proposed CBR match",
+          "edge_label": "Proposed CBR match",
+          "edge_role": "CBR_MATCH_PROPOSAL",
+          "edge_family": "NON_ONTOLOGY_PROPOSAL",
+          "evidence_route": "ROBOKOP_TO_CBR_LEXICAL_SCREEN",
+          "provenance": "Experiment 004 lexical and alias screen | infores:automat-robokop|infores:hpo-annotations|infores:ubergraph",
+          "publications": "PMID:14578306|PMID:15784703|PMID:16369531|PMID:17855560|PMID:21989597|PMID:26073777|PMID:34014594|PMID:36595822",
+          "status": "REQUIRES_REVIEW",
+          "evidence_summary": "Matched on reviewed term: hba1c"
+        }
+      },
+      {
+        "data": {
+          "id": "edge_047",
+          "source": "node_024",
+          "target": "node_013",
+          "name": "Proposed CBR match",
+          "shared_name": "Proposed CBR match",
+          "edge_label": "Proposed CBR match",
+          "edge_role": "CBR_MATCH_PROPOSAL",
+          "edge_family": "NON_ONTOLOGY_PROPOSAL",
+          "evidence_route": "ROBOKOP_TO_CBR_LEXICAL_SCREEN",
+          "provenance": "Experiment 004 lexical and alias screen | infores:automat-robokop|infores:hpo-annotations|infores:ubergraph",
+          "publications": "",
+          "status": "REQUIRES_REVIEW",
+          "evidence_summary": "Matched on reviewed term: waist to hip ratio"
+        }
+      },
+      {
+        "data": {
+          "id": "edge_048",
+          "source": "node_021",
+          "target": "node_004",
+          "name": "Proposed CBR match",
+          "shared_name": "Proposed CBR match",
+          "edge_label": "Proposed CBR match",
+          "edge_role": "CBR_MATCH_PROPOSAL",
+          "edge_family": "NON_ONTOLOGY_PROPOSAL",
+          "evidence_route": "ROBOKOP_TO_CBR_LEXICAL_SCREEN",
+          "provenance": "Experiment 004 lexical and alias screen | infores:automat-robokop|infores:hpo-annotations|infores:ubergraph",
+          "publications": "PMID:34014594",
+          "status": "REQUIRES_REVIEW",
+          "evidence_summary": "Matched on reviewed term: cholesterol"
+        }
+      },
+      {
+        "data": {
+          "id": "edge_049",
+          "source": "node_021",
+          "target": "node_005",
+          "name": "Proposed CBR match",
+          "shared_name": "Proposed CBR match",
+          "edge_label": "Proposed CBR match",
+          "edge_role": "CBR_MATCH_PROPOSAL",
+          "edge_family": "NON_ONTOLOGY_PROPOSAL",
+          "evidence_route": "ROBOKOP_TO_CBR_LEXICAL_SCREEN",
+          "provenance": "Experiment 004 lexical and alias screen | infores:automat-robokop|infores:hpo-annotations|infores:ubergraph",
+          "publications": "PMID:34014594",
+          "status": "REQUIRES_REVIEW",
+          "evidence_summary": "Matched on reviewed term: cholesterol"
+        }
+      },
+      {
+        "data": {
+          "id": "edge_050",
+          "source": "node_021",
+          "target": "node_006",
+          "name": "Proposed CBR match",
+          "shared_name": "Proposed CBR match",
+          "edge_label": "Proposed CBR match",
+          "edge_role": "CBR_MATCH_PROPOSAL",
+          "edge_family": "NON_ONTOLOGY_PROPOSAL",
+          "evidence_route": "ROBOKOP_TO_CBR_LEXICAL_SCREEN",
+          "provenance": "Experiment 004 lexical and alias screen | infores:automat-robokop|infores:hpo-annotations|infores:ubergraph",
+          "publications": "PMID:34014594",
+          "status": "REQUIRES_REVIEW",
+          "evidence_summary": "Matched on reviewed term: cholesterol"
+        }
+      },
+      {
+        "data": {
+          "id": "edge_051",
+          "source": "node_021",
+          "target": "node_007",
+          "name": "Proposed CBR match",
+          "shared_name": "Proposed CBR match",
+          "edge_label": "Proposed CBR match",
+          "edge_role": "CBR_MATCH_PROPOSAL",
+          "edge_family": "NON_ONTOLOGY_PROPOSAL",
+          "evidence_route": "ROBOKOP_TO_CBR_LEXICAL_SCREEN",
+          "provenance": "Experiment 004 lexical and alias screen | infores:automat-robokop|infores:hpo-annotations|infores:ubergraph",
+          "publications": "PMID:34014594",
+          "status": "REQUIRES_REVIEW",
+          "evidence_summary": "Matched on reviewed term: triglyceride"
+        }
+      },
+      {
+        "data": {
+          "id": "edge_052",
+          "source": "node_022",
+          "target": "node_008",
+          "name": "Proposed CBR match",
+          "shared_name": "Proposed CBR match",
+          "edge_label": "Proposed CBR match",
+          "edge_role": "CBR_MATCH_PROPOSAL",
+          "edge_family": "NON_ONTOLOGY_PROPOSAL",
+          "evidence_route": "ROBOKOP_TO_CBR_LEXICAL_SCREEN",
+          "provenance": "Experiment 004 lexical and alias screen | infores:automat-robokop|infores:hpo-annotations|infores:ubergraph",
+          "publications": "PMID:15068978",
+          "status": "REQUIRES_REVIEW",
+          "evidence_summary": "Matched on reviewed term: serum creatinine"
+        }
+      },
+      {
+        "data": {
+          "id": "edge_053",
+          "source": "node_026",
+          "target": "node_023",
+          "name": "ROBOKOP has phenotype proposal",
+          "shared_name": "ROBOKOP has phenotype proposal",
+          "edge_label": "ROBOKOP has phenotype proposal",
+          "edge_role": "EXTERNAL_KG_PROPOSAL",
+          "edge_family": "NON_ONTOLOGY_PROPOSAL",
+          "evidence_route": "ROBOKOP",
+          "provenance": "Experiment 004 ROBOKOP discovery utility | infores:automat-robokop|infores:hpo-annotations|infores:ubergraph",
+          "publications": "PMID:19667185",
+          "status": "EXTERNAL_KG_PROPOSAL",
+          "evidence_summary": "Candidate returned through ROBOKOP support graph"
+        }
+      },
+      {
+        "data": {
+          "id": "edge_054",
+          "source": "node_026",
+          "target": "node_025",
+          "name": "ROBOKOP has phenotype proposal",
+          "shared_name": "ROBOKOP has phenotype proposal",
+          "edge_label": "ROBOKOP has phenotype proposal",
+          "edge_role": "EXTERNAL_KG_PROPOSAL",
+          "edge_family": "NON_ONTOLOGY_PROPOSAL",
+          "evidence_route": "ROBOKOP",
+          "provenance": "Experiment 004 ROBOKOP discovery utility | infores:automat-robokop|infores:hpo-annotations|infores:ubergraph",
+          "publications": "PMID:14578306|PMID:15784703|PMID:16369531|PMID:17855560|PMID:21989597|PMID:26073777|PMID:34014594|PMID:36595822",
+          "status": "EXTERNAL_KG_PROPOSAL",
+          "evidence_summary": "Candidate returned through ROBOKOP support graph"
+        }
+      },
+      {
+        "data": {
+          "id": "edge_055",
+          "source": "node_026",
+          "target": "node_024",
+          "name": "ROBOKOP has phenotype proposal",
+          "shared_name": "ROBOKOP has phenotype proposal",
+          "edge_label": "ROBOKOP has phenotype proposal",
+          "edge_role": "EXTERNAL_KG_PROPOSAL",
+          "edge_family": "NON_ONTOLOGY_PROPOSAL",
+          "evidence_route": "ROBOKOP",
+          "provenance": "Experiment 004 ROBOKOP discovery utility | infores:automat-robokop|infores:hpo-annotations|infores:ubergraph",
+          "publications": "",
+          "status": "EXTERNAL_KG_PROPOSAL",
+          "evidence_summary": "Candidate returned through ROBOKOP support graph"
+        }
+      },
+      {
+        "data": {
+          "id": "edge_056",
+          "source": "node_026",
+          "target": "node_021",
+          "name": "ROBOKOP has phenotype proposal",
+          "shared_name": "ROBOKOP has phenotype proposal",
+          "edge_label": "ROBOKOP has phenotype proposal",
+          "edge_role": "EXTERNAL_KG_PROPOSAL",
+          "edge_family": "NON_ONTOLOGY_PROPOSAL",
+          "evidence_route": "ROBOKOP",
+          "provenance": "Experiment 004 ROBOKOP discovery utility | infores:automat-robokop|infores:hpo-annotations|infores:ubergraph",
+          "publications": "PMID:34014594",
+          "status": "EXTERNAL_KG_PROPOSAL",
+          "evidence_summary": "Candidate returned through ROBOKOP support graph"
+        }
+      },
+      {
+        "data": {
+          "id": "edge_057",
+          "source": "node_026",
+          "target": "node_022",
+          "name": "ROBOKOP has phenotype proposal",
+          "shared_name": "ROBOKOP has phenotype proposal",
+          "edge_label": "ROBOKOP has phenotype proposal",
+          "edge_role": "EXTERNAL_KG_PROPOSAL",
+          "edge_family": "NON_ONTOLOGY_PROPOSAL",
+          "evidence_route": "ROBOKOP",
+          "provenance": "Experiment 004 ROBOKOP discovery utility | infores:automat-robokop|infores:hpo-annotations|infores:ubergraph",
+          "publications": "PMID:15068978",
+          "status": "EXTERNAL_KG_PROPOSAL",
+          "evidence_summary": "Candidate returned through ROBOKOP support graph"
+        }
+      }
+    ]
+  }
+}

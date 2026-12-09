@@ -1,0 +1,12 @@
+answer_concept_label,seed_concept_id,seed_concept_name,min_levels_of_separation,distinct_cbr_variables,distinct_mapped_concepts
+Blood pressure,4326744,Blood pressure,1,22,2
+Blood pressure,4326744,Blood pressure,2,6,4
+Blood pressure measurement,4326744,Blood pressure,1,22,2
+Blood pressure measurement,4326744,Blood pressure,2,6,4
+Body mass index,4245997,Body mass index,0,1,1
+Hyperlipidaemia,432867,Hyperlipidemia,1,4,1
+Hypertension,316866,Hypertensive disorder,0,1,1
+Hypertension,316866,Hypertensive disorder,1,4,1
+Physical activity,4195380,Physical activity,0,46,1
+Tobacco use,4219336,Tobacco,0,1,1
+Tobacco use,4219336,Tobacco,1,3,2

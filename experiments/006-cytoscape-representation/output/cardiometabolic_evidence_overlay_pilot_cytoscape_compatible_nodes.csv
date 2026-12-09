@@ -1,0 +1,127 @@
+id,label,node_type,source_identifier,concept_id,vocabulary,dataset,subgroup,description
+node_0001,HbA1c- Glycated Haemoglobin,CBR_LOCAL_CONCEPT,CBR:2000000315,2000000315,CBR,Blood Biochemistry,Glucose Profile,"Laboratory measurement of HbA1c- Glycated Haemoglobin, average blood glucose control over previous 2 to 3 months, measured in %, collected using EDTA whole blood (lavender cap tube)."
+node_0002,HbA1c (glycated haemoglobin A1c)/HbA1 (haemoglobin A1) percent in blood,MAPPED_CONCEPT,OMOP:37171451,37171451,SNOMED,,,
+node_0003,percent,MAPPED_CONCEPT,OMOP:4041099,4041099,SNOMED,,,
+node_0004,Blood test,MAPPED_CONCEPT,OMOP:4246053,4246053,SNOMED,,,
+node_0005,Estimated Average Glucose (eAG),CBR_LOCAL_CONCEPT,CBR:2000000316,2000000316,CBR,Blood Biochemistry,Glucose Profile,"Laboratory measurement of Estimated Average Glucose (eAG) calculated from HbA1c, measured in mg/dL, collected using EDTA whole blood (lavender cap tube)."
+node_0006,Blood glucose concentration,MAPPED_CONCEPT,OMOP:4202143,4202143,SNOMED,,,
+node_0007,mg/dL,MAPPED_CONCEPT,OMOP:4121396,4121396,SNOMED,,,
+node_0008,Glucose Fasting,CBR_LOCAL_CONCEPT,CBR:2000000317,2000000317,CBR,Blood Biochemistry,Glucose Profile,"Laboratory measurement of Glucose Fasting, measured in mg/dL, collected using Fluoride plasma (grey cap tube)."
+node_0009,Plasma glucose concentration,MAPPED_CONCEPT,OMOP:4203979,4203979,SNOMED,,,
+node_0010,Insulin - Fasting,CBR_LOCAL_CONCEPT,CBR:2000000318,2000000318,CBR,Blood Biochemistry,Glucose Profile,"Laboratory measurement of Insulin - Fasting, basal insulin secretion level, measured in mcu/mL, collected using Serum (golden cap gel tube)."
+node_0011,Insulin measurement,MAPPED_CONCEPT,OMOP:4060873,4060873,SNOMED,,,
+node_0012,"Cholesterol Total, Serum",CBR_LOCAL_CONCEPT,CBR:2000000356,2000000356,CBR,Blood Biochemistry,Lipid Profile,"Laboratory measurement of Cholesterol Total, Serum, measured in mg/dL, collected using Serum (golden cap gel tube)."
+node_0013,Serum fasting total cholesterol,MAPPED_CONCEPT,OMOP:44791053,44791053,SNOMED,,,
+node_0014,HDL Cholesterol Direct,CBR_LOCAL_CONCEPT,CBR:2000000357,2000000357,CBR,Blood Biochemistry,Lipid Profile,"Laboratory measurement of HDL Cholesterol Direct, measured in mg/dL, collected using Serum (golden cap gel tube)."
+node_0015,Serum HDL cholesterol measurement,MAPPED_CONCEPT,OMOP:4042059,4042059,SNOMED,,,
+node_0016,Non HDL Cholesterol,CBR_LOCAL_CONCEPT,CBR:2000000358,2000000358,CBR,Blood Biochemistry,Lipid Profile,"Laboratory measurement of Non HDL Cholesterol, measured in mg/dL, collected using Serum (golden cap gel tube)."
+node_0017,Non-HDL (high density lipoprotein) cholesterol molar concentration in plasma,MAPPED_CONCEPT,OMOP:37160133,37160133,SNOMED,,,
+node_0018,LDL Cholesterol_C,CBR_LOCAL_CONCEPT,CBR:2000000359,2000000359,CBR,Blood Biochemistry,Lipid Profile,"Laboratory measurement of LDL Cholesterol_C, measured in mg/dL, collected using Serum (golden cap gel tube)."
+node_0019,Cholesterol/LDL (low density lipoprotein) molar concentration ratio in plasma,MAPPED_CONCEPT,OMOP:37171576,37171576,SNOMED,,,
+node_0020,VLDL Cholesterol,CBR_LOCAL_CONCEPT,CBR:2000000360,2000000360,CBR,Blood Biochemistry,Lipid Profile,Laboratory measurement of VLDL Cholesterol measured in mg/dL collected using Serum (golden cap gel tube).
+node_0021,VLDL (very low density lipoprotein) triglyceride molar concentration in serum,MAPPED_CONCEPT,OMOP:37173746,37173746,SNOMED,,,
+node_0022,"Triglycerides, Serum",CBR_LOCAL_CONCEPT,CBR:2000000361,2000000361,CBR,Blood Biochemistry,Lipid Profile,"Laboratory measurement of Triglycerides, Serum, measured in mg/dL, collected using Serum (golden cap gel tube)."
+node_0023,Triglyceride level,MAPPED_CONCEPT,OMOP:44808857,44808857,SNOMED,,,
+node_0024,LDL/HDL Ratio,CBR_LOCAL_CONCEPT,CBR:2000000362,2000000362,CBR,Blood Biochemistry,Lipid Profile,"Laboratory measurement of the LDL/HDL Ratio, a cardiovascular risk indicator from cholesterol balance, collected using Serum (golden cap gel tube)."
+node_0025,Cholesterol/HDL (high density lipoprotein) molar concentration ratio in serum,MAPPED_CONCEPT,OMOP:1245980,1245980,SNOMED,,,
+node_0026,"Creatinine, Serum",CBR_LOCAL_CONCEPT,CBR:2000000376,2000000376,CBR,Blood Biochemistry,Renal Profile,"Laboratory measurement of Creatinine, Serum, kidney function, measured in mg/dL, collected using Serum (golden cap gel tube)."
+node_0027,Creatinine substance concentration in serum,MAPPED_CONCEPT,OMOP:37208596,37208596,SNOMED,,,
+node_0028,Cholestrol / HDL Ratio,CBR_LOCAL_CONCEPT,CBR:2000000388,2000000388,CBR,Blood Biochemistry,Lipid Profile,"Laboratory measurement of the Cholestrol / HDL Ratio, measured in serum (golden cap gel tube), collected using serum (golden cap gel tube)."
+node_0029,LDL (low density lipoprotein)/HDL (high density lipoprotein) molar concentration ratio in serum,MAPPED_CONCEPT,OMOP:37155517,37155517,SNOMED,,,
+node_0030,pulse_bp_bp_time,CBR_LOCAL_CONCEPT,CBR:2000000487,2000000487,CBR,Clinical Assessment,Blood Pressure Measurement,"Time at which the blood pressure measurement session was recorded, assessed during the Blood Pressure Measurement examination"
+node_0031,Test time,MAPPED_CONCEPT,OMOP:4090056,4090056,SNOMED,,,
+node_0032,pulse_bp_room_temperature,CBR_LOCAL_CONCEPT,CBR:2000000488,2000000488,CBR,Clinical Assessment,Blood Pressure Measurement,"Room temperature at the time of blood pressure measurement, assessed during the Blood Pressure Measurement examination"
+node_0033,Room temperature medium,MAPPED_CONCEPT,OMOP:4080405,4080405,SNOMED,,,
+node_0034,pulse_bp_lying_systolic_right_arm,CBR_LOCAL_CONCEPT,CBR:2000000489,2000000489,CBR,Clinical Assessment,Blood Pressure Measurement,"Clinician-measured systolic blood pressure in the right arm in the lying position, assessed during the Blood Pressure Measurement examination"
+node_0035,Systolic blood pressure,MAPPED_CONCEPT,OMOP:4152194,4152194,SNOMED,,,
+node_0036,Right upper arm structure,MAPPED_CONCEPT,OMOP:4274743,4274743,SNOMED,,,
+node_0037,Supine decubitus,MAPPED_CONCEPT,OMOP:4128771,4128771,SNOMED,,,
+node_0038,pulse_bp_lying_diastolic_right_arm,CBR_LOCAL_CONCEPT,CBR:2000000490,2000000490,CBR,Clinical Assessment,Blood Pressure Measurement,"Clinician-measured diastolic blood pressure in the right arm in the lying position, assessed during the Blood Pressure Measurement examination"
+node_0039,Diastolic blood pressure,MAPPED_CONCEPT,OMOP:4154790,4154790,SNOMED,,,
+node_0040,pulse_bp_lying_systolic_left_arm,CBR_LOCAL_CONCEPT,CBR:2000000491,2000000491,CBR,Clinical Assessment,Blood Pressure Measurement,"Clinician-measured systolic blood pressure in the left arm in the lying position, assessed during the Blood Pressure Measurement examination"
+node_0041,Left upper arm structure,MAPPED_CONCEPT,OMOP:4283159,4283159,SNOMED,,,
+node_0042,pulse_bp_lying_diastolic_left_arm,CBR_LOCAL_CONCEPT,CBR:2000000492,2000000492,CBR,Clinical Assessment,Blood Pressure Measurement,"Clinician-measured diastolic blood pressure in the left arm in the lying position, assessed during the Blood Pressure Measurement examination"
+node_0043,pulse_bp_lying_systolic_right_leg,CBR_LOCAL_CONCEPT,CBR:2000000493,2000000493,CBR,Clinical Assessment,Blood Pressure Measurement,"Clinician-measured systolic blood pressure in the right leg in the lying position, assessed during the Blood Pressure Measurement examination"
+node_0044,Entire right lower leg,MAPPED_CONCEPT,OMOP:4309471,4309471,SNOMED,,,
+node_0045,pulse_bp_lying_diastolic_right_leg,CBR_LOCAL_CONCEPT,CBR:2000000494,2000000494,CBR,Clinical Assessment,Blood Pressure Measurement,"Clinician-measured diastolic blood pressure in the right leg in the lying position, assessed during the Blood Pressure Measurement examination"
+node_0046,pulse_bp_lying_systolic_left_leg,CBR_LOCAL_CONCEPT,CBR:2000000495,2000000495,CBR,Clinical Assessment,Blood Pressure Measurement,"Clinician-measured systolic blood pressure in the left leg in the lying position, assessed during the Blood Pressure Measurement examination"
+node_0047,Entire left lower leg,MAPPED_CONCEPT,OMOP:4309933,4309933,SNOMED,,,
+node_0048,pulse_bp_lying_diastolic_left_leg,CBR_LOCAL_CONCEPT,CBR:2000000496,2000000496,CBR,Clinical Assessment,Blood Pressure Measurement,"Clinician-measured diastolic blood pressure in the left leg in the lying position, assessed during the Blood Pressure Measurement examination"
+node_0049,pulse_bp_lying_pulse,CBR_LOCAL_CONCEPT,CBR:2000000497,2000000497,CBR,Clinical Assessment,Blood Pressure Measurement,"Clinician-measured pulse rate at the right wrist in the lying position, calculated by counting for 30 seconds and multiplying by two, assessed during the Blood Pressure Measurement examination"
+node_0050,Pulse rate,MAPPED_CONCEPT,OMOP:4301868,4301868,SNOMED,,,
+node_0051,Right,MAPPED_CONCEPT,OMOP:4080761,4080761,SNOMED,,,
+node_0052,pulse_bp_standing_systolic_right_arm,CBR_LOCAL_CONCEPT,CBR:2000000498,2000000498,CBR,Clinical Assessment,Blood Pressure Measurement,"Clinician-measured systolic blood pressure in the right arm in the standing position, assessed during the Blood Pressure Measurement examination"
+node_0053,Standing unsupported,MAPPED_CONCEPT,OMOP:37312116,37312116,SNOMED,,,
+node_0054,pulse_bp_standing_diastolic_right_arm,CBR_LOCAL_CONCEPT,CBR:2000000499,2000000499,CBR,Clinical Assessment,Blood Pressure Measurement,"Clinician-measured diastolic blood pressure in the right arm in the standing position, assessed during the Blood Pressure Measurement examination"
+node_0055,pulse_bp_standing_systolic_left_arm,CBR_LOCAL_CONCEPT,CBR:2000000500,2000000500,CBR,Clinical Assessment,Blood Pressure Measurement,"Clinician-measured systolic blood pressure in the left arm in the standing position, assessed during the Blood Pressure Measurement examination"
+node_0056,pulse_bp_standing_diastolic_left_arm,CBR_LOCAL_CONCEPT,CBR:2000000501,2000000501,CBR,Clinical Assessment,Blood Pressure Measurement,"Clinician-measured diastolic blood pressure in the left arm in the standing position, assessed during the Blood Pressure Measurement examination"
+node_0057,pulse_bp_standing_systolic_right_leg,CBR_LOCAL_CONCEPT,CBR:2000000502,2000000502,CBR,Clinical Assessment,Blood Pressure Measurement,"Clinician-measured systolic blood pressure in the right leg in the standing position, assessed during the Blood Pressure Measurement examination"
+node_0058,pulse_bp_standing_diastolic_right_leg,CBR_LOCAL_CONCEPT,CBR:2000000503,2000000503,CBR,Clinical Assessment,Blood Pressure Measurement,"Clinician-measured diastolic blood pressure in the right leg in the standing position, assessed during the Blood Pressure Measurement examination"
+node_0059,pulse_bp_standing_systolic_left_leg,CBR_LOCAL_CONCEPT,CBR:2000000504,2000000504,CBR,Clinical Assessment,Blood Pressure Measurement,"Clinician-measured systolic blood pressure in the left leg in the standing position, assessed during the Blood Pressure Measurement examination"
+node_0060,pulse_bp_standing_diastolic_left_leg,CBR_LOCAL_CONCEPT,CBR:2000000505,2000000505,CBR,Clinical Assessment,Blood Pressure Measurement,"Clinician-measured diastolic blood pressure in the left leg in the standing position, assessed during the Blood Pressure Measurement examination"
+node_0061,pulse_bp_standing_pulse,CBR_LOCAL_CONCEPT,CBR:2000000506,2000000506,CBR,Clinical Assessment,Blood Pressure Measurement,"Clinician-measured pulse rate at the right wrist in the standing position, calculated by counting for 30 seconds and multiplying by two, assessed during the Blood Pressure Measurement examination"
+node_0062,abi_abi_right_side,CBR_LOCAL_CONCEPT,CBR:2000000507,2000000507,CBR,Clinical Assessment,Blood Pressure Measurement,"Clinician-measured ankle brachial pressure index on the right side, reflecting the ratio of ankle to brachial systolic blood pressure, assessed during the Blood Pressure Measurement examination"
+node_0063,Ankle brachial pressure index,MAPPED_CONCEPT,OMOP:40489833,40489833,SNOMED,,,
+node_0064,abi_abi_left_side,CBR_LOCAL_CONCEPT,CBR:2000000508,2000000508,CBR,Clinical Assessment,Blood Pressure Measurement,"Clinician-measured ankle brachial pressure index on the left side, reflecting the ratio of ankle to brachial systolic blood pressure, assessed during the Blood Pressure Measurement examination"
+node_0065,Left,MAPPED_CONCEPT,OMOP:4300877,4300877,SNOMED,,,
+node_0066,phy_neu_exam_1_waistcirc_1,CBR_LOCAL_CONCEPT,CBR:2000000511,2000000511,CBR,Clinical Assessment,Body Physical Examination,"Clinician-measured waist circumference of the individual, assessed during the Body Physical Examination"
+node_0067,Waist circumference,MAPPED_CONCEPT,OMOP:4172830,4172830,SNOMED,,,
+node_0068,body_measurements1_weight,CBR_LOCAL_CONCEPT,CBR:2000000529,2000000529,CBR,Clinical Assessment,Body Physical Examination,"Clinician-measured body weight of the individual, assessed during the Body Physical Examination"
+node_0069,Body weight,MAPPED_CONCEPT,OMOP:4099154,4099154,SNOMED,,,
+node_0070,body_measurements1_body_fat,CBR_LOCAL_CONCEPT,CBR:2000000530,2000000530,CBR,Clinical Assessment,Body Physical Examination,"Clinician-measured body fat percentage of the individual, assessed during the Body Physical Examination"
+node_0071,Total body fat,MAPPED_CONCEPT,OMOP:4087498,4087498,SNOMED,,,
+node_0072,body_measurements1_visceral_fat_level,CBR_LOCAL_CONCEPT,CBR:2000000531,2000000531,CBR,Clinical Assessment,Body Physical Examination,"Clinician-measured visceral fat level of the individual, assessed during the Body Physical Examination"
+node_0073,Visceral fat percentage of total body composition,MAPPED_CONCEPT,OMOP:44808190,44808190,SNOMED,,,
+node_0074,body_measurements2_waist_height_ratio,CBR_LOCAL_CONCEPT,CBR:2000000534,2000000534,CBR,Clinical Assessment,Body Physical Examination,"Clinician-calculated waist to height ratio of the individual, assessed during the Body Physical Examination"
+node_0075,Waist to height ratio,MAPPED_CONCEPT,OMOP:44809433,44809433,SNOMED,,,
+node_0076,body_measurements2_muscle_mass,CBR_LOCAL_CONCEPT,CBR:2000000535,2000000535,CBR,Clinical Assessment,Body Physical Examination,"Clinician-measured muscle mass of the individual, assessed during the Body Physical Examination"
+node_0077,Lean body mass,MAPPED_CONCEPT,OMOP:4093982,4093982,SNOMED,,,
+node_0078,body_measurements2_bmi,CBR_LOCAL_CONCEPT,CBR:2000000537,2000000537,CBR,Clinical Assessment,Body Physical Examination,"Clinician-calculated body mass index of the individual, assessed during the Body Physical Examination"
+node_0079,Body mass index,MAPPED_CONCEPT,OMOP:4245997,4245997,SNOMED,,,
+node_0080,pulse_bp_sitting_systolic_right_arm,CBR_LOCAL_CONCEPT,CBR:2000000620,2000000620,CBR,Clinical Assessment,Blood Pressure Measurement,no description available
+node_0081,Sitting position,MAPPED_CONCEPT,OMOP:4142787,4142787,SNOMED,,,
+node_0082,pulse_bp_sitting_diastolic_right_arm,CBR_LOCAL_CONCEPT,CBR:2000000621,2000000621,CBR,Clinical Assessment,Blood Pressure Measurement,no description available
+node_0083,gpaq0_early_life_1,CBR_LOCAL_CONCEPT,CBR:2000000622,2000000622,CBR,Clinical Assessment,GPAQ,"self-reported engagement in vigorous physical activity at work during early life, assessed using the Global Physical Activity Questionnaire"
+node_0084,Physical activity,MAPPED_CONCEPT,OMOP:4195380,4195380,SNOMED,,,
+node_0085,Occupational,MAPPED_CONCEPT,OMOP:4338393,4338393,SNOMED,,,
+node_0086,Vigorously,MAPPED_CONCEPT,OMOP:4171868,4171868,SNOMED,,,
+node_0087,Young adult,MAPPED_CONCEPT,OMOP:44804392,44804392,SNOMED,,,
+node_0088,gpaq0_mid_life_1,CBR_LOCAL_CONCEPT,CBR:2000000623,2000000623,CBR,Clinical Assessment,GPAQ,"self-reported engagement in vigorous physical activity at work during mid life, assessed using the Global Physical Activity Questionnaire"
+node_0089,Middle age,MAPPED_CONCEPT,OMOP:35622707,35622707,SNOMED,,,
+node_0090,gpaq0_late_life_1,CBR_LOCAL_CONCEPT,CBR:2000000624,2000000624,CBR,Clinical Assessment,GPAQ,"self-reported engagement in vigorous physical activity at work during later life, assessed using the Global Physical Activity Questionnaire"
+node_0091,Old age,MAPPED_CONCEPT,OMOP:4152355,4152355,SNOMED,,,
+node_0092,gpaq0_early_life_2,CBR_LOCAL_CONCEPT,CBR:2000000631,2000000631,CBR,Clinical Assessment,GPAQ,"self-reported engagement in moderate physical activity at work during early life, assessed using the Global Physical Activity Questionnaire"
+node_0093,Moderate,MAPPED_CONCEPT,OMOP:37165778,37165778,SNOMED,,,
+node_0094,gpaq0_mid_life_2,CBR_LOCAL_CONCEPT,CBR:2000000632,2000000632,CBR,Clinical Assessment,GPAQ,"self-reported engagement in moderate physical activity at work during mid life, assessed using the Global Physical Activity Questionnaire"
+node_0095,gpaq0_late_life_2,CBR_LOCAL_CONCEPT,CBR:2000000633,2000000633,CBR,Clinical Assessment,GPAQ,"self-reported engagement in moderate physical activity at work during later life, assessed using the Global Physical Activity Questionnaire"
+node_0096,gpaq1_early_life_3,CBR_LOCAL_CONCEPT,CBR:2000000640,2000000640,CBR,Clinical Assessment,GPAQ,"self-reported engagement in physical activity for transport during early life, assessed using the Global Physical Activity Questionnaire"
+node_0097,Transportation,MAPPED_CONCEPT,OMOP:44804081,44804081,SNOMED,,,
+node_0098,gpaq1_mid_life_3,CBR_LOCAL_CONCEPT,CBR:2000000641,2000000641,CBR,Clinical Assessment,GPAQ,"self-reported engagement in physical activity for transport during mid life, assessed using the Global Physical Activity Questionnaire"
+node_0099,gpaq1_late_life_3,CBR_LOCAL_CONCEPT,CBR:2000000642,2000000642,CBR,Clinical Assessment,GPAQ,"self-reported engagement in physical activity for transport during later life, assessed using the Global Physical Activity Questionnaire"
+node_0100,gpaq2_early_life_4,CBR_LOCAL_CONCEPT,CBR:2000000649,2000000649,CBR,Clinical Assessment,GPAQ,"self-reported engagement in vigorous recreational physical activity during early life, assessed using the Global Physical Activity Questionnaire"
+node_0101,Leisure activity,MAPPED_CONCEPT,OMOP:44804228,44804228,SNOMED,,,
+node_0102,gpaq2_mid_life_4,CBR_LOCAL_CONCEPT,CBR:2000000650,2000000650,CBR,Clinical Assessment,GPAQ,"self-reported engagement in vigorous recreational physical activity during mid life, assessed using the Global Physical Activity Questionnaire"
+node_0103,gpaq2_late_life_4,CBR_LOCAL_CONCEPT,CBR:2000000651,2000000651,CBR,Clinical Assessment,GPAQ,"self-reported engagement in vigorous recreational physical activity during later life, assessed using the Global Physical Activity Questionnaire"
+node_0104,gpaq2_early_life_5,CBR_LOCAL_CONCEPT,CBR:2000000658,2000000658,CBR,Clinical Assessment,GPAQ,"self-reported engagement in moderate recreational physical activity during early life, assessed using the Global Physical Activity Questionnaire"
+node_0105,gpaq2_mid_life_5,CBR_LOCAL_CONCEPT,CBR:2000000659,2000000659,CBR,Clinical Assessment,GPAQ,"self-reported engagement in moderate recreational physical activity during mid life, assessed using the Global Physical Activity Questionnaire"
+node_0106,gpaq2_late_life_5,CBR_LOCAL_CONCEPT,CBR:2000000660,2000000660,CBR,Clinical Assessment,GPAQ,"self-reported engagement in moderate recreational physical activity during later life, assessed using the Global Physical Activity Questionnaire"
+node_0107,gpaq3_time_early_life_5,CBR_LOCAL_CONCEPT,CBR:2000000667,2000000667,CBR,Clinical Assessment,GPAQ,"self-reported sedentary time in hours per day during early life, assessed using the Global Physical Activity Questionnaire"
+node_0108,Inactive,MAPPED_CONCEPT,OMOP:9173,9173,SNOMED,,,
+node_0109,hours/day,MAPPED_CONCEPT,OMOP:4041838,4041838,SNOMED,,,
+node_0110,gpaq3_time_mid_life_5,CBR_LOCAL_CONCEPT,CBR:2000000668,2000000668,CBR,Clinical Assessment,GPAQ,"self-reported sedentary time in hours per day during mid life, assessed using the Global Physical Activity Questionnaire"
+node_0111,gpaq3_time_late_life_5,CBR_LOCAL_CONCEPT,CBR:2000000669,2000000669,CBR,Clinical Assessment,GPAQ,"self-reported sedentary time in hours per day during later life, assessed using the Global Physical Activity Questionnaire"
+node_0112,health_questionnaire_3_had_cholesterol,CBR_LOCAL_CONCEPT,CBR:2000000996,2000000996,CBR,Clinical Assessment,HEALTH QUESTIONS,"whether the individual has had a blood test for high cholesterol, as assessed using HEALTH QUESTIONS"
+node_0113,Hypercholesterolemia,MAPPED_CONCEPT,OMOP:4029305,4029305,SNOMED,,,
+node_0114,health_questionnaire_3_age_diagnosis_cholesterol,CBR_LOCAL_CONCEPT,CBR:2000000997,2000000997,CBR,Clinical Assessment,HEALTH QUESTIONS,"self-reported age in years at which high cholesterol was first diagnosed, assessed using HEALTH QUESTIONS"
+node_0115,health_questionnaire_3_duration_cholestrol,CBR_LOCAL_CONCEPT,CBR:2000000998,2000000998,CBR,Clinical Assessment,HEALTH QUESTIONS,"self-reported number of years since high cholesterol was diagnosed, assessed using HEALTH QUESTIONS"
+node_0116,health_questionnaire_3_medicine_cholesterol,CBR_LOCAL_CONCEPT,CBR:2000000999,2000000999,CBR,Clinical Assessment,HEALTH QUESTIONS,"whether the individual is regularly taking medications to help lower their cholesterol, as assessed using HEALTH QUESTIONS"
+node_0117,gpaq4_work_vigorous_intensity,CBR_LOCAL_CONCEPT,CBR:2000001408,2000001408,CBR,Clinical Assessment,GPAQ,"Self-reported engagement in vigorous-intensity work activity (e.g. heavy lifting, digging, construction) for at least 10 continuous minutes, assessed using the Global Physical Activity Questionnaire (GPAQ)"
+node_0118,Waist to hip ratio,CBR_LOCAL_CONCEPT,CBR:2000000533,2000000533,CBR,Clinical Assessment,,"Clinician-calculated waist to hip ratio of the individual, assessed during the Body Physical Examination"
+node_0119,Health questionnaire: high cholesterol,CBR_LOCAL_CONCEPT,CBR:2000005137,2000005137,CBR,Clinical Assessment,,High cholesterol (Health Questionnaire; form field health_questionnaire_3:high_cholesterol).
+node_0120,Cardiometabolic Health,DOMAIN,DOMAIN:cardiometabolic_health,,CBR_DOMAIN_PROPOSAL,,,Predefined CBR discovery domain
+node_0121,Diabetes mellitus,EXTERNAL_KG_ROOT,MONDO:0005015,MONDO:0005015,MONDO,,,ROBOKOP query root used in Experiment 004
+node_0122,Overweight,EXTERNAL_KG_CONCEPT,HP:0025502,HP:0025502,HPO,,,ROBOKOP phenotype proposal retained for the visualization pilot
+node_0123,Elevated hemoglobin A1c,EXTERNAL_KG_CONCEPT,HP:0040217,HP:0040217,HPO,,,ROBOKOP phenotype proposal retained for the visualization pilot
+node_0124,Increased waist to hip ratio,EXTERNAL_KG_CONCEPT,HP:0031819,HP:0031819,HPO,,,ROBOKOP phenotype proposal retained for the visualization pilot
+node_0125,Abnormal circulating lipid concentration,EXTERNAL_KG_CONCEPT,HP:0003119,HP:0003119,HPO,,,ROBOKOP phenotype proposal retained for the visualization pilot
+node_0126,Elevated circulating creatinine concentration,EXTERNAL_KG_CONCEPT,HP:0003259,HP:0003259,HPO,,,ROBOKOP phenotype proposal retained for the visualization pilot

@@ -1,0 +1,19 @@
+{
+  "accepted_seed_records": 16,
+  "evidence_chain_rows": 117,
+  "distinct_cbr_variables": 87,
+  "distinct_cbr_subgroups": 9,
+  "distinct_mapped_concepts": 14,
+  "resolved_two_hop_paths": 6,
+  "variables_by_distance": {
+    "0": 49,
+    "1": 33,
+    "2": 6
+  },
+  "limitations": [
+    "Some two-hop concept pairs have more than one valid hierarchical path; all resolved intermediate paths are retained rather than silently choosing one.",
+    "A reachable descendant is a candidate, not an approved domain membership.",
+    "Seeds marked ACCEPTED_WITH_CAVEAT require clinician or ontology review before production use.",
+    "No non-taxonomic ontology relations or literature-derived variable links are included in this traversal."
+  ]
+}

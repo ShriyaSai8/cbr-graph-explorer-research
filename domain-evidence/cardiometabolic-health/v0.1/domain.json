@@ -1,0 +1,27 @@
+{
+  "schema_version": "0.1.0",
+  "domain_id": "cardiometabolic_health",
+  "label": "Cardiometabolic Health",
+  "definition_status": "DRAFT_REQUIRES_CLINICIAN_REVIEW",
+  "draft_definition": "Health states, behaviours, measurable factors and clinical outcomes concerning cardiovascular function and metabolic regulation, with initial emphasis on blood pressure, glycaemia, blood lipids, adiposity and related cardiovascular, kidney and behavioural risks.",
+  "purpose": "Ground domain-first CBR variable discovery in traceable authoritative evidence.",
+  "exclusions": [
+    "An evidence-backed domain answer is not automatically a CBR variable membership.",
+    "Ontology proximity alone does not establish domain relevance.",
+    "Absence from the evidence pack does not establish irrelevance."
+  ],
+  "source_ids": [
+    "SRC-WHO-CVD",
+    "SRC-AHA-LE8",
+    "SRC-ADA-2026-CVD",
+    "SRC-ICMR-T2D-2018"
+  ],
+  "question_ids": [
+    "CM-STRUCT-01",
+    "CM-FUNC-01",
+    "CM-MEASURE-01",
+    "CM-BEHAV-01",
+    "CM-STATE-01",
+    "CM-CONTEXT-01"
+  ]
+}

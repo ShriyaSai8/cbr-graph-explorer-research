@@ -1,0 +1,115 @@
+node_id,label,node_type,concept_id,semantic_role,dataset,subgroup
+domain:cardiometabolic_health,Cardiometabolic health,DOMAIN,,,,
+answer:Blood pressure,Blood pressure,EVIDENCE_ANSWER,,,,
+athena:4326744,Blood pressure,REVIEWED_SEED,4326744,observable,,
+athena:4152194,Systolic blood pressure,INTERMEDIATE_CONCEPT,4152194,,,
+cbr:2000000025,DEEP_BREATHING_Systolic_Blood_Pressure,CBR_VARIABLE,,,Autonomic Function Test,Deep Breathing
+cbr:2000000136,VALSALVA_Systolic_Blood_Pressure,CBR_VARIABLE,,,Autonomic Function Test,Valsalva
+cbr:2000000489,pulse_bp_lying_systolic_right_arm,CBR_VARIABLE,,,Clinical Assessment,Blood Pressure Measurement
+cbr:2000000491,pulse_bp_lying_systolic_left_arm,CBR_VARIABLE,,,Clinical Assessment,Blood Pressure Measurement
+cbr:2000000493,pulse_bp_lying_systolic_right_leg,CBR_VARIABLE,,,Clinical Assessment,Blood Pressure Measurement
+cbr:2000000495,pulse_bp_lying_systolic_left_leg,CBR_VARIABLE,,,Clinical Assessment,Blood Pressure Measurement
+cbr:2000000498,pulse_bp_standing_systolic_right_arm,CBR_VARIABLE,,,Clinical Assessment,Blood Pressure Measurement
+cbr:2000000500,pulse_bp_standing_systolic_left_arm,CBR_VARIABLE,,,Clinical Assessment,Blood Pressure Measurement
+cbr:2000000502,pulse_bp_standing_systolic_right_leg,CBR_VARIABLE,,,Clinical Assessment,Blood Pressure Measurement
+cbr:2000000504,pulse_bp_standing_systolic_left_leg,CBR_VARIABLE,,,Clinical Assessment,Blood Pressure Measurement
+cbr:2000000620,pulse_bp_sitting_systolic_right_arm,CBR_VARIABLE,,,Clinical Assessment,Blood Pressure Measurement
+athena:4194465,Minimum systolic blood pressure,MAPPED_CONCEPT,4194465,,,
+cbr:2000000012,DEEP_BREATHING_Min_Systolic_Blood_Pressure,CBR_VARIABLE,,,Autonomic Function Test,Deep Breathing
+athena:36716964,Minimum blood pressure,INTERMEDIATE_CONCEPT,36716964,,,
+cbr:2000000086,STANDING_Min_Systolic_Blood_Pressure,CBR_VARIABLE,,,Autonomic Function Test,Standing
+cbr:2000000123,VALSALVA_Min_Systolic_Blood_Pressure,CBR_VARIABLE,,,Autonomic Function Test,Valsalva
+athena:4154790,Diastolic blood pressure,INTERMEDIATE_CONCEPT,4154790,,,
+cbr:2000000002,DEEP_BREATHING_Diastolic_Blood_Pressure,CBR_VARIABLE,,,Autonomic Function Test,Deep Breathing
+cbr:2000000115,VALSALVA_Diastolic_Blood_Pressure,CBR_VARIABLE,,,Autonomic Function Test,Valsalva
+cbr:2000000490,pulse_bp_lying_diastolic_right_arm,CBR_VARIABLE,,,Clinical Assessment,Blood Pressure Measurement
+cbr:2000000492,pulse_bp_lying_diastolic_left_arm,CBR_VARIABLE,,,Clinical Assessment,Blood Pressure Measurement
+cbr:2000000494,pulse_bp_lying_diastolic_right_leg,CBR_VARIABLE,,,Clinical Assessment,Blood Pressure Measurement
+cbr:2000000496,pulse_bp_lying_diastolic_left_leg,CBR_VARIABLE,,,Clinical Assessment,Blood Pressure Measurement
+cbr:2000000499,pulse_bp_standing_diastolic_right_arm,CBR_VARIABLE,,,Clinical Assessment,Blood Pressure Measurement
+cbr:2000000501,pulse_bp_standing_diastolic_left_arm,CBR_VARIABLE,,,Clinical Assessment,Blood Pressure Measurement
+cbr:2000000503,pulse_bp_standing_diastolic_right_leg,CBR_VARIABLE,,,Clinical Assessment,Blood Pressure Measurement
+cbr:2000000505,pulse_bp_standing_diastolic_left_leg,CBR_VARIABLE,,,Clinical Assessment,Blood Pressure Measurement
+cbr:2000000621,pulse_bp_sitting_diastolic_right_arm,CBR_VARIABLE,,,Clinical Assessment,Blood Pressure Measurement
+athena:4292062,Standing systolic blood pressure,MAPPED_CONCEPT,4292062,,,
+cbr:2000000100,STANDING_Systolic_Blood_Pressure,CBR_VARIABLE,,,Autonomic Function Test,Standing
+athena:4060833,Standing blood pressure,INTERMEDIATE_CONCEPT,4060833,,,
+athena:4268883,Standing diastolic blood pressure,MAPPED_CONCEPT,4268883,,,
+cbr:2000000075,STANDING_Diastolic_Blood_Pressure,CBR_VARIABLE,,,Autonomic Function Test,Standing
+athena:4194466,Maximum systolic blood pressure,MAPPED_CONCEPT,4194466,,,
+cbr:2000000085,STANDING_Max_Systolic_Blood_Pressure,CBR_VARIABLE,,,Autonomic Function Test,Standing
+athena:36716963,Maximum blood pressure,INTERMEDIATE_CONCEPT,36716963,,,
+answer:Blood pressure measurement,Blood pressure measurement,EVIDENCE_ANSWER,,,,
+answer:Body mass index,Body mass index,EVIDENCE_ANSWER,,,,
+athena:4245997,Body mass index,MAPPED_CONCEPT,4245997,,,
+cbr:2000000537,body_measurements2_bmi,CBR_VARIABLE,,,Clinical Assessment,Body Physical Examination
+answer:Physical activity,Physical activity,EVIDENCE_ANSWER,,,,
+athena:4195380,Physical activity,MAPPED_CONCEPT,4195380,,,
+cbr:2000000622,gpaq0_early_life_1,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000623,gpaq0_mid_life_1,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000624,gpaq0_late_life_1,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000625,gpaq0_n_days_early_life_1,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000626,gpaq0_n_days_mid_life_1,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000627,gpaq0_n_days_late_life_1,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000628,gpaq0_time_early_life_1,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000629,gpaq0_time_mid_life_1,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000630,gpaq0_time_late_life_1,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000631,gpaq0_early_life_2,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000632,gpaq0_mid_life_2,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000633,gpaq0_late_life_2,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000634,gpaq0_n_days_early_life_2,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000635,gpaq0_n_days_mid_life_2,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000636,gpaq0_n_days_late_life_2,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000637,gpaq0_time_early_life_2,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000638,gpaq0_time_mid_life_2,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000639,gpaq0_time_late_life_2,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000640,gpaq1_early_life_3,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000641,gpaq1_mid_life_3,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000642,gpaq1_late_life_3,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000643,gpaq1_n_days_early_life_3,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000644,gpaq1_n_days_mid_life_3,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000645,gpaq1_n_days_late_life_3,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000646,gpaq1_time_early_life_3,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000647,gpaq1_time_mid_life_3,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000648,gpaq1_time_late_life_3,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000649,gpaq2_early_life_4,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000650,gpaq2_mid_life_4,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000651,gpaq2_late_life_4,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000652,gpaq2_n_days_early_life_4,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000653,gpaq2_n_days_mid_life_4,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000654,gpaq2_n_days_late_life_4,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000655,gpaq2_time_early_life_4,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000656,gpaq2_time_mid_life_4,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000657,gpaq2_time_late_life_4,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000658,gpaq2_early_life_5,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000659,gpaq2_mid_life_5,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000660,gpaq2_late_life_5,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000661,gpaq2_n_days_early_life_5,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000662,gpaq2_n_days_mid_life_5,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000663,gpaq2_n_days_late_life_5,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000664,gpaq2_time_early_life_5,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000665,gpaq2_time_mid_life_5,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000000666,gpaq2_time_late_life_5,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+cbr:2000001408,gpaq4_work_vigorous_intensity,CBR_VARIABLE,,,Clinical Assessment,GPAQ
+answer:Hyperlipidaemia,Hyperlipidaemia,EVIDENCE_ANSWER,,,,
+athena:432867,Hyperlipidemia,REVIEWED_SEED,432867,disorder,,
+athena:4029305,Hypercholesterolemia,MAPPED_CONCEPT,4029305,,,
+cbr:2000000996,health_questionnaire_3_had_cholesterol,CBR_VARIABLE,,,Clinical Assessment,HEALTH QUESTIONS
+cbr:2000000997,health_questionnaire_3_age_diagnosis_cholesterol,CBR_VARIABLE,,,Clinical Assessment,HEALTH QUESTIONS
+cbr:2000000998,health_questionnaire_3_duration_cholestrol,CBR_VARIABLE,,,Clinical Assessment,HEALTH QUESTIONS
+cbr:2000000999,health_questionnaire_3_medicine_cholesterol,CBR_VARIABLE,,,Clinical Assessment,HEALTH QUESTIONS
+answer:Hypertension,Hypertension,EVIDENCE_ANSWER,,,,
+athena:316866,Hypertensive disorder,REVIEWED_SEED,316866,disorder,,
+cbr:2000001057,hachinski_ischaemic_score_his5,CBR_VARIABLE,,,Clinical Assessment,HACHINSKI
+athena:320128,Essential hypertension,MAPPED_CONCEPT,320128,,,
+cbr:2000000973,health_questionnaire_3_age_diagnosis_hypertension,CBR_VARIABLE,,,Clinical Assessment,HEALTH QUESTIONS
+cbr:2000000974,health_questionnaire_3_duration_hypertension,CBR_VARIABLE,,,Clinical Assessment,HEALTH QUESTIONS
+cbr:2000000975,health_questionnaire_3_treatment_started,CBR_VARIABLE,,,Clinical Assessment,HEALTH QUESTIONS
+cbr:2000000976,health_questionnaire_3_treatment_continue,CBR_VARIABLE,,,Clinical Assessment,HEALTH QUESTIONS
+answer:Tobacco use,Tobacco use,EVIDENCE_ANSWER,,,,
+athena:4219336,Tobacco,REVIEWED_SEED,4219336,substance,,
+cbr:2000000673,nicotine_use_2_1_tobacco_type,CBR_VARIABLE,,,Clinical Assessment,NICOTINE
+athena:4219234,Chewing tobacco,MAPPED_CONCEPT,4219234,,,
+cbr:2000000675,nicotine_use_3_timesday_chew_sniff,CBR_VARIABLE,,,Clinical Assessment,NICOTINE
+athena:4282779,Cigarette smoking tobacco,MAPPED_CONCEPT,4282779,,,
+cbr:2000000676,nicotine_use_3_num_cigarettes_day,CBR_VARIABLE,,,Clinical Assessment,NICOTINE

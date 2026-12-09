@@ -1,0 +1,24 @@
+answer_concept_label,search_aliases,candidate_count,standard_valid_candidate_count,normalization_status,selected_concept_id
+Blood glucose,blood glucose | blood glucose level,5,2,REVIEW_REQUIRED,
+Blood lipids,blood lipid | blood lipids,0,0,NO_EXACT_CANDIDATE,
+Blood pressure,blood pressure,5,1,UNIQUE_STANDARD_EXACT_CANDIDATE,4326744
+Blood pressure measurement,blood pressure measurement | measurement of blood pressure,0,0,NO_EXACT_CANDIDATE,
+Body mass index,body mass index,5,1,UNIQUE_STANDARD_EXACT_CANDIDATE,4245997
+Dietary salt reduction,dietary salt reduction | salt reduction,0,0,NO_EXACT_CANDIDATE,
+Glycaemia,glycaemia | glycemia,0,0,NO_EXACT_CANDIDATE,
+Harmful alcohol use,alcohol use | harmful alcohol use,4,1,UNIQUE_STANDARD_EXACT_CANDIDATE,44788726
+Healthy dietary pattern,healthy diet | healthy dietary pattern,2,1,UNIQUE_STANDARD_EXACT_CANDIDATE,4022846
+Hyperlipidaemia,hyperlipidaemia | hyperlipidemia,4,1,UNIQUE_STANDARD_EXACT_CANDIDATE,432867
+Hypertension,hypertension,5,2,REVIEW_REQUIRED,
+Nicotine exposure,exposure to nicotine | nicotine exposure,0,0,NO_EXACT_CANDIDATE,
+Obesity,obesity,4,2,REVIEW_REQUIRED,
+Overweight and obesity,obesity | overweight | overweight and obesity,8,4,REVIEW_REQUIRED,
+Physical activity,physical activity,5,2,REVIEW_REQUIRED,
+Physical inactivity,inactive | physical inactivity,2,2,REVIEW_REQUIRED,
+Raised blood glucose,elevated blood glucose | raised blood glucose,0,0,NO_EXACT_CANDIDATE,
+Raised blood lipids,elevated blood lipids | raised blood lipids,0,0,NO_EXACT_CANDIDATE,
+Raised blood pressure,elevated blood pressure | raised blood pressure,2,1,UNIQUE_STANDARD_EXACT_CANDIDATE,4086587
+Sleep health,sleep | sleep health,3,2,REVIEW_REQUIRED,
+Tobacco use,tobacco use,3,1,UNIQUE_STANDARD_EXACT_CANDIDATE,36303803
+Unhealthy diet,unhealthy diet,0,0,NO_EXACT_CANDIDATE,
+Weight reduction,weight loss | weight reduction,4,2,REVIEW_REQUIRED,

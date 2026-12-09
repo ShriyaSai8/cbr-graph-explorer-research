@@ -1,0 +1,9 @@
+{
+  "domain_id": "cardiometabolic_health",
+  "label": "Cardiometabolic Health",
+  "definition": "Health states, behaviours, measurable factors and clinical outcomes concerning cardiovascular function and metabolic regulation.",
+  "questions": [
+    {"question_id": "CM-MEASURE-01", "question": "Which routinely measurable factors are used to assess cardiometabolic health?", "expected_type": "measurement_or_biomarker"},
+    {"question_id": "CM-BEHAV-01", "question": "Which behaviours influence cardiometabolic health?", "expected_type": "behaviour_or_exposure"}
+  ]
+}
